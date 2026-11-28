@@ -1,24 +1,6 @@
 {
- "generated": "2026-11-28T03:57:15-08:00",
+ "generated": "2026-11-28T15:24:30-08:00",
  "events": [
-  {
-   "id": "fe2f6f1bc655",
-   "title": "Citizenship Class",
-   "host": "Washington County Cooperative Library Services",
-   "source": "wccls",
-   "area": "Beaverton",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "library",
-   "start": "2026-11-28T11:00:00-08:00",
-   "end": "2026-11-28T13:30:00-08:00",
-   "all_day": false,
-   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
-   "url": "https://wccls.bibliocommons.com/events/6aab209bf9ed2e0038514217",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
   {
    "id": "9c01f97fcc6f",
    "title": "School Board work session",
@@ -187,6 +169,24 @@
     "Motion for Recommendation"
    ],
    "highlights_more": 0
+  },
+  {
+   "id": "5ab79aad4768",
+   "title": "CITY COUNCIL EXECUTIVE SESSION",
+   "host": "City of Bandon",
+   "source": "bandon",
+   "area": "Bandon",
+   "county": "Coos",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-11-30T16:30:00-08:00",
+   "end": "2026-11-30T17:30:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.bandon-or.gov/Calendar.aspx?EID=440",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "ec007f300b98",
@@ -2222,7 +2222,13 @@
    "url": "https://toledoor.portal.civicclerk.com/event/1720/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Comments \u200b\u200b\u200b\u200b",
+    "Discussion",
+    "Urban Renewal Agency 5-year Plan Update"
+   ],
+   "highlights_more": 2
   },
   {
    "id": "d75b9acf368d",
@@ -2475,7 +2481,13 @@
    "url": "https://toledoor.portal.civicclerk.com/event/94/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Comments",
+    "Request for Council Action",
+    "Tracker"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "301ca932a0e2",

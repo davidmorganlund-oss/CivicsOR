@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T03:57:15-08:00</updated>
+  <updated>2026-11-28T15:24:30-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:bfce003e7ca2:new</id>
@@ -21,13 +21,6 @@
     <summary>City of Wilsonville · 2027-01-27 18:30 (PT) · Wilsonville Public Library, 8200 SW Wilsonville Road, Wilsonville</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:a2796f8d9e6c:new</id>
-    <title>New meeting: Urban Area Planning Commission (2027-01-27 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4513"/>
-    <summary>City of Grants Pass · 2027-01-27 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:02dc2454451b:new</id>
     <title>New meeting: City Council Work Session (2027-01-27 18:00)</title>
     <updated>2026-11-28T12:00:00Z</updated>
@@ -40,6 +33,13 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://cornelius-or.libcal.com/event/18052788"/>
     <summary>Cornelius Public Library · 2027-01-27 18:00 (PT) · Walters Community Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a2796f8d9e6c:new</id>
+    <title>New meeting: Urban Area Planning Commission (2027-01-27 18:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4513"/>
+    <summary>City of Grants Pass · 2027-01-27 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:35fb4c2370b5:new</id>
@@ -68,6 +68,13 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Agenda/1554?meeting=780148"/>
     <summary>Corbett School District · 2026-12-02 17:00 (PT) · ZOOM virtual, 35800 E Historic Columbia River Highway</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5ab79aad4768:new</id>
+    <title>New meeting: CITY COUNCIL EXECUTIVE SESSION (2026-11-30 16:30)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://www.bandon-or.gov/Calendar.aspx?EID=440"/>
+    <summary>City of Bandon · 2026-11-30 16:30 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6141c499546d:new</id>
@@ -1398,12 +1405,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.cityofgearhart.com/Calendar.aspx?EID=625"/>
     <summary>City of Gearhart · 2027-01-14 18:00 (PT) · Gearhart City Hall, 698 Pacific Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d55065ced6c1:new</id>
-    <title>New meeting: Volunteer Coordinating Committee Meeting (2027-01-14 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3555/overview"/>
-    <summary>City of Keizer · 2027-01-14 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
 </feed>
