@@ -61,6 +61,7 @@
       seeMembers: function (who) { return 'See the ' + who + ' page for the members of this district.'; },
       membersAsListed: 'Members as listed by the ',
       seat: ' · Seat ', website: 'Website', official: 'Official website',
+      emHeading: 'Emergency management', emAlerts: 'Sign up for emergency alerts', emZones: 'Find your evacuation zone', em911: 'In a life-threatening emergency, call 911.', emEn: '',
       boards: 'Boards and committees', commissionersLink: 'Commissioners (they appoint board members)', meetings: 'Meetings and agendas',
       mayor: 'Mayor', councilAgendas: 'City Council agendas', councilMembers: 'City council members',
       elsewhere: function (st) { return 'That address is in ' + st + '. CivicsOR only covers Oregon.'; },
@@ -122,6 +123,7 @@
       seeMembers: function (who) { return 'Vea la página de ' + who + ' (en inglés) para los miembros de este distrito.'; },
       membersAsListed: 'Miembros según la página de ',
       seat: ' · Puesto ', website: 'Sitio web', official: 'Sitio web oficial (en inglés)',
+      emHeading: 'Manejo de emergencias', emAlerts: 'Inscríbase para recibir alertas de emergencia', emZones: 'Encuentre su zona de evacuación', em911: 'En una emergencia que ponga en peligro la vida, llame al 911.', emEn: ' (en inglés)',
       boards: 'Juntas y comités (en inglés)', commissionersLink: 'Comisionados (nombran a los miembros de las juntas) (en inglés)', meetings: 'Reuniones y agendas (en inglés)',
       mayor: 'Alcalde o alcaldesa', councilAgendas: 'Agendas del Concejo Municipal (en inglés)', councilMembers: 'Miembros del concejo municipal (en inglés)',
       elsewhere: function (st) { return 'Esa dirección está en ' + st + '. CivicsOR solo cubre Oregon.'; },
@@ -383,6 +385,26 @@
       p.appendChild(link(second[0], second[1]));
     }
     if (p.childNodes.length) card.appendChild(p);
+    emergencyLinks(card, place.emergency);
+  }
+
+  // County emergency management office, alert sign-up and evacuation zone
+  // lookup (data/local.json "emergency"). Links out only.
+  function emergencyLinks(card, em) {
+    if (!em || !(safeUrl(em.url) || safeUrl(em.alerts_url) || safeUrl(em.zones_url))) return;
+    card.appendChild(el('h4', null, S.emHeading));
+    var p = el('p');
+    if (safeUrl(em.url)) p.appendChild(link(em.url, (em.office || S.emHeading) + S.emEn));
+    if (safeUrl(em.alerts_url)) {
+      if (p.childNodes.length) p.appendChild(document.createTextNode(' · '));
+      p.appendChild(link(em.alerts_url, S.emAlerts + (em.alerts ? ' (' + em.alerts + ')' : '') + S.emEn));
+    }
+    if (safeUrl(em.zones_url)) {
+      if (p.childNodes.length) p.appendChild(document.createTextNode(' · '));
+      p.appendChild(link(em.zones_url, ((S.emEn ? em.zones_es : em.zones) || S.emZones) + S.emEn));
+    }
+    card.appendChild(p);
+    card.appendChild(el('p', 'muted', S.em911));
   }
 
   // Mayors confirmed on each city's own website (data/local.json), with a

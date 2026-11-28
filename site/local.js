@@ -33,6 +33,15 @@
     li.appendChild(a);
     list.appendChild(li);
   }
+  // County emergency management office, alert sign-up and evacuation zone
+  // lookup (data/local.json "emergency"). Links out only.
+  function emergency(ul, em) {
+    var web = /^https?:\/\//i;
+    if (!em) return;
+    if (web.test(em.url || '')) item(ul, em.url, em.office + S.emEn, S.emOffice);
+    if (web.test(em.alerts_url || '')) item(ul, em.alerts_url, S.emAlerts + (em.alerts ? ' (' + em.alerts + ')' : '') + S.emEn, S.emAlertsNote);
+    if (web.test(em.zones_url || '')) item(ul, em.zones_url, ((S.emEn ? em.zones_es : em.zones) || S.emZones) + S.emEn, S.emZonesNote);
+  }
   function option(select, value, text, selected) {
     var o = el('option', null, text);
     o.value = value;
@@ -56,6 +65,7 @@
       citySite: 'Official website: mayor and council, departments and service requests.',
       noSiteCity: 'This city has no website of its own. The Oregon Blue Book lists its city hall address, phone and elected officials.',
       countySite: 'Official website: commissioners, clerk, departments and services.',
+      emOffice: 'County emergency management: disaster planning, evacuations and how to prepare.', emAlerts: 'Sign up for emergency alerts', emAlertsNote: 'Evacuation orders and other urgent warnings by text, call or email.', emZones: 'Find your evacuation zone', emZonesNote: 'Evacuation zones or levels from the county. Check where you live before an emergency.', emEn: '',
       schoolNote: 'District website: school board meetings, agendas and elections.',
       schoolDir: 'Oregon School Directory', schoolDirNote: 'Every district in Oregon, with contact information.',
       meetingsIn: function (c) { return 'Public meetings in ' + c + ' County'; }, calNote: 'The CivicsOR calendar, set to your county.',
@@ -91,6 +101,7 @@
       citySite: 'Sitio web oficial (en inglés): alcaldía y concejo, departamentos y solicitudes de servicio.',
       noSiteCity: 'Esta ciudad no tiene sitio web propio. El Oregon Blue Book tiene la dirección, el teléfono y los funcionarios electos de su alcaldía.',
       countySite: 'Sitio web oficial (en inglés): comisionados, secretaría del condado, departamentos y servicios.',
+      emOffice: 'Manejo de emergencias del condado (emergency management): planes para desastres, evacuaciones y cómo prepararse.', emAlerts: 'Inscríbase para recibir alertas de emergencia', emAlertsNote: 'Órdenes de evacuación y otros avisos urgentes por mensaje de texto, llamada o correo electrónico.', emZones: 'Encuentre su zona de evacuación', emZonesNote: 'Zonas o niveles de evacuación del condado. Revise dónde vive antes de una emergencia.', emEn: ' (en inglés)',
       schoolNote: 'Sitio web del distrito (en inglés): reuniones, agendas y elecciones de la junta escolar.',
       schoolDir: 'Directorio de escuelas de Oregon (en inglés)', schoolDirNote: 'Todos los distritos de Oregon, con sus datos de contacto.',
       meetingsIn: function (c) { return 'Reuniones públicas en el condado de ' + c; }, calNote: 'El calendario de CivicsOR, con su condado ya elegido.',
@@ -136,6 +147,7 @@
         if (city && city.site) item(ul, city.site, S.cityOf(place.city), S.citySite);
         else if (city && city.bluebook) item(ul, city.bluebook, S.cityOf(place.city), S.noSiteCity);
         if (county && county.site) item(ul, county.site, S.countyOf(place.county), S.countySite);
+        emergency(ul, county && county.emergency);
       }
       if (kind === 'districts') {
         ((county && county.districts) || []).forEach(function (d) { item(ul, d.site, d.name, DISTRICT_NOTES[d.kind] || DISTRICT_NOTES.other); });

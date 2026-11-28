@@ -27,7 +27,13 @@
      "kind": "esd",
      "site": "https://www.imesd.k12.or.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Baker County Emergency Management and Homeland Security",
+    "url": "https://www.bakercountyor.gov/emergency/emergency-management.html",
+    "alerts": "ABC Alerts",
+    "alerts_url": "https://www.bakercountyor.gov/emergency/baker-county-emergency-notification-system.html"
+   }
   },
   "Benton": {
    "site": "https://www.co.benton.or.us/",
@@ -55,7 +61,13 @@
      "kind": "esd",
      "site": "https://www.lblesd.gov/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Benton County Sheriff's Office Emergency Management",
+    "url": "https://sheriff.bentoncountyor.gov/emergency-management/",
+    "alerts": "Linn-Benton ALERT",
+    "alerts_url": "https://public.everbridge.net/sign-up?orgId=453003085613276"
+   }
   },
   "Clackamas": {
    "site": "https://www.clackamas.us/",
@@ -158,7 +170,16 @@
      "kind": "library",
      "site": "https://www.wilsonvillelibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Clackamas County Disaster Management",
+    "url": "https://www.clackamas.us/dm",
+    "alerts": "PublicAlerts / ClackCo Alerts",
+    "alerts_url": "https://www.clackamas.us/dm/publicalerts",
+    "zones": "Evacuation routes map",
+    "zones_es": "Mapa de rutas de evacuación",
+    "zones_url": "https://experience.arcgis.com/experience/d7e742c0d4b14947ae877f1fb4247918"
+   }
   },
   "Clatsop": {
    "site": "https://www.clatsopcounty.gov/",
@@ -209,7 +230,16 @@
      "kind": "library",
      "site": "https://www.warrentonlibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Clatsop County Emergency Management",
+    "url": "https://www.clatsopcounty.gov/em",
+    "alerts": "ClatsopALERTS!",
+    "alerts_url": "https://member.everbridge.net/1772417038942600/new",
+    "zones": "Tsunami evacuation maps",
+    "zones_es": "Mapas de evacuación por tsunami",
+    "zones_url": "https://www.clatsopcounty.gov/643/Tsunami"
+   }
   },
   "Columbia": {
    "site": "https://www.columbiacountyor.gov/",
@@ -261,7 +291,13 @@
      "kind": "library",
      "site": "https://www.vernonia-or.gov/departments/library/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Columbia County Emergency Management Program",
+    "url": "https://www.columbiacountyor.gov/departments/EmergencyManagement",
+    "alerts": "Columbia Alert Network",
+    "alerts_url": "https://columbiacountyor.gov/stay-informed"
+   }
   },
   "Coos": {
    "site": "https://www.co.coos.or.us/",
@@ -332,7 +368,13 @@
      "kind": "library",
      "site": "https://www.northbendoregon.gov/21062"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Coos County Emergency Management",
+    "url": "https://co.coos.or.us/emergency-management",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/892807736724057/new"
+   }
   },
   "Crook": {
    "site": "https://www.crookcountyor.gov/",
@@ -353,7 +395,16 @@
      "kind": "library",
      "site": "https://crooklibraryor.gov/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Crook County Emergency Management (Sheriff's Office Special Services)",
+    "url": "https://www.crookcountyor.gov/1556/Crook-County-Emergency-Management",
+    "alerts": "Everbridge",
+    "alerts_url": "https://www.alertcrookcounty.org/",
+    "zones": "Find your evacuation zone (Genasys Protect)",
+    "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
+    "zones_url": "https://protect.genasys.com"
+   }
   },
   "Curry": {
    "site": "https://www.co.curry.or.us/",
@@ -417,7 +468,13 @@
      "kind": "library",
      "site": "https://www.portorfordlibrary.gov/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Curry County Emergency Management",
+    "url": "https://www.currycountyor.gov/departments/emergency_management/index.php",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/892807736723773/new"
+   }
   },
   "Deschutes": {
    "site": "https://www.deschutes.org/",
@@ -441,7 +498,16 @@
      "kind": "esd",
      "site": "https://www.hdesd.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Deschutes County Sheriff's Office Emergency Management",
+    "url": "https://sheriff.deschutes.org/services/emergency-management/",
+    "alerts": "Deschutes Alerts",
+    "alerts_url": "https://member.everbridge.net/892807736723736/login",
+    "zones": "Current evacuations map",
+    "zones_es": "Mapa de evacuaciones actuales",
+    "zones_url": "https://www.deschutes.org/emergency"
+   }
   },
   "Douglas": {
    "site": "https://douglascountyor.gov/",
@@ -533,7 +599,13 @@
      "kind": "library",
      "site": "https://cityofroseburg.org/departments/library"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Douglas County Emergency Management Department",
+    "url": "https://douglascountyor.gov/856/Emergency-Management",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/802098027429896/login"
+   }
   },
   "Gilliam": {
    "site": "https://www.co.gilliam.or.us/",
@@ -568,7 +640,13 @@
      "kind": "library",
      "site": "https://www.gilliamcountyor.gov/government/library/index.php"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Gilliam County Sheriff's Office Emergency Management",
+    "url": "https://www.gilliamcountyor.gov/government/offices/sheriff/emergency_management.php",
+    "alerts": "Frontier Regional 911 alerts",
+    "alerts_url": "https://member.everbridge.net/index/892807736724035#/login"
+   }
   },
   "Grant": {
    "site": "https://gcoregonlive.com/",
@@ -605,7 +683,11 @@
      "kind": "library",
      "site": "https://grantcountylibrary.net/"
     }
-   ]
+   ],
+   "emergency": {
+    "alerts": "OR-Alert",
+    "alerts_url": "https://oralert.gov/"
+   }
   },
   "Harney": {
    "site": "https://www.harneycountyor.gov/",
@@ -638,7 +720,13 @@
      "kind": "library",
      "site": "https://www.harneycountylibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Harney County Emergency Management Services",
+    "url": "https://harneycountyor.gov/emergency-management/",
+    "alerts": "OR-Alert",
+    "alerts_url": "https://oralert.gov/"
+   }
   },
   "Hood River": {
    "site": "https://www.hoodrivercounty.gov/",
@@ -664,7 +752,16 @@
      "kind": "port",
      "site": "https://www.portofhoodriver.com/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Hood River County Emergency Management (Hood River Ready)",
+    "url": "https://ready.hoodrivercounty.gov/",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/892807736721762/new",
+    "zones": "Live emergency map",
+    "zones_es": "Mapa de emergencias en vivo",
+    "zones_url": "https://perimetermap.com/Hood-river-OR"
+   }
   },
   "Jackson": {
    "site": "https://www.jacksoncountyor.gov/",
@@ -712,7 +809,16 @@
      "kind": "esd",
      "site": "https://www.soesd.k12.or.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Jackson County Emergency Management",
+    "url": "https://jacksoncountyor.gov/departments/emergency_management/index.php",
+    "alerts": "Jackson Alerts",
+    "alerts_url": "https://member.everbridge.net/76864345342052/new",
+    "zones": "Know your zone",
+    "zones_es": "Conozca su zona de evacuación",
+    "zones_url": "https://jacksoncountyor.gov/departments/emergency_management/know_your_zone.php"
+   }
   },
   "Jefferson": {
    "site": "https://www.jeffco.net/",
@@ -740,7 +846,13 @@
      "kind": "esd",
      "site": "https://jcesd.k12.or.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Jefferson County Sheriff's Office",
+    "url": "https://www.jeffersoncountyor.gov/sheriff",
+    "alerts": "Frontier Regional Alert",
+    "alerts_url": "https://www.jeffersoncountyor.gov/sheriff/page/citizen-emergency-notification-system"
+   }
   },
   "Josephine": {
    "site": "https://www.co.josephine.or.us/",
@@ -760,7 +872,16 @@
      "kind": "esd",
      "site": "https://www.soesd.k12.or.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Josephine County Emergency Management",
+    "url": "https://www.josephinecounty.gov/departments/emergency_management/index.php",
+    "alerts": "Citizen Alert",
+    "alerts_url": "https://member.everbridge.net/1332612387832182/ov",
+    "zones": "Find your evacuation zone (Genasys Protect)",
+    "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
+    "zones_url": "https://protect.genasys.com/search"
+   }
   },
   "Klamath": {
    "site": "https://www.klamathcounty.org/",
@@ -785,7 +906,11 @@
      "kind": "library",
      "site": "https://www.klamathlibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/730354893717522/login"
+   }
   },
   "Lake": {
    "site": "https://www.lakecountyor.org/",
@@ -822,7 +947,11 @@
      "kind": "library",
      "site": "https://www.lakecountylibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "alerts": "OR-Alert",
+    "alerts_url": "https://www.lakecountyor.org/sign_up_for_or-alerts/index.php"
+   }
   },
   "Lane": {
    "site": "https://www.lanecounty.org/",
@@ -908,7 +1037,16 @@
      "kind": "library",
      "site": "https://junctioncity.ploud.net/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Lane County Emergency Management",
+    "url": "https://www.lanecountyor.gov/government/county_departments/emergency_management",
+    "alerts": "Lane Alerts",
+    "alerts_url": "https://member.everbridge.net/337829242601799/login",
+    "zones": "Tsunami evacuation zones (coast)",
+    "zones_es": "Zonas de evacuación por tsunami (costa)",
+    "zones_url": "https://nvs.nanoos.org/TsunamiEvac"
+   }
   },
   "Lincoln": {
    "site": "https://www.co.lincoln.or.us/",
@@ -973,7 +1111,16 @@
      "kind": "library",
      "site": "https://www.yachatsoregon.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Lincoln County Sheriff's Office Emergency Management",
+    "url": "https://www.co.lincoln.or.us/708/Emergency-Management",
+    "alerts": "Lincoln Alerts",
+    "alerts_url": "https://member.everbridge.net/892807736721689/new",
+    "zones": "Tsunami evacuation zones",
+    "zones_es": "Zonas de evacuación por tsunami",
+    "zones_url": "https://nvs.nanoos.org/TsunamiEvac"
+   }
   },
   "Linn": {
    "site": "https://www.linncountyor.gov/",
@@ -1039,7 +1186,13 @@
      "kind": "library",
      "site": "https://www.sweethomeor.gov/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Linn County Sheriff's Office Emergency Management",
+    "url": "https://www.linnsheriff.org/community-resources/emergency-preparedness/",
+    "alerts": "Linn-Benton ALERT",
+    "alerts_url": "https://member.everbridge.net/index/453003085613276#/signup"
+   }
   },
   "Malheur": {
    "site": "https://www.malheurco.org/",
@@ -1106,7 +1259,13 @@
      "kind": "library",
      "site": "https://www.ontariocommunitylibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Malheur County Sheriff's Office Emergency Management",
+    "url": "https://sheriff.malheurco.org/home/divisions/emergency-management/",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/148882356961282/new"
+   }
   },
   "Marion": {
    "site": "https://www.co.marion.or.us/",
@@ -1188,7 +1347,13 @@
      "kind": "library",
      "site": "https://www.staytonoregon.gov/page/library_home"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Marion County Emergency Management",
+    "url": "https://co.marion.or.us/PW/EmergencyManagement",
+    "alerts": "Marion-Polk Alerts",
+    "alerts_url": "https://member.everbridge.net/892807736721950/login"
+   }
   },
   "Morrow": {
    "site": "https://www.co.morrow.or.us/",
@@ -1223,7 +1388,13 @@
      "kind": "library",
      "site": "https://www.otld.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Morrow County Emergency Management",
+    "url": "https://www.morrowcountyor.gov/emergency",
+    "alerts": "Everbridge",
+    "alerts_url": "https://www.morrowcountyor.gov/sheriff/page/emergency-notifications"
+   }
   },
   "Multnomah": {
    "site": "https://multco.us/",
@@ -1299,6 +1470,12 @@
       "url": "https://multco.us/profile/vince-jones-dixon"
      }
     ]
+   },
+   "emergency": {
+    "office": "Multnomah County Office of Emergency Management",
+    "url": "https://multco.us/departments/office-emergency-management",
+    "alerts": "PublicAlerts",
+    "alerts_url": "https://www.publicalerts.org/signup"
    }
   },
   "Polk": {
@@ -1337,7 +1514,11 @@
      "kind": "library",
      "site": "https://www.ci.monmouth.or.us/pview.aspx?id=4742"
     }
-   ]
+   ],
+   "emergency": {
+    "alerts": "Marion-Polk Alerts",
+    "alerts_url": "https://member.everbridge.net/892807736721950/new"
+   }
   },
   "Sherman": {
    "site": "https://www.co.sherman.or.us/",
@@ -1358,7 +1539,13 @@
      "kind": "library",
      "site": "http://shermancountypsl.weebly.com/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Sherman County Emergency Services",
+    "url": "https://www.shermancountyor.gov/204/Emergency-Services",
+    "alerts": "Frontline Regional Alerts",
+    "alerts_url": "https://member.everbridge.net/892807736724035/login"
+   }
   },
   "Tillamook": {
    "site": "https://www.tillamookcounty.gov/",
@@ -1392,7 +1579,16 @@
      "kind": "library",
      "site": "https://www.tillabook.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Tillamook County Emergency Management",
+    "url": "https://www.tillamookcounty.gov/972/Emergency-Management",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/index/453003085611895",
+    "zones": "Tsunami evacuation zones",
+    "zones_es": "Zonas de evacuación por tsunami",
+    "zones_url": "https://nvs.nanoos.org/TsunamiEvac"
+   }
   },
   "Umatilla": {
    "site": "https://www.co.umatilla.or.us/",
@@ -1504,7 +1700,16 @@
      "kind": "library",
      "site": "https://www.cityofweston.org/departments/library"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Umatilla County Sheriff's Office Emergency Management",
+    "url": "https://co.umatilla.or.us/departments/sheriffs-office/emergency-management",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/2590041373147145/login",
+    "zones": "Find your evacuation zone (Genasys Protect)",
+    "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
+    "zones_url": "https://protect.genasys.com/en?lat=45.6881&lng=-118.4046&z=10.7"
+   }
   },
   "Union": {
    "site": "https://union-county.org/",
@@ -1555,7 +1760,13 @@
      "kind": "library",
      "site": "https://northpowderoregon.org/city-library/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Union County Emergency Services",
+    "url": "https://unioncountyor.gov/emergency-services/",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/index/964001114619905"
+   }
   },
   "Wallowa": {
    "site": "https://co.wallowa.or.us/",
@@ -1598,7 +1809,13 @@
      "kind": "library",
      "site": "https://galepages.com:443/wallowa"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Wallowa County Department of Emergency Services",
+    "url": "https://www.co.wallowa.or.us/emergency-services",
+    "alerts": "AlertSense",
+    "alerts_url": "https://public.alertsense.com/signup/?regioniD=1107"
+   }
   },
   "Wasco": {
    "site": "https://www.co.wasco.or.us/",
@@ -1637,7 +1854,13 @@
      "kind": "library",
      "site": "https://www.wascocountylibrary.com/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Wasco County Emergency Management",
+    "url": "https://www.wascocountyor.gov/departments/emergency_management/index.php",
+    "alerts": "Citizen Alert",
+    "alerts_url": "https://member.everbridge.net/453003085612392/login"
+   }
   },
   "Washington": {
    "site": "https://www.washingtoncountyor.gov/",
@@ -1714,7 +1937,13 @@
      "kind": "library",
      "site": "https://library.tualatinoregon.gov/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Washington County Emergency Management",
+    "url": "https://washingtoncountyor.gov/emergency",
+    "alerts": "PublicAlerts",
+    "alerts_url": "https://www.publicalerts.org/signup"
+   }
   },
   "Wheeler": {
    "site": "https://www.wheelercountyoregon.com/",
@@ -1743,7 +1972,16 @@
      "kind": "library",
      "site": "https://www.fossillibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Wheeler County Emergency Management",
+    "url": "https://www.wheelercountyoregon.com/emergency-management",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/index/892807736724035#/login",
+    "zones": "Find your evacuation zone (Genasys Protect)",
+    "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
+    "zones_url": "https://protect.genasys.com/"
+   }
   },
   "Yamhill": {
    "site": "https://www.co.yamhill.or.us/",
@@ -1813,7 +2051,13 @@
      "kind": "library",
      "site": "https://www.willaminaoregon.gov/departments/library/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Yamhill County Emergency Management",
+    "url": "https://yamhillcounty.gov/Directory.aspx?DID=7",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/index/892807736727638#/signup"
+   }
   }
  },
  "cities": {
