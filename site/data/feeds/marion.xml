@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T23:27:42-08:00</updated>
+  <updated>2026-11-29T03:58:18-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:ed8e2b7ebd70:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-28 18:30)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://www.woodburn-or.gov/Calendar.aspx?EID=937"/>
+    <summary>City of Woodburn · 2027-01-28 18:30 (PT) · City Hall, 270 Montgomery Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:6ebceb12fdd0:agenda</id>
     <title>Agenda posted: Quorum Notice - Miracle of Lights (2026-12-05 18:00)</title>

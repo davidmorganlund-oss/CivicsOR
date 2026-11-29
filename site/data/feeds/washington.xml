@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T23:27:42-08:00</updated>
+  <updated>2026-11-29T03:58:18-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:c9ed34e130bf:new</id>
+    <title>New meeting: Citizenship Class (2027-01-28 17:30)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a8e"/>
+    <summary>Washington County Cooperative Library Services · 2027-01-28 17:30 (PT) · Hillsboro Public Library, Brookwood, 2850 NE Brookwood Pkwy, Hillsboro</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cf92f9ccb15c:new</id>
+    <title>New meeting: Rural Roads Operations and Maintenance Advisory Committee (RROMAC) (2027-01-28 07:30)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13578"/>
+    <summary>Washington County · 2027-01-28 07:30 (PT) · Charles D. Cameron Public Services Building</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:549f76d0047a:new</id>
     <title>New meeting: Citizenship Class (2027-01-27 18:00)</title>

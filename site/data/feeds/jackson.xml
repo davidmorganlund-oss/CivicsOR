@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T23:27:42-08:00</updated>
+  <updated>2026-11-29T03:58:18-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:aa9d22d5bdec:new</id>
+    <title>New meeting: School Board Work Session (2027-01-28 18:30)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1537"/>
+    <summary>Ashland School District · 2027-01-28 18:30 (PT) · District Office, 885 Siskiyou Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:08a5d38bb472:new</id>
+    <title>New meeting: City Council Meeting (2027-01-28 18:00)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=855"/>
+    <summary>City of Central Point · 2027-01-28 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:153b5ecd4e93:new</id>
+    <title>New meeting: Housing &amp; Human Services Advisory Committee (2027-01-28 16:00)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1521/overview"/>
+    <summary>City of Ashland · 2027-01-28 16:00 (PT) · 51 Winburn Way, Ashland</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:bfce003e7ca2:new</id>
     <title>New meeting: Urban Forestry Committee Meeting (2027-01-27 18:30)</title>
