@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T23:15:09-08:00</updated>
+  <updated>2026-11-28T23:27:42-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:7da4460cc6d0:new</id>
@@ -12,6 +12,55 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5558/overview"/>
     <summary>Crook County · 2027-01-27 09:00 (PT) · 203 NE Court Street, Prineville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ed0e1080d6c1:agenda</id>
+    <title>Agenda posted: Board of Commissioners Special Meeting (2026-12-15 13:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5565/files/agenda/9982"/>
+    <summary>Crook County · 2026-12-15 13:00 (PT) · 320 NE Court Street, Prineville · On the agenda: 217-26-000166-PLNG-01 - Public Meeting Consideration of adopting the Hearing Officer's Decision as the County's Final Decision</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9f50a46a0ce4:agenda</id>
+    <title>Agenda posted: Planning Commission Regular Meeting (2026-12-09 16:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5516/files/agenda/9925"/>
+    <summary>Crook County · 2026-12-09 16:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Planning Commission position vacancy interviews and recommendation; 217-26-000141-PLNG Comprehensive Plan Amendment &amp; 217-26-000142-PLNG Zone Map Amendment; Community Development Updates</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:43cc909595c8:agenda</id>
+    <title>Agenda posted: Natural Resources Advisory Committee Meeting (2026-12-09 13:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5559/files/agenda/9965"/>
+    <summary>Crook County · 2026-12-09 13:00 (PT) · 510 SE Lynn Blvd, COCC Crook County Open Campus Building, Prineville · On the agenda: Agency updates (FS, BLM, OSP, ODFW) 45 min Wildfire, grazing, admin, recreation, timber harvest activity, etc; Discussion and possible recommendations to County Commission for Filling Committee member vacancies with terms to start Jan. 1, 2027 45 min</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a091e5b720ad:agenda</id>
+    <title>Agenda posted: Board of Commissioners Special Meeting (2026-12-08 13:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5549/files/agenda/9969"/>
+    <summary>Crook County · 2026-12-08 13:00 (PT) · 260 NW 2nd Street, Room 120, Prineville · On the agenda: Finance Committee Update; Overview of Five-Year Revenue and Expenditure Assumptions, including Implications for Property Tax Revenues; Mid-Year Updates &amp; Summaries of Goals and Progress ​</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:15f01b6123e1:agenda</id>
+    <title>Agenda posted: Board of Commissioners Regular Session Meeting (2026-12-02 09:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/4498/files/agenda/9976"/>
+    <summary>Crook County · 2026-12-02 09:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Consider Approval of Order 2026–48 In the Matter of Appointments to the Ag Extension Service District Advisory Board; Consider Approval of Order 2026–49 In the Matter of Appointments to the Budget Committee; Consider Approval of FY28 Budget Process Calendar</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:11a57e417d55:agenda</id>
+    <title>Agenda posted: Public Meeting of the SB 111 Deadly Physical Force Planning Authority (2026-12-01 09:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5563/files/agenda/9945"/>
+    <summary>Crook County · 2026-12-01 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Members of the Planning Authority; Review of Deadly Force Plan Requirements; Review of Deadly Force Plan</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:813b649255f3:agenda</id>
+    <title>Agenda posted: Crook County Budget Committee Selection Subcommittee Meeting (2026-11-30 16:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5564/files/agenda/9948"/>
+    <summary>Crook County · 2026-11-30 16:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Appoint Budget Subcommittee Chair; Review and Discussion of Applications; Motion for Recommendation</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:ed0e1080d6c1:new</id>
@@ -109,7 +158,7 @@
     <title>New meeting: Natural Resources Advisory Committee Meeting (2026-12-09 13:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5559/overview"/>
-    <summary>Crook County · 2026-12-09 13:00 (PT) · 510 SE Lynn Blvd, COCC Crook County Open Campus Building, Prineville</summary>
+    <summary>Crook County · 2026-12-09 13:00 (PT) · 510 SE Lynn Blvd, COCC Crook County Open Campus Building, Prineville · On the agenda: Agency updates (FS, BLM, OSP, ODFW) 45 min Wildfire, grazing, admin, recreation, timber harvest activity, etc; Discussion and possible recommendations to County Commission for Filling Committee member vacancies with terms to start Jan. 1, 2027 45 min</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:64a79496e1b5:new</id>
@@ -144,7 +193,7 @@
     <title>New meeting: Public Meeting of the SB 111 Deadly Physical Force Planning Authority (2026-12-01 09:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5563/overview"/>
-    <summary>Crook County · 2026-12-01 09:00 (PT) · 203 NE Court Street, Prineville</summary>
+    <summary>Crook County · 2026-12-01 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Members of the Planning Authority; Review of Deadly Force Plan Requirements; Review of Deadly Force Plan</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:813b649255f3:new</id>

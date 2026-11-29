@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T23:15:09-08:00</updated>
+  <updated>2026-11-28T23:27:42-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:eb1469cba982:new</id>
@@ -12,6 +12,20 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://wilsonvilleor.portal.civicclerk.com/event/1788/overview"/>
     <summary>City of Wilsonville · 2027-01-27 18:30 (PT) · Wilsonville Public Library, 8200 SW Wilsonville Road, Wilsonville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:12cb2897db9c:agenda</id>
+    <title>Agenda posted: City Commission Regular Meeting (first Wednesdays) (2026-12-02 19:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3569/files/agenda/9445"/>
+    <summary>City of Oregon City · 2026-12-02 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City · On the agenda: Please see the public comment guidelines below; Oregon Department of Transportation Update; Oregon City Watershed Council Annual Report</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:eec41709ba1f:agenda</id>
+    <title>Agenda posted: Library Board (2026-12-02 18:30)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/1787/files/agenda/6245"/>
+    <summary>City of Wilsonville · 2026-12-02 18:30 (PT) · Wilsonville Public Library, 8200 SW Wilsonville Road, Wilsonville · On the agenda: Initial FY28 Budget Discuccion; Work Plans/Goals; E-Books Presentation</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6141c499546d:new</id>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:15:09-08:00",
+ "generated": "2026-11-28T23:27:42-08:00",
  "events": [
   {
    "id": "9c01f97fcc6f",
@@ -99,7 +99,7 @@
    "all_day": false,
    "location": "Siskiyou Room, 51 Winburn Way, Ashland",
    "url": "https://ashlandor.portal.civicclerk.com/event/1553/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1553/files/agenda/3792",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -121,7 +121,7 @@
    "all_day": false,
    "location": "930 Chemawa Rd NE, Keizer",
    "url": "https://keizeror.portal.civicclerk.com/event/3509/overview",
-   "agenda_url": "",
+   "agenda_url": "https://keizeror.portal.civicclerk.com/event/3509/files/agenda/5934",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -161,7 +161,7 @@
    "all_day": false,
    "location": "203 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5564/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5564/files/agenda/9948",
    "note": "Crook County Budget Committee will hold a scheduled Selection Subcommittee Meeting on Monday, November 30, 2026, beginning at 4:00 PM, at the County Administration Conference Room, located at 203 NE Court Street, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Discussion Items: Introduction; Appoint Budget Subcommittee Chair; Review and Discussion of Applications; Motion for Recommendation; and adjournment of meeting. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website www.crookcountyor.gov. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Administration Office at 541-447-6555 or Will Van Vactor at administration@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting: https://crookcountyor.zoom.us/j/97536474869?pwd=szDiWPV87tByfxSyjtKSbshDmDhaPN.1 Meeting ID: 975 3647 4869 Passcode: 943151",
    "cancelled": false,
    "highlights": [
@@ -203,9 +203,15 @@
    "all_day": false,
    "location": "Council Chambers",
    "url": "https://ashlandor.portal.civicclerk.com/event/1035/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1035/files/agenda/3801",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Review and Discussion of Proposed Comprehensive Financial Management Policies"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://ashlandor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3801,plainText=false)"
   },
   {
    "id": "42571d748c40",
@@ -403,9 +409,17 @@
    "all_day": false,
    "location": "203 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5563/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5563/files/agenda/9945",
    "note": "Crook County will hold a public meeting of the SB 111 Deadly Physical Force Planning Authority on Tuesday, December 1, 2026, at 9:00 a.m. The meeting will be held in person in the County Administration Conference Room, located at 203 NE Court Street, Prineville, Oregon. Remote attendance will also be available for members of the public who wish to participate virtually. The agenda will include an introduction; identification of the members of the Planning Authority; review of Deadly Physical Force Plan requirements; review of the Deadly Physical Force Plan; and adjournment. Members of the public are welcome to attend in person. For questions or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County District Attorney Kari Hathorn at 541-447-4158 or email da.office@crookcountor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice.Join Zoom Meeting: https://crookcountyor.zoom.us/j/99254364782?pwd=nydLOgoTnQ7D1OUSBzcT8V98BYqa9Z.1 Meeting ID: 992 5436 4782Passcode: 909542",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Members of the Planning Authority",
+    "Review of Deadly Force Plan Requirements",
+    "Review of Deadly Force Plan"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://crookcoor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9945,plainText=false)"
   },
   {
    "id": "7d471f732ada",
@@ -773,7 +787,7 @@
    "all_day": false,
    "location": "CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats",
    "url": "https://yachatsor.portal.civicclerk.com/event/1194/overview",
-   "agenda_url": "",
+   "agenda_url": "https://yachatsor.portal.civicclerk.com/event/1194/files/agenda/11183",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -1101,7 +1115,7 @@
    "all_day": false,
    "location": "Council Chambers",
    "url": "https://ashlandor.portal.civicclerk.com/event/1061/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1061/files/agenda/3798",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -1126,9 +1140,11 @@
    "all_day": false,
    "location": "",
    "url": "https://boardmanor.portal.civicclerk.com/event/603/overview",
-   "agenda_url": "",
+   "agenda_url": "https://boardmanor.portal.civicclerk.com/event/603/files/agenda/1429",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://boardmanor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1429,plainText=false)"
   },
   {
    "id": "1721301a48e0",
@@ -1415,7 +1431,7 @@
    "all_day": false,
    "location": "200 City Circle Center, Boardman",
    "url": "https://boardmanor.portal.civicclerk.com/event/26/overview",
-   "agenda_url": "",
+   "agenda_url": "https://boardmanor.portal.civicclerk.com/event/26/files/agenda/1427",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -1706,7 +1722,7 @@
    "all_day": false,
    "location": "320 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/4498/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/4498/files/agenda/9976",
    "note": "Crook County Board of County Commissioners will hold its scheduled Regular Session meeting on Wednesday, December 2, 2026, beginning at 9:00 AM, at the Crook County Annex Meeting Room, located at 320 NE Court Street, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Consent Agenda: None Scheduled. Discussion Items: Consider Approval of Order 2026\u201348 In the Matter of Appointments to the Ag Extension Service District Advisory Board; Consider Approval of Order 2026\u201349 In the Matter of Appointments to the Budget Committee; Consider Approval of FY28 Budget Process Calendar; Review, Reading, and Approval of Horse Racing Grant Fund Spending and Procurement Requirements; Consideration of a 2-step increase for Public Health Modernization Manager; Consider Adoption of Policy Designating Budget Committee Citizen Members to Serve as the Elected Official Compensation Committee; Consider Approval of Albertsons Opioid Class Action Settlement Agreement; Consider Approval of Staff Recommendation from RFP for Health Benefits Consultant; Transient Room Tax (TRT) Ordinance Overview. Scheduled Appearances: County Staff. Executive Session: None Scheduled. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website www.crookcountyor.gov. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Administration Office at 541-447-6555 or Eric Blaine at Eric.Blaine@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting: https://crookcountyor.zoom.us/j/95426126858?pwd=U0x4bVYvK0VqZmxJNWNDeXl5TUxKQT09 Meeting ID: 954 2612 6858 Passcode: 178149",
    "cancelled": false,
    "highlights": [
@@ -2253,7 +2269,7 @@
    "all_day": false,
    "location": "206 N Main Street, PO Box 220, Toledo",
    "url": "https://toledoor.portal.civicclerk.com/event/1720/overview",
-   "agenda_url": "",
+   "agenda_url": "https://toledoor.portal.civicclerk.com/event/1720/files/agenda/6680",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -2343,7 +2359,7 @@
    "all_day": false,
    "location": "1175 E Main Street, Ashland",
    "url": "https://ashlandor.portal.civicclerk.com/event/1311/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1311/files/agenda/3794",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -2515,7 +2531,7 @@
    "all_day": false,
    "location": "City Council Chambers, 206 N Main Street, Toledo",
    "url": "https://toledoor.portal.civicclerk.com/event/94/overview",
-   "agenda_url": "",
+   "agenda_url": "https://toledoor.portal.civicclerk.com/event/94/files/agenda/6682",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -2600,7 +2616,7 @@
    "all_day": false,
    "location": "Wilsonville Public Library, 8200 SW Wilsonville Road, Wilsonville",
    "url": "https://wilsonvilleor.portal.civicclerk.com/event/1787/overview",
-   "agenda_url": "",
+   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/1787/files/agenda/6245",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -2680,7 +2696,7 @@
    "all_day": false,
    "location": "Hanlon Commission Chambers, 1234 Linn Ave, Oregon City",
    "url": "https://oregoncityor.portal.civicclerk.com/event/3569/overview",
-   "agenda_url": "",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3569/files/agenda/9445",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -3076,7 +3092,7 @@
    "all_day": false,
    "location": "Council Chambers, 1175 E. Main Street",
    "url": "https://ashlandor.portal.civicclerk.com/event/1437/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1437/files/agenda/3796",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -3137,9 +3153,11 @@
    "all_day": false,
    "location": "930 Chemawa Road NE, City Council Chambers, Keizer",
    "url": "https://keizeror.portal.civicclerk.com/event/3542/overview",
-   "agenda_url": "",
+   "agenda_url": "https://keizeror.portal.civicclerk.com/event/3542/files/agenda/5937",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://keizeror.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5937,plainText=false)"
   },
   {
    "id": "1c1749bfc1ad",
@@ -3155,9 +3173,18 @@
    "all_day": false,
    "location": "City Hall, 225 S. Main, Warrenton",
    "url": "https://warrentonor.portal.civicclerk.com/event/47/overview",
-   "agenda_url": "",
+   "agenda_url": "https://warrentonor.portal.civicclerk.com/event/47/files/agenda/6385",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "DCR-2026-03 \u2013 RV parks text amendment",
+    "Business Items \u2013 None",
+    "Discussion Items \u2013 None"
+   ],
+   "highlights_more": 3,
+   "agenda_text": "DCR-2026-03 \u2013 RV parks text amendment \u00b7 Business Items \u2013 None \u00b7 Discussion Items \u2013 None \u00b7 Via Zoom: Register with the Secretary at planning@warrentonoregon.us no later than 3:00 PM the day of the meeting. Please ensure that your\u2026 \u00b7 Written: Submit via e-mail to the Secretary at planning@warrentonoregon.us no later than 3:00 PM the day of the meeting. The Planning\u2026 \u00b7 Attendance",
+   "agenda_read": 1,
+   "agenda_src": "https://warrentonor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6385,plainText=false)"
   },
   {
    "id": "386c371819f0",
@@ -3270,9 +3297,11 @@
    "all_day": false,
    "location": "Lot north of 6489 14th Avenue NE, Keizer",
    "url": "https://keizeror.portal.civicclerk.com/event/3527/overview",
-   "agenda_url": "",
+   "agenda_url": "https://keizeror.portal.civicclerk.com/event/3527/files/agenda/5861",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://keizeror.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5861,plainText=false)"
   },
   {
    "id": "35fa252dc715",
@@ -3726,7 +3755,7 @@
    "all_day": false,
    "location": "260 NW 2nd Street, Room 120, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5549/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5549/files/agenda/9969",
    "note": "Crook County Board of County Commissioners will hold a Special Meeting, on Tuesday, December 8, 2026, beginning at 1:00 PM, at the Crook County Justice Center, Room 120, located at 260 NW 2nd Street, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Discussion Items: Introduction; Finance Committee Update; Overview of Five-Year Revenue and Expenditure Assumptions, including Implications for Property Tax Revenues; Mid-Year Updates & Summaries of Goals and Progress; Discussion. Scheduled Appearances: Julie Thompson, Commissioner-Elect; Galan Carter, Crook County Treasurer; Jessica Barnes, Treasurer-Elect; Scott Tibbs, Crook County Budget Committee Member. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website https://crookcountyor.gov/. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Administration Office at 541-447-6555 or Eric Blaine at Eric.Blaine@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting: https://crookcountyor.zoom.us/j/97536474869?pwd=szDiWPV87tByfxSyjtKSbshDmDhaPN.1 Meeting ID: 975 3647 4869 Passcode: 943151",
    "cancelled": false,
    "highlights": [
@@ -4452,9 +4481,16 @@
    "all_day": false,
    "location": "510 SE Lynn Blvd, COCC Crook County Open Campus Building, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5559/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5559/files/agenda/9965",
    "note": "Crook County Natural Resources Advisory Committee will hold its regularly scheduled meeting December 9, 2026, beginning at 1:00 p.m., COCC Crook County Open Campus Building, 510 SE Lynn Blvd., Prineville Oregon 97754. The principal subject(s) anticipated to be discussed are: Approve Minutes; Management updates from Forest Service, BLM, Oregon State Parks and the Oregon Dept of Fish and Wildlife. New business items are review and possible recommendation to County Commission to fill Committee member vacancies beginning Jan 1, 2027. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website https://www.crookcountyor.gov and click on the meeting agendas and packets tab. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Natural Resources Office, Tim Deboodt @ 541-903-5903 or tim.deboodt@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting https://crookcountyor.zoom.us/j/98008797992?pwd=bOf2rhov9xnTY04eaaAQfzK8NZ70PZ.1 Meeting ID: 980 0879 7992 Passcode: 386848 Phone: 1-253-215-8782",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Agency updates (FS, BLM, OSP, ODFW) 45 min Wildfire, grazing, admin, recreation, timber harvest activity, etc",
+    "Discussion and possible recommendations to County Commission for Filling Committee member vacancies with terms to start Jan. 1, 2027 45 min"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://crookcoor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9965,plainText=false)"
   },
   {
    "id": "8e4095d0afbe",
@@ -4489,7 +4525,7 @@
    "all_day": false,
    "location": "320 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5516/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5516/files/agenda/9925",
    "note": "Notice is hereby given that the Crook County Planning Commission will hold a public meeting at 4:00 PM on Wednesday, December 9, 2026, to consider the following: Consent Agenda: Minutes. Discussion Items: Planning Commission position vacancy interviews and recommendation. Continuation for Deliberations Only: 217-26-000141-PLNG Comprehensive Plan Text Amendment & 217-26-000142-PLNG Zone Map Amendment; see below for info. Other Business: Community Development Updates.",
    "cancelled": false,
    "highlights": [
@@ -6032,7 +6068,7 @@
    "all_day": false,
    "location": "320 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5565/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5565/files/agenda/9982",
    "note": "Crook County Board of County Commissioners will hold a Special Meeting, on Tuesday, December 15, 2026, beginning at 1:00 PM, at the Crook County Annex Meeting Room, located at 320 NE Court Street, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Discussion items: 217-26-000166-PLNG-01 - Public Meeting Consideration of adopting the Hearing Officer's Decision as the County's Final Decision. Scheduled Appearances: None scheduled. Executive Session: None scheduled. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website https://crookcountyor.gov/. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Administration Office at 541-447-6555 or Eric Blaine at Eric.Blaine@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting: https://crookcountyor.zoom.us/j/96303112163?pwd=PrNobWVtkbBfBK6NHHCaklUpo22agl.1 Meeting ID: 963 0311 2163 Passcode: 546015",
    "cancelled": false,
    "highlights": [
@@ -7395,7 +7431,7 @@
    "all_day": false,
    "location": "200 City Center Circle, Boardman",
    "url": "https://boardmanor.portal.civicclerk.com/event/606/overview",
-   "agenda_url": "",
+   "agenda_url": "https://boardmanor.portal.civicclerk.com/event/606/files/agenda/1431",
    "note": "Planning Commission Meeting",
    "cancelled": false,
    "highlights": [
@@ -8081,7 +8117,7 @@
    "all_day": false,
    "location": "City Council Chambers, 206 N Main Street, Toledo",
    "url": "https://toledoor.portal.civicclerk.com/event/133/overview",
-   "agenda_url": "",
+   "agenda_url": "https://toledoor.portal.civicclerk.com/event/133/files/agenda/4667",
    "note": "",
    "cancelled": true
   },

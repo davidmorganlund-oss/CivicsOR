@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T23:15:09-08:00</updated>
+  <updated>2026-11-28T23:27:42-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:02dc2454451b:new</id>
@@ -12,6 +12,34 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://toledoor.portal.civicclerk.com/event/134/overview"/>
     <summary>City of Toledo · 2027-01-27 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c4bb34ecba36:agenda</id>
+    <title>Agenda posted: City Council Work Session - *CANCELLED* (2026-12-23 18:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/133/files/agenda/4667"/>
+    <summary>City of Toledo · 2026-12-23 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:566c63a66966:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-02 18:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/94/files/agenda/6682"/>
+    <summary>City of Toledo · 2026-12-02 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo · On the agenda: Comments; Request for Council Action; Tracker</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bf93ff97045f:agenda</id>
+    <title>Agenda posted: Urban Renewal Agency Meeting (2026-12-02 17:30)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/1720/files/agenda/6680"/>
+    <summary>City of Toledo · 2026-12-02 17:30 (PT) · 206 N Main Street, PO Box 220, Toledo · On the agenda: Comments ​​​​; Discussion; Urban Renewal Agency 5-year Plan Update</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c1e96e17dc29:agenda</id>
+    <title>Agenda posted: Community Spaces Committee Meeting (2026-12-01 14:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/1194/files/agenda/11183"/>
+    <summary>City of Yachats · 2026-12-01 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: Public Restroom Demo - NIUToilet; Goals and CIP Projects; Volunteer Appreciation Party - December 9</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:60c7202d372f:cancelled</id>

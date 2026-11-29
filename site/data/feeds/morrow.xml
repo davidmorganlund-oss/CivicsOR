@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-28T23:15:09-08:00</updated>
+  <updated>2026-11-28T23:27:42-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:ff3557c914c9:agenda</id>
+    <title>Agenda posted: Planning Commission (2026-12-17 18:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/606/files/agenda/1431"/>
+    <summary>City of Boardman · 2026-12-17 18:00 (PT) · 200 City Center Circle, Boardman · On the agenda: RVW26-000062: Chris Baugh Architect, applicant, Tyler Spencer, owner. Property is described as tax lot 4400 of Assessor’s Map 4N 25E 09DB…; Boardman Comprehensive Plan: City of Boardman, applicant. This request is to replace the Comprehensive Plan, adopt a Comprehensive Plan…; Planning Official Update</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7159f542e227:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-01 19:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/26/files/agenda/1427"/>
+    <summary>City of Boardman · 2026-12-01 19:00 (PT) · 200 City Circle Center, Boardman · On the agenda: Morrow County School District - Boardman; Boardman Chamber of Commerce; Boardman Community Development Association</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8701e291df4e:agenda</id>
+    <title>Agenda posted: City Council Workshop (2026-12-01 18:00)</title>
+    <updated>2026-11-28T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/603/files/agenda/1429"/>
+    <summary>City of Boardman · 2026-12-01 18:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:ff3557c914c9:new</id>
     <title>New meeting: Planning Commission (2026-12-17 18:00)</title>
