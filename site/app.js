@@ -27,7 +27,7 @@
       noneType: 'Nothing of this type is listed for these dates. Try another filter or show more weeks.',
       noneLoaded: 'No events are loaded yet. The calendar fills in after its first nightly run.',
       noneSearch: function (q) { return 'No upcoming meetings mention “' + q + '” here. Agendas post a few days ahead, so check back, or try a broader word or all of Oregon.'; },
-      allState: 'All of Oregon', county: function (c) { return c + ' County'; }, linksOnly: ' (links only)',
+      allState: 'All of Oregon', pickYourCounty: 'Pick your county', county: function (c) { return c + ' County'; }, linksOnly: ' (links only)',
       coverage: function (n) { return 'Meetings from ' + n + ' of Oregon’s 36 counties so far, and links for the rest.'; },
       cantRead: function (c) { return 'We can’t read ' + c + ' County’s meeting calendar yet'; },
       cantReadText: 'The county posts its board’s meetings and agendas on its own website. Until we can add them here, that’s the place to check. Oregon’s Public Meetings Law requires notice of every meeting, with a list of the main subjects it expects to take up.',
@@ -65,7 +65,7 @@
       noneType: 'No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre más semanas.',
       noneLoaded: 'Todavía no hay reuniones cargadas. El calendario se llena después de su primera actualización nocturna.',
       noneSearch: function (q) { return 'Ninguna reunión próxima menciona “' + q + '” aquí. Las agendas se publican unos días antes, así que vuelva a revisar, o pruebe una palabra más general o todo Oregon. Las agendas están en inglés.'; },
-      allState: 'Todo Oregon', county: function (c) { return 'Condado de ' + c; }, linksOnly: ' (solo enlaces)',
+      allState: 'Todo Oregon', pickYourCounty: 'Elija su condado', county: function (c) { return 'Condado de ' + c; }, linksOnly: ' (solo enlaces)',
       coverage: function (n) { return 'Reuniones de ' + n + ' de los 36 condados de Oregon, y enlaces para los demás.'; },
       cantRead: function (c) { return 'Todavía no podemos leer el calendario del condado de ' + c; },
       cantReadText: 'El condado publica las reuniones y agendas de su junta en su propio sitio web. Hasta que podamos agregarlas aquí, revise allí. La Ley de Reuniones Públicas de Oregon exige avisar de cada reunión, con una lista de los temas principales que se esperan tratar.',
@@ -317,7 +317,15 @@
   }
   function showingPicks() { return !state.county && !state.q && state.cat === 'all' && !state.full; }
 
+  // Before a county is picked, the county menu asks for one. Once a county
+  // is picked, the same first choice reads as the way back to the whole state.
+  function labelAll() {
+    var o = $('county') && $('county').options[0];
+    if (o && o.value === '') o.text = state.county ? S.allState : S.pickYourCounty;
+  }
+
   function render() {
+    labelAll();
     var list = $('list');
     list.textContent = '';
     // Within each day: meetings with a posted time first, in time order; then
@@ -444,6 +452,7 @@
     var sel = $('county');
     sel.textContent = '';
     sel.appendChild(new Option(S.allState, ''));
+    labelAll();
     all.sort().forEach(function (c) {
       sel.appendChild(new Option(S.county(c) + (counties[c] ? '' : S.linksOnly), c, false, c === state.county));
     });
