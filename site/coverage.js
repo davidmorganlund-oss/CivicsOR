@@ -12,19 +12,24 @@
     fetch('data/status.json').then(function (r) { return r.json(); }),
     fetch('data/local.json').then(function (r) { return r.json(); }).catch(function () { return {}; })
   ]).then(function (res) {
-    var sources = res[0].sources || [], local = res[1] || {};
+    var all = res[0].sources || [], local = res[1] || {};
+    // Sources whose sites ask automated readers to stay out are listed as
+    // links to their own agenda pages, not counted as calendars we read.
+    var sources = all.filter(function (s) { return s.state !== 'link'; });
     var by = {};
-    sources.forEach(function (s) { (by[s.county || 'Statewide'] = by[s.county || 'Statewide'] || []).push(s); });
+    all.forEach(function (s) { (by[s.county || 'Statewide'] = by[s.county || 'Statewide'] || []).push(s); });
     var counties = Object.keys(local.counties || {}).sort();
-    var withData = counties.filter(function (c) { return by[c]; }).length;
+    var withData = counties.filter(function (c) { return (by[c] || []).some(function (s) { return s.state !== 'link'; }); }).length;
     $('cov-summary').textContent = sources.length + ' public calendars read every night, covering ' + withData +
       ' of Oregon’s 36 counties, plus the Oregon Legislature. Last run ' + day(res[0].generated) + '.';
     var list = $('cov-list');
     ['Statewide'].concat(counties).forEach(function (c) {
       var rows = by[c] || [];
+      var read = rows.filter(function (s) { return s.state !== 'link'; }).length, linked = rows.length - read;
       var box = el('details', 'card cov');
       var sum = el('summary', null, (c === 'Statewide' ? 'Statewide' : c + ' County') + ' · ' +
-        (rows.length ? rows.length + (rows.length === 1 ? ' calendar' : ' calendars') : 'links only'));
+        (read ? read + (read === 1 ? ' calendar' : ' calendars') : 'links only') +
+        (read && linked ? ', ' + linked + (linked === 1 ? ' link' : ' links') : ''));
       box.appendChild(sum);
       if (!rows.length) {
         var info = (local.counties || {})[c] || {};
@@ -37,6 +42,11 @@
           var li = el('li');
           var name = el('a', null, s.name); name.href = s.homepage || '#'; name.rel = 'noopener';
           li.appendChild(name);
+          if (s.state === 'link') {
+            li.appendChild(el('span', 'cov-state', ' · its site asks automated readers not to copy its meetings, so we link to its own agenda page'));
+            ul.appendChild(li);
+            return;
+          }
           var ok = s.state === 'ok' || s.state === 'quiet';
           li.appendChild(el('span', 'cov-state' + (ok ? '' : ' warn'),
             ok ? ' · read ' + day(s.last_success || s.checked) : ' · couldn’t reach since ' + day(s.failing_since || s.checked) + '; showing what it listed before'));

@@ -115,6 +115,9 @@ def make_event(src, *, title, start, end=None, all_day=False, location="", url="
 # the check below is unchanged. When it is on, every request checks the host's
 # robots.txt first (cached per run), and a disallowed address fails with a
 # clear message instead of being fetched.
+# Exception, decided 2026-11-30: CivicWeb and Diligent Community portals are
+# always checked (fetch_civicweb), and a portal that disallows us is shown as
+# a link to its own agenda page instead of having its meetings copied.
 # Paths are compared without regard to case, because these government sites
 # run on servers that ignore case (a rule for /common/modules/icalendar/ is
 # meant to cover /common/modules/iCalendar/ too).
@@ -157,8 +160,9 @@ def robots_rules(host_url):
     return rules
 
 
-def check_robots(url):
-    if not RESPECT_ROBOTS:
+def check_robots(url, always=False):
+    """always: check even with RESPECT_ROBOTS off (CivicWeb portals, below)."""
+    if not (RESPECT_ROBOTS or always):
         return
     from urllib.parse import urlsplit
     rules = robots_rules(url)
@@ -989,6 +993,11 @@ def normalize_civicweb(src, rows, tz):
 
 
 def fetch_civicweb(src, start_day, end_day, tz):
+    # CivicWeb and Diligent Community portals ask automated readers to stay
+    # out (robots.txt). David Lund decided on 2026-11-30 to honor that for
+    # these portals: the source is then listed as a link to its portal instead
+    # of having its meetings copied (main(), state "link").
+    check_robots(f"https://{src['tenant']}.civicweb.net/Services/MeetingsService.svc/meetings", always=True)
     rows = get(f"https://{src['tenant']}.civicweb.net/Services/MeetingsService.svc/meetings",
                {"from": start_day.isoformat(), "to": end_day.isoformat(), "loadmore": "false"}).json()
     return normalize_civicweb(src, rows, tz)
@@ -2462,7 +2471,7 @@ def main() -> int:
     all_events, statuses = [], []
     for src in cfg["sources"]:
         status = {"id": src["id"], "name": src["name"], "homepage": src.get("homepage", ""),
-                  "county": src["county"],
+                  "county": src["county"], "area": src.get("area", ""),
                   "checked": now.isoformat(timespec="seconds")}
         src.setdefault("timezone", default_tz)
         tz = ZoneInfo(src["timezone"])
@@ -2477,6 +2486,13 @@ def main() -> int:
             # The first night it went quiet, so a long silence can be flagged (alerts.py).
             status["quiet_since"] = "" if found else (
                 previous.get(src["id"], {}).get("quiet_since") or now.date().isoformat())
+        except RobotsBlocked as exc:
+            # The site asks automated readers to stay out. List none of its
+            # meetings and let the pages link to its own agenda portal instead.
+            # Not an outage, so no alert.
+            found = []
+            status.update(ok=True, count=0, state="link", quiet_since="", failing_since="",
+                          last_success="", error=str(exc)[:300])
         except Exception as exc:  # one bad source must not sink the rest
             # Keep showing what we had, so a one-night outage doesn't blank a city.
             # Not when the site's robots.txt now asks us to stay out, though:

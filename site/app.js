@@ -44,7 +44,10 @@
       picksHeading: 'This week across Oregon',
       picksRange: function (a, b) { return 'A few highlights, ' + a + ' to ' + b; },
       picksNote: 'A few meetings worth knowing about across Oregon this week. Pick your county above to see everything near you.',
-      seeAll: 'See every meeting across Oregon'
+      seeAll: 'See every meeting across Oregon',
+      moreIn: function (where) { return 'More meetings in ' + where; },
+      portalsOne: 'This one posts its meetings and agendas only on its own site, which asks automated readers like ours not to copy them. Check there:',
+      portalsMany: 'These post their meetings and agendas only on their own sites, which ask automated readers like ours not to copy them. Check there:'
     },
     es: {
       all: 'Todo', council: 'Concejos y comisiones', hearing: 'Audiencias públicas', legislature: 'Legislatura de Oregon',
@@ -82,7 +85,10 @@
       picksHeading: 'Esta semana en todo Oregon',
       picksRange: function (a, b) { return 'Algunas reuniones destacadas, del ' + a + ' al ' + b; },
       picksNote: 'Algunas reuniones que vale la pena conocer en Oregon esta semana. Elija su condado arriba para ver todo lo que hay cerca de usted.',
-      seeAll: 'Ver todas las reuniones de Oregon'
+      seeAll: 'Ver todas las reuniones de Oregon',
+      moreIn: function (where) { return 'Más reuniones en ' + where; },
+      portalsOne: 'Este publica sus reuniones y agendas solo en su propio sitio, que pide a lectores automáticos como el nuestro que no las copien. Consulte ahí (en inglés):',
+      portalsMany: 'Estos publican sus reuniones y agendas solo en sus propios sitios, que piden a lectores automáticos como el nuestro que no las copien. Consulte ahí (en inglés):'
     }
   }[LANG];
 
@@ -372,6 +378,9 @@
       list.appendChild(card(e));
     });
 
+    var links = state.county && !highlightsOnly ? portals() : [];
+    if (links.length) list.appendChild(portalsCard(links));
+
     var lastKey = state.events.length ? state.events[state.events.length - 1].start.slice(0, 10) : from;
     $('more').hidden = !!state.q || highlightsOnly || to >= lastKey;
     Array.prototype.forEach.call($('chips').children, function (b) {
@@ -446,7 +455,7 @@
   // offer places that have meetings here.
   function fillCounties() {
     var counties = {};
-    state.sources.forEach(function (s) { if (s.county && s.county !== 'Statewide') counties[s.county] = true; });
+    state.sources.forEach(function (s) { if (s.county && s.county !== 'Statewide' && s.state !== 'link') counties[s.county] = true; });
     var all = Object.keys(state.local.counties || {});
     if (!all.length) all = Object.keys(counties);
     var sel = $('county');
@@ -474,6 +483,28 @@
       a.href = href; a.rel = 'noopener';
       box.appendChild(a);
     }
+    return box;
+  }
+  // Places whose sites ask automated readers to stay out: their meetings
+  // aren't copied here, so point to their own agenda pages instead.
+  function portals() {
+    return state.sources.filter(function (s) {
+      return s.state === 'link' && safeUrl(s.homepage) && s.county === state.county &&
+        (!state.city || !s.area || s.area === 'countywide' || s.area.toLowerCase() === state.city.toLowerCase());
+    }).sort(function (a, b) { return a.name.localeCompare(b.name); });
+  }
+  function portalsCard(rows) {
+    var box = el('div', 'card notice-card portals');
+    box.appendChild(el('h3', null, S.moreIn(state.city || (LANG === 'es' ? 'el condado de ' + state.county : S.county(state.county)))));
+    box.appendChild(el('p', null, rows.length === 1 ? S.portalsOne : S.portalsMany));
+    var ul = el('ul', 'portal-links');
+    rows.forEach(function (s) {
+      var a = el('a', 'link', s.name);
+      a.href = safeUrl(s.homepage); a.rel = 'noopener';
+      if (LANG === 'es') a.hreflang = 'en';
+      var li = el('li'); li.appendChild(a); ul.appendChild(li);
+    });
+    box.appendChild(ul);
     return box;
   }
   function fillCities() {
