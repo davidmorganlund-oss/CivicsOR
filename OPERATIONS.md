@@ -47,10 +47,15 @@ server, database or paid service.
 5. **Add it** to `pipeline/sources.yml`. The comment at the top of that file lists the
    fields. Push; the next run picks it up.
 
-CivicWeb and Diligent Community portals are read only where their robots.txt allows
-it, even though the global robots rule is off (decided November 30, 2026). A portal
-that disallows us shows as a link (state "link" in status.json): a "More meetings in …"
-box on the calendar and a line on the coverage page.
+CivicWeb and Diligent Community portals are read like every other source, even
+though their robots.txt disallows automated readers (decided November 30, 2026, the
+same night they were briefly switched to links only). Both run the same software:
+a CivicWeb source gives its `tenant` (`<tenant>.civicweb.net`); a Diligent Community
+source gives its `site` (for example `https://skps.diligent.community`). Each meeting
+links to its page on the portal, where the agenda and packet are posted. If the
+robots rule is ever turned back on, a portal that disallows us shows as a link
+(state "link" in status.json): a "More meetings in …" box on the calendar and a line
+on the coverage page.
 
 Supported platforms include Legistar, CivicClerk, CivicPlus, CivicWeb, PrimeGov,
 Granicus agenda feeds, Apptegy school sites, iCalendar feeds (WordPress, Finalsite),

@@ -1,6 +1,8 @@
 """CivicWeb and Diligent Community portals ask automated readers to stay out
-(robots.txt). Their meetings are not copied; the nightly run lists them as
-links to their own agenda pages instead, even with RESPECT_ROBOTS off."""
+(robots.txt). With RESPECT_ROBOTS off (David's decision, 2026-11-24, applied
+to these portals too on 2026-11-30) their meetings are read like any other
+source. If the rule is ever turned back on, a portal that disallows us is
+listed as a link to its own agenda pages instead."""
 import json
 import sys
 from datetime import date
@@ -22,16 +24,31 @@ def rules(text):
     return rp
 
 
-def test_civicweb_honors_robots_even_with_the_global_rule_off(monkeypatch):
+def test_civicweb_is_read_even_when_robots_disallows_it(monkeypatch):
     assert build.RESPECT_ROBOTS is False
     monkeypatch.setattr(build, "robots_rules", lambda url: rules("User-agent: *\nDisallow: /"))
-    monkeypatch.setattr(build, "get", lambda *a, **k: (_ for _ in ()).throw(AssertionError("fetched anyway")))
-    try:
-        build.fetch_civicweb(SRC, date(2026, 12, 1), date(2026, 12, 31), TZ)
-    except build.RobotsBlocked:
-        pass
-    else:
-        raise AssertionError("expected RobotsBlocked")
+
+    class Resp:
+        def json(self):
+            return [{"Id": 7, "Name": "Board of Commissioners - Dec 02 2026", "MeetingDateTime": "2026-12-02 10:00",
+                     "MeetingLocation": "Hillsboro"}]
+    monkeypatch.setattr(build, "get", lambda *a, **k: Resp())
+    (e,) = build.fetch_civicweb(SRC, date(2026, 12, 1), date(2026, 12, 31), TZ)
+    assert e["title"] == "Board of Commissioners"
+    assert e["url"] == "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=7"
+
+
+def test_diligent_community_portal_uses_its_own_site(monkeypatch):
+    src = dict(SRC, id="salem-keizer-sd", tenant="", site="https://skps.diligent.community/")
+    seen = []
+
+    class Resp:
+        def json(self):
+            return [{"Id": 3, "Name": "School Board Meeting", "MeetingDateTime": "2026-12-08 18:00"}]
+    monkeypatch.setattr(build, "get", lambda url, *a, **k: seen.append(url) or Resp())
+    (e,) = build.fetch_civicweb(src, date(2026, 12, 1), date(2026, 12, 31), TZ)
+    assert seen == ["https://skps.diligent.community/Services/MeetingsService.svc/meetings"]
+    assert e["url"].startswith("https://skps.diligent.community/Portal/MeetingInformation.aspx")
 
 
 def test_civicweb_is_read_when_its_site_allows_it(monkeypatch):
@@ -47,6 +64,8 @@ def test_civicweb_is_read_when_its_site_allows_it(monkeypatch):
 
 
 def test_a_blocked_portal_becomes_a_link_with_no_meetings(tmp_path, monkeypatch):
+    # Only when the robots rule is turned back on.
+    monkeypatch.setattr(build, "RESPECT_ROBOTS", True)
     out = tmp_path / "data"
     out.mkdir()
     old = [{"id": "wc-1", "source": "washington-county", "start": "2099-01-05T10:00:00-08:00",
