@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-29T18:54:26-08:00</updated>
+  <updated>2026-11-30T04:16:56-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3d4edbfdd9e2:new</id>
+    <title>New meeting: Business Assistance Committee Meeting (2027-01-29 09:00)</title>
+    <updated>2026-11-30T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1264"/>
+    <summary>City of Veneta · 2027-01-29 09:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:35fb4c2370b5:new</id>
     <title>New meeting: Florence Urban Renewal Agency (FURA) Meeting (2027-01-27 17:30)</title>

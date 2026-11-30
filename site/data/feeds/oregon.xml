@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-29T18:54:26-08:00</updated>
+  <updated>2026-11-30T04:16:56-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3d4edbfdd9e2:new</id>
+    <title>New meeting: Business Assistance Committee Meeting (2027-01-29 09:00)</title>
+    <updated>2026-11-30T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1264"/>
+    <summary>City of Veneta · 2027-01-29 09:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:aa9d22d5bdec:new</id>
     <title>New meeting: School Board Work Session (2027-01-28 18:30)</title>
@@ -1398,12 +1405,5 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JTFBE/2026-11-30-13-00"/>
     <summary>Oregon Legislature · 2026-11-30 13:00 (PT) · Oregon State Capitol, Hearing Room 40 · On the agenda: Welcome Review of Work Plan LPRO Staff; Fish Hatcheries in Oregon Shaun Clements, Deputy Director, Oregon Department of Fish and Wildlife; Perspective on the Blue Economy: Science and Innovation Lisa DeBruyckere, Director of Strategic Initiatives and Programs, Oregon Ocean…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:20bf0865d4e0:new</id>
-    <title>New meeting: City Council (2027-01-21 19:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3481/overview"/>
-    <summary>City of Wilsonville · 2027-01-21 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
   </entry>
 </feed>
