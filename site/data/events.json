@@ -1,218 +1,6 @@
 {
- "generated": "2026-11-30T04:16:56-08:00",
+ "generated": "2026-12-01T05:18:00-08:00",
  "events": [
-  {
-   "id": "9c01f97fcc6f",
-   "title": "School Board work session",
-   "host": "Springfield Public Schools",
-   "source": "springfield-public-schools",
-   "area": "Springfield",
-   "county": "Lane",
-   "tz": "PT",
-   "category": "school",
-   "start": "2026-11-30T00:00:00-08:00",
-   "end": null,
-   "all_day": true,
-   "location": "",
-   "url": "https://www.springfield.k12.or.us/about/board/agendas",
-   "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. From the district\u2019s list of board meetings, which gives no time or place.",
-   "cancelled": false,
-   "regular": true
-  },
-  {
-   "id": "c0cb7d20478f",
-   "title": "Work Session - All Comms",
-   "host": "Umatilla County",
-   "source": "umatilla-county",
-   "area": "countywide",
-   "county": "Umatilla",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T09:00:00-08:00",
-   "end": "2026-11-30T10:00:00-08:00",
-   "all_day": false,
-   "location": "",
-   "url": "https://www.umatillacounty.gov/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "5eae20ff0122",
-   "title": "City Council Workshop",
-   "host": "City of Grants Pass",
-   "source": "grants-pass",
-   "area": "Grants Pass",
-   "county": "Josephine",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T11:45:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Council Chambers, 101 NW A St.",
-   "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=4984",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "d46a9acfa0bd",
-   "title": "Joint Task Force on Blue Economy",
-   "host": "Oregon Legislature",
-   "source": "legislature",
-   "area": "statewide",
-   "county": "Statewide",
-   "tz": "PT",
-   "category": "legislature",
-   "start": "2026-11-30T13:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Oregon State Capitol, Hearing Room 40",
-   "url": "https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBE/Overview",
-   "agenda_url": "https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JTFBE/2026-11-30-13-00",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Welcome Review of Work Plan LPRO Staff",
-    "Fish Hatcheries in Oregon Shaun Clements, Deputy Director, Oregon Department of Fish and Wildlife",
-    "Perspective on the Blue Economy: Science and Innovation Lisa DeBruyckere, Director of Strategic Initiatives and Programs, Oregon Ocean\u2026"
-   ],
-   "highlights_more": 2,
-   "agenda_text": "Welcome Review of Work Plan LPRO Staff \u00b7 Fish Hatcheries in Oregon Shaun Clements, Deputy Director, Oregon Department of Fish and Wildlife \u00b7 Perspective on the Blue Economy: Science and Innovation Lisa DeBruyckere, Director of Strategic Initiatives and Programs, Oregon Ocean\u2026 \u00b7 Ocean Cluster Models: Formation and Organizational Structures Joshua Berger, Founder and CEO, Maritime Blue \u00b7 For information on how to submit written testimony or register to testify on bills scheduled for a public hearing\u2026",
-   "topics": [
-    "elections",
-    "environment"
-   ]
-  },
-  {
-   "id": "107342d01f4d",
-   "title": "Council Work Group Meeting",
-   "host": "City of Ashland",
-   "source": "ashland",
-   "area": "Ashland",
-   "county": "Jackson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T15:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Siskiyou Room, 51 Winburn Way, Ashland",
-   "url": "https://ashlandor.portal.civicclerk.com/event/1553/overview",
-   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1553/files/agenda/3792",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Review of Language Changes to the following"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "d02269e5271e",
-   "title": "Emergency Planning Committee",
-   "host": "City of Keizer",
-   "source": "keizer",
-   "area": "Keizer",
-   "county": "Marion",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T15:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "930 Chemawa Rd NE, Keizer",
-   "url": "https://keizeror.portal.civicclerk.com/event/3509/overview",
-   "agenda_url": "https://keizeror.portal.civicclerk.com/event/3509/files/agenda/5934",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Emergency Operations Plan Recommendation to Council"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "88a3ece5834a",
-   "title": "Public Arts Committee Meeting - Rescheduled to Dec. 2",
-   "host": "City of Florence",
-   "source": "florence",
-   "area": "Florence",
-   "county": "Lane",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T16:00:00-08:00",
-   "end": "2026-11-30T18:00:00-08:00",
-   "all_day": false,
-   "location": "City Hall",
-   "url": "https://www.ci.florence.or.us/Calendar.aspx?EID=694",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "813b649255f3",
-   "title": "Crook County Budget Committee Selection Subcommittee Meeting",
-   "host": "Crook County",
-   "source": "crook-county",
-   "area": "countywide",
-   "county": "Crook",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T16:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "203 NE Court Street, Prineville",
-   "url": "https://crookcoor.portal.civicclerk.com/event/5564/overview",
-   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5564/files/agenda/9948",
-   "note": "Crook County Budget Committee will hold a scheduled Selection Subcommittee Meeting on Monday, November 30, 2026, beginning at 4:00 PM, at the County Administration Conference Room, located at 203 NE Court Street, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Discussion Items: Introduction; Appoint Budget Subcommittee Chair; Review and Discussion of Applications; Motion for Recommendation; and adjournment of meeting. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website www.crookcountyor.gov. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Administration Office at 541-447-6555 or Will Van Vactor at administration@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting: https://crookcountyor.zoom.us/j/97536474869?pwd=szDiWPV87tByfxSyjtKSbshDmDhaPN.1 Meeting ID: 975 3647 4869 Passcode: 943151",
-   "cancelled": false,
-   "highlights": [
-    "Appoint Budget Subcommittee Chair",
-    "Review and Discussion of Applications",
-    "Motion for Recommendation"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "5ab79aad4768",
-   "title": "CITY COUNCIL EXECUTIVE SESSION",
-   "host": "City of Bandon",
-   "source": "bandon",
-   "area": "Bandon",
-   "county": "Coos",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T16:30:00-08:00",
-   "end": "2026-11-30T17:30:00-08:00",
-   "all_day": false,
-   "location": "",
-   "url": "https://www.bandon-or.gov/Calendar.aspx?EID=440",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "ec007f300b98",
-   "title": "City Council Study Session",
-   "host": "City of Ashland",
-   "source": "ashland",
-   "area": "Ashland",
-   "county": "Jackson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-11-30T17:30:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Council Chambers",
-   "url": "https://ashlandor.portal.civicclerk.com/event/1035/overview",
-   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1035/files/agenda/3801",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Review and Discussion of Proposed Comprehensive Financial Management Policies"
-   ],
-   "highlights_more": 0,
-   "agenda_read": 1,
-   "agenda_src": "https://ashlandor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3801,plainText=false)"
-  },
   {
    "id": "42571d748c40",
    "title": "City Council meeting",
@@ -271,12 +59,13 @@
    "highlights": [
     "Child Savings Accounts Elizabeth Steiner, Oregon State Treasurer",
     "Overview of Head Start Rules Changes Alyssa Chatterjee, Director, Oregon Department of Early Learning and Care",
-    "Child and Adult Food Care Program Meghan Tschida, Community Team Manager, Oregon Department of Education (ODE) Dustin Melton, Director of\u2026"
+    "Child and Adult Food Care Program Dustin Melton, Director of Child Nutrition Programs, Pupil Transportation & Fingerprinting Unit, ODE"
    ],
    "highlights_more": 5,
-   "agenda_text": "Child Savings Accounts Elizabeth Steiner, Oregon State Treasurer \u00b7 Overview of Head Start Rules Changes Alyssa Chatterjee, Director, Oregon Department of Early Learning and Care \u00b7 Child and Adult Food Care Program Meghan Tschida, Community Team Manager, Oregon Department of Education (ODE) Dustin Melton, Director of\u2026 \u00b7 Coordinated Enrollment on the South Coast Vera Mass, Operations Director, South Coast Early Learning Hub Wendi Baird, Director, South Coast\u2026 \u00b7 Child Care Infrastructure Fund History Dana Hepper, Director, Policy and Advocacy, Children\u2019s Institute Lindsey Cochran, Child Care\u2026 \u00b7 CHIPS Child Care Program Josh Nasbe, Legislative Director, Oregon Bureau of Labor and Industries Larry Williams, Apprenticeship and\u2026 \u00b7 2027 Session Preview House Early Childhood Committee Members \u00b7 Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee\u2019s OLIS page",
+   "agenda_text": "Child Savings Accounts Elizabeth Steiner, Oregon State Treasurer \u00b7 Overview of Head Start Rules Changes Alyssa Chatterjee, Director, Oregon Department of Early Learning and Care \u00b7 Child and Adult Food Care Program Dustin Melton, Director of Child Nutrition Programs, Pupil Transportation & Fingerprinting Unit, ODE \u00b7 Coordinated Enrollment on the South Coast Vera Maas, Operations Director, South Coast Early Learning Hub Wendi Baird, Director, South Coast\u2026 \u00b7 Child Care Infrastructure Fund History Dana Hepper, Director, Policy and Advocacy, Children\u2019s Institute Lindsey Cochran, Child Care\u2026 \u00b7 CHIPS Child Care Program Josh Nasbe, Legislative Director, Oregon Bureau of Labor and Industries Larry Williams, Apprenticeship and\u2026 \u00b7 2027 Session Preview House Early Childhood Committee Members \u00b7 Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee\u2019s OLIS page",
    "topics": [
     "education",
+    "transportation",
     "families"
    ]
   },
@@ -380,7 +169,7 @@
    "start": "2026-12-01T08:30:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Oregon State Capitol, Hearing Room B",
+   "location": "Oregon State Capitol, Hearing Room 30",
    "url": "https://olis.oregonlegislature.gov/liz/2025I1/Committees/SRULES/Overview",
    "agenda_url": "https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SRULES/2026-12-01-08-30",
    "note": "",
@@ -657,7 +446,7 @@
     "Arts and Our Economy Rep. Rob Nosse, Chair, Arts & Culture Caucus Amy Lewin, Director of Arts and Culture, Oregon Arts Commission and\u2026"
    ],
    "highlights_more": 3,
-   "agenda_text": "House Committee on Economic Development, Small Business, and Trade: Legislative Concepts (LC) Preview \u00b7 Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page \u00b7 Arts and Our Economy Rep. Rob Nosse, Chair, Arts & Culture Caucus Amy Lewin, Director of Arts and Culture, Oregon Arts Commission and\u2026 \u00b7 Travel Oregon Update Kate Sinner, Director \u00b7 Business Oregon: Progress Report on Modernization, Brief Updates on Tariff-Relief Grants, Industrial Symbiosis, and Outreach Chris Cumming\u2026 \u00b7 Department of Administrative Services: Procurement Reform Update Kathryn Jones, State Chief Procurement Officer",
+   "agenda_text": "House Committee on Economic Development, Small Business, and Trade: Legislative Concepts (LC) Preview \u00b7 Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page \u00b7 Arts and Our Economy Rep. Rob Nosse, Chair, Arts & Culture Caucus Amy Lewin, Director of Arts and Culture, Oregon Arts Commission and\u2026 \u00b7 Travel Oregon Update Kate Sinner, Executive Director, Travel Oregon Travis Hill, Vice Chair, Oregon Tourism Commission \u00b7 Business Oregon: Progress Report on Modernization, Brief Updates on Tariff-Relief Grants, Industrial Symbiosis, and Outreach Zoe Larmer\u2026 \u00b7 Department of Administrative Services: Procurement Reform Update Kathryn Jones, State Chief Procurement Officer",
    "topics": [
     "business"
    ]
@@ -674,7 +463,7 @@
    "start": "2026-12-01T11:30:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Oregon State Capitol, Hearing Room E",
+   "location": "Oregon State Capitol, Hearing Room 50",
    "url": "https://olis.oregonlegislature.gov/liz/2025I1/Committees/JOCSS/Overview",
    "agenda_url": "https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JOCSS/2026-12-01-11-30",
    "note": "",
@@ -727,7 +516,7 @@
    "start": "2026-12-01T11:30:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Oregon State Capitol, Hearing Room 50",
+   "location": "Oregon State Capitol, Hearing Room E",
    "url": "https://olis.oregonlegislature.gov/liz/2025I1/Committees/SJUD/Overview",
    "agenda_url": "https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SJUD/2026-12-01-11-30",
    "note": "",
@@ -738,7 +527,7 @@
     "Comprehensive Public Defense Report Ken Sanchagrin, Executive Director, Oregon Public Defense Commission"
    ],
    "highlights_more": 4,
-   "agenda_text": "Committee Legislative Concept Previews \u00b7 Introduction of Committee Legislative Concepts When available, LC Drafts will be posted on the committee's OLIS page \u00b7 Comprehensive Public Defense Report Ken Sanchagrin, Executive Director, Oregon Public Defense Commission \u00b7 Criminal Justice Commission (CJC) Deflection Grant Program Presenters TBD \u00b7 Fighting Organized Crime One Year Later\u2014SPIRE & Oregon Department of Justice\u2019s Statewide Approach Leslie Wu, Policy Advisor to Attorney\u2026 \u00b7 Update on State-Paid Counsel in Guardian & Conservator Cases Channa Newell, Senior Counsel for Government Relations, Oregon Judicial\u2026 \u00b7 Ten Years After Measure 91--Recommendations for Improvement Niki Terzieff, Director, Cannabis Industry Alliance of Oregon Rob Bovett\u2026",
+   "agenda_text": "Committee Legislative Concept Previews \u00b7 Introduction of Committee Legislative Concepts When available, LC Drafts will be posted on the committee's OLIS page \u00b7 Comprehensive Public Defense Report Ken Sanchagrin, Executive Director, Oregon Public Defense Commission \u00b7 Criminal Justice Commission (CJC) Deflection Grant Program Ryan Keck, Executive Director, Criminal Justice Commission Local County\u2026 \u00b7 Fighting Organized Crime One Year Later\u2014SPIRE & Oregon Department of Justice\u2019s Statewide Approach Leslie Wu, Policy Advisor to Attorney\u2026 \u00b7 Update on State-Paid Counsel in Guardian & Conservator Cases Channa Newell, Senior Counsel for Government Relations, Oregon Judicial\u2026 \u00b7 Ten Years After Measure 91--Recommendations for Improvement Niki Terzieff, Director, Cannabis Industry Alliance of Oregon Rob Bovett\u2026",
    "topics": [
     "justice"
    ]
@@ -844,14 +633,13 @@
    "note": "",
    "cancelled": false,
    "highlights": [
-    "Campaign Finance Reform Implementation Update Oregon Secretary of State",
-    "General Election Debrief Oregon Secretary of State Oregon Association of County Clerks",
+    "Campaign Finance Reform Implementation Update Ricardo Lujan Valerio, Deputy Chief of Staff - Government Relations, Oregon Secretary of State",
+    "General Election Debrief Ricardo Lujan Valerio, Deputy Chief of Staff - Government Relations, Oregon Secretary of State Dan Loomis, Douglas\u2026",
     "Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page"
    ],
    "highlights_more": 0,
    "topics": [
-    "elections",
-    "local"
+    "elections"
    ]
   },
   {
@@ -872,12 +660,12 @@
    "note": "",
    "cancelled": false,
    "highlights": [
-    "Recap of American Irish State Legislators' Caucus 2026 Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State Mark Daly, 26th\u2026",
-    "Oregon Roots and Irish Aspirations: George Fox's Efforts in Ireland Shawn Daley, PhD, Vice President of Strategic Relationships, Dean of\u2026",
-    "Bandon to Bandon: Building Connections Across the Atlantic Julie Miller, Chair, Bandon Oregon\u2013Ireland Twinning Committee"
+    "Joint Oregon Ireland Sister State (JOISS) Strategic Plan Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State",
+    "Authorizing a committee trip to Ireland in 2027",
+    "Committee Introductions and Discussion Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State"
    ],
-   "highlights_more": 3,
-   "agenda_text": "Recap of American Irish State Legislators' Caucus 2026 Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State Mark Daly, 26th\u2026 \u00b7 Oregon Roots and Irish Aspirations: George Fox's Efforts in Ireland Shawn Daley, PhD, Vice President of Strategic Relationships, Dean of\u2026 \u00b7 Bandon to Bandon: Building Connections Across the Atlantic Julie Miller, Chair, Bandon Oregon\u2013Ireland Twinning Committee \u00b7 Columbia Sportswear Ireland Connections Speakers TBA \u00b7 Corrib Theatre Holly Griffith, Artistic Director, Corrib Theatre \u00b7 Authorizing a committee trip to Ireland in 2027",
+   "highlights_more": 7,
+   "agenda_text": "Joint Oregon Ireland Sister State (JOISS) Strategic Plan Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State \u00b7 Authorizing a committee trip to Ireland in 2027 \u00b7 Committee Introductions and Discussion Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State \u00b7 Recap of American Irish State Legislators' Caucus 2026 Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State Mark Daly, 26th\u2026 \u00b7 Irish Companies Investing in the United States Brian Doherty, Chair, Joint Committee on Oregon Ireland Sister State \u00b7 Oregon Roots and Irish Aspirations: George Fox's Efforts in Ireland Shawn Daley, PhD, Vice President of Strategic Relationships, Dean of\u2026 \u00b7 Bandon to Bandon: Building Connections Across the Atlantic Julie Miller, Chair, Bandon Oregon\u2013Ireland Twinning Committee \u00b7 Columbia Sportswear Ireland Connections Speakers TBA \u00b7 Corrib Theatre Holly Griffith, Artistic Director, Corrib Theatre \u00b7 Intel Connections to Ireland Jonathan Dallas, Business Development",
    "topics": []
   },
   {
@@ -993,6 +781,24 @@
    "regular": true
   },
   {
+   "id": "be27b5209a06",
+   "title": "City Council Special Meeting",
+   "host": "City of Irrigon",
+   "source": "irrigon",
+   "area": "Irrigon",
+   "county": "Morrow",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-01T16:00:00-08:00",
+   "end": "2026-12-01T17:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://ci.irrigon.or.us/event/city-council-special-meeting-2/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "8d467bf33f53",
    "title": "City Council work session",
    "host": "City of Milwaukie",
@@ -1097,6 +903,24 @@
    "all_day": false,
    "location": "Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States",
    "url": "https://www.ltd.org/event/state-transportation-improvement-fund-stif-advisory-committee-meeting-7/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "70c7cfd0ba7d",
+   "title": "PlayEast! Recreation Board",
+   "host": "City of Fairview",
+   "source": "fairview",
+   "area": "Fairview",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-01T17:30:00-08:00",
+   "end": "2026-12-01T19:00:00-08:00",
+   "all_day": false,
+   "location": "Council Chambers, 1300 NE Village Street",
+   "url": "https://www.fairvieworegon.gov/Calendar.aspx?EID=2766",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -1581,12 +1405,12 @@
    "note": "",
    "cancelled": false,
    "highlights": [
-    "Overview of High-Roads Workforce Development Framework Scott Strickland, Special Projects Counsel, SMART Local 16 Dr. Michel Wilkerson\u2026",
+    "Overview of High-Roads Workforce Development Framework Barrett Johnson, Chief of Staff, Office of Representative Dacia Grayber, House\u2026",
     "Agricultural Workers in Oregon Presentation on Oregon's Agricultural Labor Standards (House Bill 2548, 2025) Monica Cox, Research Analyst\u2026",
     "Bureau of Labor and Industries (BOLI) Funding Update Josh Nasbe, Legislative Director, BOLI"
    ],
    "highlights_more": 4,
-   "agenda_text": "Overview of High-Roads Workforce Development Framework Scott Strickland, Special Projects Counsel, SMART Local 16 Dr. Michel Wilkerson\u2026 \u00b7 Agricultural Workers in Oregon Presentation on Oregon's Agricultural Labor Standards (House Bill 2548, 2025) Monica Cox, Research Analyst\u2026 \u00b7 Bureau of Labor and Industries (BOLI) Funding Update Josh Nasbe, Legislative Director, BOLI \u00b7 Labor and Workforce Development related Legislative Concepts Training Programs for Adults in Custody Larry Bennett, Assistant Director of\u2026 \u00b7 Update from the Construction Contractors Board (CCB) Chris Huntington, Administrator, CCB \u00b7 Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page \u00b7 Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is\u2026",
+   "agenda_text": "Overview of High-Roads Workforce Development Framework Barrett Johnson, Chief of Staff, Office of Representative Dacia Grayber, House\u2026 \u00b7 Agricultural Workers in Oregon Presentation on Oregon's Agricultural Labor Standards (House Bill 2548, 2025) Monica Cox, Research Analyst\u2026 \u00b7 Bureau of Labor and Industries (BOLI) Funding Update Josh Nasbe, Legislative Director, BOLI \u00b7 Labor and Workforce Development related Legislative Concepts Training Programs for Adults in Custody Larry Bennett, Assistant Director of\u2026 \u00b7 Update from the Construction Contractors Board (CCB) Chris Huntington, Administrator, CCB \u00b7 Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page \u00b7 Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is\u2026",
    "topics": [
     "environment",
     "transportation",
@@ -1722,7 +1546,7 @@
    "all_day": false,
    "location": "320 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/4498/overview",
-   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/4498/files/agenda/9976",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/4498/files/agenda/9986",
    "note": "Crook County Board of County Commissioners will hold its scheduled Regular Session meeting on Wednesday, December 2, 2026, beginning at 9:00 AM, at the Crook County Annex Meeting Room, located at 320 NE Court Street, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Consent Agenda: None Scheduled. Discussion Items: Consider Approval of Order 2026\u201348 In the Matter of Appointments to the Ag Extension Service District Advisory Board; Consider Approval of Order 2026\u201349 In the Matter of Appointments to the Budget Committee; Consider Approval of FY28 Budget Process Calendar; Review, Reading, and Approval of Horse Racing Grant Fund Spending and Procurement Requirements; Consideration of a 2-step increase for Public Health Modernization Manager; Consider Adoption of Policy Designating Budget Committee Citizen Members to Serve as the Elected Official Compensation Committee; Consider Approval of Albertsons Opioid Class Action Settlement Agreement; Consider Approval of Staff Recommendation from RFP for Health Benefits Consultant; Transient Room Tax (TRT) Ordinance Overview. Scheduled Appearances: County Staff. Executive Session: None Scheduled. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website www.crookcountyor.gov. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Administration Office at 541-447-6555 or Eric Blaine at Eric.Blaine@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting: https://crookcountyor.zoom.us/j/95426126858?pwd=U0x4bVYvK0VqZmxJNWNDeXl5TUxKQT09 Meeting ID: 954 2612 6858 Passcode: 178149",
    "cancelled": false,
    "highlights": [
@@ -1784,6 +1608,24 @@
    "all_day": false,
    "location": "In the Board of Commissioners' chambers on the first floor of the Lincoln County Courthouse., Lincoln County Courthouse, 225 W Olive Street",
    "url": "https://www.co.lincoln.or.us/Calendar.aspx?EID=925",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "f1ba5e39201a",
+   "title": "Developmental Disabilities Council",
+   "host": "Washington County",
+   "source": "washington-county",
+   "area": "countywide",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-02T10:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Virtual",
+   "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13762",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -1988,13 +1830,12 @@
    "cancelled": false,
    "highlights": [
     "Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page",
-    "Oregon Community Media and Emergency Communications Greg Leo, Lobbyist Don Senter, President, Oregon Community Media and KSKQ Althea\u2026",
-    "Studying the Use of Surveillance Technology (LC 3356) Sen. Kayse Jama, Senate District 24 Lini DeMorias"
+    "Studying the Use of Surveillance Technology (LC 3356) Sen. Kayse Jama, Senate District 24 Lini DeMorias",
+    "Plan for a Resilient Oregon Jonna Papaefthimiou, State Resilience Officer Debbie Cabrales, Centro de Servicios Para Campesinos Matt\u2026"
    ],
-   "highlights_more": 6,
-   "agenda_text": "Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page \u00b7 Oregon Community Media and Emergency Communications Greg Leo, Lobbyist Don Senter, President, Oregon Community Media and KSKQ Althea\u2026 \u00b7 Studying the Use of Surveillance Technology (LC 3356) Sen. Kayse Jama, Senate District 24 Lini DeMorias \u00b7 Plan for a Resilient Oregon Jonna Papaefthimiou, State Resilience Officer Debbie Cabrales, Centro de Servicios Para Campesinos Matt\u2026 \u00b7 Oregon Military Department Update Russell W. Gibson, Deputy Director of State Operations and Government Affairs \u00b7 911/988 Communications Cynthia Altemus, 911 Operations Manager, City of Eugene \u00b7 Eugene Emergency Physicians Dr. Brad Anderson, President \u00b7 SquareOne Village Housing Andrew Heben, Executive Director Dan Bryant, Director of Public Advocacy \u00b7 Eugene Emeralds Matt Dompe, General Manager Andrew Brown, Assistant General Manager",
+   "highlights_more": 5,
+   "agenda_text": "Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page \u00b7 Studying the Use of Surveillance Technology (LC 3356) Sen. Kayse Jama, Senate District 24 Lini DeMorias \u00b7 Plan for a Resilient Oregon Jonna Papaefthimiou, State Resilience Officer Debbie Cabrales, Centro de Servicios Para Campesinos Matt\u2026 \u00b7 Oregon Military Department Update Russell W. Gibson, Deputy Director of State Operations and Government Affairs \u00b7 911/988 Communications Cynthia Altemus, 911 Operations Manager, City of Eugene \u00b7 SquareOne Village Housing Andrew Heben, Executive Director Dan Bryant, Director of Public Advocacy \u00b7 Eugene Emeralds Matt Dompe, General Manager Andrew Brown, Assistant General Manager \u00b7 Oregon Community Media and Emergency Communications Greg Leo, Lobbyist Don Senter, President, Oregon Community Media and KSKQ, Ashland\u2026",
    "topics": [
-    "elections",
     "families",
     "business"
    ]
@@ -2220,6 +2061,24 @@
    "cancelled": false
   },
   {
+   "id": "1acf9a53c0c4",
+   "title": "Teaching, Learning, and Enrollment Committee Meeting",
+   "host": "Portland Public Schools",
+   "source": "portland-public-schools",
+   "area": "Portland",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-02T16:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Dr. Matthew Prophet Education Center, 501 N. Dixon St.",
+   "url": "https://meetings.boardbook.org/Public/Agenda/915?meeting=780055",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "0bdac0c574b3",
    "title": "Site Council Meeting",
    "host": "Corbett School District",
@@ -2231,7 +2090,7 @@
    "start": "2026-12-02T17:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "ZOOM virtual, 35800 E Historic Columbia River Highway",
+   "location": "District Office in old MS/Room 6, 35800 E Historic Columbia River Highway",
    "url": "https://meetings.boardbook.org/Public/Agenda/1554?meeting=780148",
    "agenda_url": "",
    "note": "",
@@ -2269,16 +2128,15 @@
    "all_day": false,
    "location": "206 N Main Street, PO Box 220, Toledo",
    "url": "https://toledoor.portal.civicclerk.com/event/1720/overview",
-   "agenda_url": "https://toledoor.portal.civicclerk.com/event/1720/files/agenda/6680",
+   "agenda_url": "https://toledoor.portal.civicclerk.com/event/1720/files/agenda/6685",
    "note": "",
    "cancelled": false,
    "highlights": [
     "Comments \u200b\u200b\u200b\u200b",
     "Discussion",
-    "Urban Renewal Agency 5-year Plan Update"
+    "Request for Agency Action"
    ],
-   "highlights_more": 2,
-   "agenda_text": "Comments \u200b\u200b\u200b\u200b \u00b7 Discussion \u00b7 Urban Renewal Agency 5-year Plan Update \u00b7 Business Sustainability Program Update \u00b7 Urban Renewal Boundary Expansion"
+   "highlights_more": 0
   },
   {
    "id": "d75b9acf368d",
@@ -2887,24 +2745,6 @@
    "cancelled": false
   },
   {
-   "id": "642991e075b0",
-   "title": "Ad Hoc Committee on Affordable Childcare and Early Learning",
-   "host": "City of Ashland",
-   "source": "ashland",
-   "area": "Ashland",
-   "county": "Jackson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-03T10:30:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Siskiyou Room, 51 Winburn Way, Ashland",
-   "url": "https://ashlandor.portal.civicclerk.com/event/1290/overview",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "1d13d178fcad",
    "title": "House Interim Committee on Behavioral Health",
    "host": "Oregon Legislature",
@@ -2923,11 +2763,11 @@
    "cancelled": false,
    "highlights": [
     "HB 2015 (2025) Residential Behavioral Health Recommendations Holly Heiberg, Medicaid Policy Director, Medicaid Division, Oregon Health\u2026",
-    "Inpatient Geriatric Psychiatric Care Presenters to be determined",
+    "Inpatient Geriatric Psychiatric Care Robin Henderson, Chief Executive, Behavioral Health, Providence Health & Services Meghan Bours\u2026",
     "School-Based Medicaid Billing Rusha Grinstead, Medicaid Policy Manager for Children & Families, Oregon Health Authority Jennifer Dundon\u2026"
    ],
    "highlights_more": 3,
-   "agenda_text": "HB 2015 (2025) Residential Behavioral Health Recommendations Holly Heiberg, Medicaid Policy Director, Medicaid Division, Oregon Health\u2026 \u00b7 Inpatient Geriatric Psychiatric Care Presenters to be determined \u00b7 School-Based Medicaid Billing Rusha Grinstead, Medicaid Policy Manager for Children & Families, Oregon Health Authority Jennifer Dundon\u2026 \u00b7 Preview of Member Bills Presenters to be determined \u00b7 Introduction of Legislative Concepts When available, LC drafts will be posted on the committee\u2019s OLIS page \u00b7 Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is\u2026",
+   "agenda_text": "HB 2015 (2025) Residential Behavioral Health Recommendations Holly Heiberg, Medicaid Policy Director, Medicaid Division, Oregon Health\u2026 \u00b7 Inpatient Geriatric Psychiatric Care Robin Henderson, Chief Executive, Behavioral Health, Providence Health & Services Meghan Bours\u2026 \u00b7 School-Based Medicaid Billing Rusha Grinstead, Medicaid Policy Manager for Children & Families, Oregon Health Authority Jennifer Dundon\u2026 \u00b7 Preview of Member Bills Presenters to be determined \u00b7 Introduction of Legislative Concepts When available, LC drafts will be posted on the committee\u2019s OLIS page \u00b7 Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is\u2026",
    "topics": [
     "housing",
     "education",
@@ -3025,24 +2865,6 @@
    ]
   },
   {
-   "id": "cc006247c7e1",
-   "title": "Board of County Commissioners (BCC) - Special Meeting",
-   "host": "Washington County",
-   "source": "washington-county",
-   "area": "countywide",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-03T13:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Charles D. Cameron Public Services Building, Auditorium",
-   "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13753",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "1217ef3e4a1f",
    "title": "Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC)",
    "host": "Washington County",
@@ -3077,6 +2899,24 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
+  },
+  {
+   "id": "7b25a6c2e563",
+   "title": "Special Board Meeting",
+   "host": "Klamath County School District",
+   "source": "klamath-county-sd",
+   "area": "countywide",
+   "county": "Klamath",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-03T14:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Klamath County School District Office, 2845 Greensprings Dr.",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1570?meeting=779597",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "546760e9318d",
@@ -3117,9 +2957,38 @@
    "all_day": false,
    "location": "51 Winburn Way, ASHLAND",
    "url": "https://ashlandor.portal.civicclerk.com/event/1439/overview",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1439/files/agenda/3817",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Labor Acknowledgment - We also pause to recognize and acknowledge the labor upon which our country, state, and institutions are built. We\u2026",
+    "Update on recommendation to City Council for November 23 as Aidan Ellison Day",
+    "2027 Work Plan and 2026 Accomplishments"
+   ],
+   "highlights_more": 1,
+   "agenda_text": "Labor Acknowledgment - We also pause to recognize and acknowledge the labor upon which our country, state, and institutions are built. We\u2026 \u00b7 Update on recommendation to City Council for November 23 as Aidan Ellison Day \u00b7 2027 Work Plan and 2026 Accomplishments \u00b7 Belonging Survey: Response Analysis and Summary - Update (Smith)"
+  },
+  {
+   "id": "e52ff0cd1127",
+   "title": "Data Work Session",
+   "host": "North Wasco County School District",
+   "source": "north-wasco-sd",
+   "area": "The Dalles",
+   "county": "Wasco",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-03T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "The Dalles Middle School - Library, 1100 East 12th Street",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1556?meeting=767556",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Understanding Oregon's Accountability Bill (SB141) and Charting Our Path Forward"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "6412ac3e9d2a",
@@ -3359,6 +3228,31 @@
    "cancelled": false
   },
   {
+   "id": "9dd0ef9b1f34",
+   "title": "Regular Meeting",
+   "host": "Crook County",
+   "source": "crook-county",
+   "area": "countywide",
+   "county": "Crook",
+   "tz": "PT",
+   "category": "other",
+   "start": "2026-12-07T11:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "375 NW Beaver Street, Suite 100, Prineville",
+   "url": "https://crookcoor.portal.civicclerk.com/event/5566/overview",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5566/files/agenda/9989",
+   "note": "Crook County Community Health Advisory Council will hold its scheduled CHAC Regular Meeting on Monday, December 7, 2026, beginning at 11:00 AM, at the HEDCO Conference Room, located at 375 NW Beaver Street Suite 100, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Review applicants for appointment; Workplan updates on Social Drivers, Access to Care, and Prevention & Recovery. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website https://crookcountyor.gov. For information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Health Department at 541-447-5165 or Eric Blaine at Eric.Blaine@crookcountyor.gov or 541-416-3919. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Members of the public and media are welcome to attend in person or via Zoom: Meeting ID: 912 0199 6778 0; Passcode: 982409 https://crookcountyor.zoom.us/j/91201996778pwd=wQyOrWezXgmK0BaM6Zae0fibleBbTa.1",
+   "cancelled": false,
+   "highlights": [
+    "Member Announcements",
+    "Staff Announcements",
+    "Best Care Updates"
+   ],
+   "highlights_more": 3,
+   "agenda_text": "Member Announcements \u00b7 Staff Announcements \u00b7 Best Care Updates \u00b7 Review & discussion of new member appointment applications \u00b7 Workplan review and progress updates \u00b7 Next Meeting"
+  },
+  {
    "id": "fccabed76fde",
    "title": "Marina Advisory Committee Meeting",
    "host": "City of Warrenton",
@@ -3575,7 +3469,7 @@
    "url": "https://www.klamathfalls.city/Calendar.aspx?EID=840",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "f837db52e279",
@@ -3591,9 +3485,15 @@
    "all_day": false,
    "location": "625 Center Street, Oregon City",
    "url": "https://oregoncityor.portal.civicclerk.com/event/3653/overview",
-   "agenda_url": "",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3653/files/agenda/9448",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Clackamas County Disaster Management",
+    "December Staff Report",
+    "CIC Budget Update"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "24f4a8bcd708",
@@ -3737,6 +3637,24 @@
    "all_day": false,
    "location": "Ridge Conference Room, 101 NW A Street",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=4414",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "4087803267c2",
+   "title": "Parks Committee Meeting",
+   "host": "City of Jacksonville",
+   "source": "jacksonville",
+   "area": "Jacksonville",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-08T13:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Confernece Room, 206 N Fifth St",
+   "url": "https://www.jacksonvilleor.us/Calendar.aspx?EID=3322",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -4135,6 +4053,24 @@
    "cancelled": false
   },
   {
+   "id": "7e896a7d77bb",
+   "title": "Planning Commission Work Session",
+   "host": "City of Klamath Falls",
+   "source": "klamath-falls",
+   "area": "Klamath Falls",
+   "county": "Klamath",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-08T18:00:00-08:00",
+   "end": "2026-12-08T19:30:00-08:00",
+   "all_day": false,
+   "location": "County Government Building, 305 Main St.",
+   "url": "https://www.klamathfalls.city/Calendar.aspx?EID=888",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "69b44a1df353",
    "title": "City Council work session",
    "host": "City of McMinnville",
@@ -4227,6 +4163,24 @@
    "regular": true
   },
   {
+   "id": "ca1667dd7c18",
+   "title": "Planning Commission Meeting",
+   "host": "City of Talent",
+   "source": "talent",
+   "area": "Talent",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-08T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Community Center Dining Room and Zoom, 104 East Main Street",
+   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1380",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "d63b42378560",
    "title": "City Commission Meeting",
    "host": "City of Warrenton",
@@ -4258,6 +4212,24 @@
    "all_day": false,
    "location": "City Hall, 29799 SW Town Center Loop E, Wilsonville",
    "url": "https://wilsonvilleor.portal.civicclerk.com/event/3542/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "e00e134ddaff",
+   "title": "Planning Commission",
+   "host": "City of Fairview",
+   "source": "fairview",
+   "area": "Fairview",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-08T18:30:00-08:00",
+   "end": "2026-12-08T20:30:00-08:00",
+   "all_day": false,
+   "location": "Council Chambers, 1300 NE Village Street",
+   "url": "https://www.fairvieworegon.gov/Calendar.aspx?EID=2625",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -4600,7 +4572,7 @@
    "start": "2026-12-09T17:30:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Museum Meeting Room",
+   "location": "Heritage Room, Event Center",
    "url": "https://independenceor.portal.civicclerk.com/event/2276/overview",
    "agenda_url": "",
    "note": "",
@@ -5066,6 +5038,24 @@
    "cancelled": false
   },
   {
+   "id": "302c2bd8c877",
+   "title": "Local Public Safety Coordinating Council",
+   "host": "Crook County",
+   "source": "crook-county",
+   "area": "countywide",
+   "county": "Crook",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-10T15:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "260 NW 2nd Street, Suite 120, Prineville",
+   "url": "https://crookcoor.portal.civicclerk.com/event/5567/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "91992b703db2",
    "title": "Library Board Meeting",
    "host": "City of Sweet Home",
@@ -5175,7 +5165,7 @@
   },
   {
    "id": "bfa19524e4b9",
-   "title": "Planning Commission Meeting",
+   "title": "Planning Commission Meeting CANCELLED",
    "host": "City of Gearhart",
    "source": "gearhart",
    "area": "Gearhart",
@@ -5189,7 +5179,7 @@
    "url": "https://www.cityofgearhart.com/Calendar.aspx?EID=624",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "d93d4209f688",
@@ -5208,6 +5198,24 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
+  },
+  {
+   "id": "bb50e16ee9d2",
+   "title": "Parks and Recreation Advisory Committee",
+   "host": "City of Oregon City",
+   "source": "oregon-city",
+   "area": "Oregon City",
+   "county": "Clackamas",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-10T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "625 Center Street, Oregon City",
+   "url": "https://oregoncityor.portal.civicclerk.com/event/3654/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "ffccbc08c9b5",
@@ -6165,6 +6173,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "647978aeeb5e",
+   "title": "City Council Meeting",
+   "host": "City of Irrigon",
+   "source": "irrigon",
+   "area": "Irrigon",
+   "county": "Morrow",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-15T16:00:00-08:00",
+   "end": "2026-12-15T17:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall Building, 500 NE Main Ave, Irrigon, OR, 97844, United States",
+   "url": "https://ci.irrigon.or.us/event/city-council-meeting-3/2026-12-15/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "d18e6ee6d4f3",
@@ -10144,24 +10170,6 @@
    "cancelled": false
   },
   {
-   "id": "41828860d2af",
-   "title": "Citizenship Class",
-   "host": "Washington County Cooperative Library Services",
-   "source": "wccls",
-   "area": "Hillsboro",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "library",
-   "start": "2027-01-07T17:30:00-08:00",
-   "end": "2027-01-07T19:30:00-08:00",
-   "all_day": false,
-   "location": "Hillsboro Public Library, Brookwood, 2850 NE Brookwood Pkwy, Hillsboro",
-   "url": "https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a8b",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "9fd9089d2db5",
    "title": "Community Diversity Engagement Committee Meeting",
    "host": "City of Keizer",
@@ -10193,6 +10201,24 @@
    "all_day": false,
    "location": "Taste & See, 239 SE G Street",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5217",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "682414a5dd90",
+   "title": "Citizenship Class (SOAR)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-09T11:00:00-08:00",
+   "end": "2027-01-09T13:00:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f82",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -11490,6 +11516,24 @@
    "cancelled": false
   },
   {
+   "id": "254317fe56f6",
+   "title": "Citizenship Class (Mission: Citizen)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-13T17:30:00-08:00",
+   "end": "2027-01-13T18:30:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995c",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "f96765190443",
    "title": "Library Advisory Board meeting",
    "host": "Beaverton City Library Advisory Board",
@@ -12089,6 +12133,24 @@
    "all_day": false,
    "location": "Police Department Headquarters, 726 NE 7th Street",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5639",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "5f69fb4a1165",
+   "title": "Citizenship Class (SOAR)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-16T11:00:00-08:00",
+   "end": "2027-01-16T13:00:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f83",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -12885,6 +12947,24 @@
    "cancelled": false
   },
   {
+   "id": "28b39d3b318d",
+   "title": "Citizenship Class (Mission: Citizen)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-20T17:30:00-08:00",
+   "end": "2027-01-20T18:30:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995d",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "83223114cc66",
    "title": "City Council business meeting",
    "host": "City of Bend",
@@ -13375,6 +13455,24 @@
    "all_day": false,
    "location": "City Hall, 29799 SW Town Center Loop E, Wilsonville",
    "url": "https://wilsonvilleor.portal.civicclerk.com/event/3481/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "ef72bcd30339",
+   "title": "Citizenship Class (SOAR)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-23T11:00:00-08:00",
+   "end": "2027-01-23T13:00:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f84",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -14157,6 +14255,24 @@
    "cancelled": false
   },
   {
+   "id": "573a988e0fa7",
+   "title": "Planning Commission Meeting",
+   "host": "City of Talent",
+   "source": "talent",
+   "area": "Talent",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-26T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Community Center Dining Room and Zoom, 104 East Main Street",
+   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1382",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "0efa144bf7c3",
    "title": "City Council meeting",
    "host": "City of Tigard",
@@ -14374,6 +14490,24 @@
    "all_day": false,
    "location": "City Hall, 250 Hwy 101",
    "url": "https://www.ci.florence.or.us/Calendar.aspx?EID=802",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "44430b126350",
+   "title": "Citizenship Class (Mission: Citizen)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-27T17:30:00-08:00",
+   "end": "2027-01-27T18:30:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995e",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -14741,6 +14875,24 @@
    "all_day": false,
    "location": "",
    "url": "https://www.venetaoregon.gov/Calendar.aspx?EID=1264",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "497071a5e2ec",
+   "title": "Citizenship Class (SOAR)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-30T11:00:00-08:00",
+   "end": "2027-01-30T13:00:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f85",
    "agenda_url": "",
    "note": "",
    "cancelled": false

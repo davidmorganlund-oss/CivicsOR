@@ -4,14 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-11-30T04:16:56-08:00</updated>
+  <updated>2026-12-01T05:18:00-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:1acf9a53c0c4:new</id>
+    <title>New meeting: Teaching, Learning, and Enrollment Committee Meeting (2026-12-02 16:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/915?meeting=780055"/>
+    <summary>Portland Public Schools · 2026-12-02 16:30 (PT) · Dr. Matthew Prophet Education Center, 501 N. Dixon St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:0bdac0c574b3:new</id>
     <title>New meeting: Site Council Meeting (2026-12-02 17:00)</title>
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Agenda/1554?meeting=780148"/>
-    <summary>Corbett School District · 2026-12-02 17:00 (PT) · ZOOM virtual, 35800 E Historic Columbia River Highway</summary>
+    <summary>Corbett School District · 2026-12-02 17:00 (PT) · District Office in old MS/Room 6, 35800 E Historic Columbia River Highway</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:46301d0a7dfb:new</id>
@@ -77,6 +84,13 @@
     <summary>City of Fairview · 2026-12-16 18:00 (PT) · Council Chambers, 1300 NE Village Street</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:e00e134ddaff:new</id>
+    <title>New meeting: Planning Commission (2026-12-08 18:30)</title>
+    <updated>2026-11-22T12:00:00Z</updated>
+    <link href="https://www.fairvieworegon.gov/Calendar.aspx?EID=2625"/>
+    <summary>City of Fairview · 2026-12-08 18:30 (PT) · Council Chambers, 1300 NE Village Street</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:2a13ac5f5252:new</id>
     <title>New meeting: City Council (2026-12-02 18:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -89,5 +103,12 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.troutdaleoregon.gov/Calendar.aspx?EID=700"/>
     <summary>City of Troutdale · 2026-12-01 18:00 (PT) · Troutdale Police Community Center - Kellogg Room, 234 SW Kendall Ct</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:70c7cfd0ba7d:new</id>
+    <title>New meeting: PlayEast! Recreation Board (2026-12-01 17:30)</title>
+    <updated>2026-11-22T12:00:00Z</updated>
+    <link href="https://www.fairvieworegon.gov/Calendar.aspx?EID=2766"/>
+    <summary>City of Fairview · 2026-12-01 17:30 (PT) · Council Chambers, 1300 NE Village Street</summary>
   </entry>
 </feed>
