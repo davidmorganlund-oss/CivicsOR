@@ -290,3 +290,6 @@ h3 { font-family: var(--sans); }
 .cov-rows { margin: 0 20px 16px; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
 .cov-state { color: var(--muted); font-size: 14px; }
 .cov-state.warn { color: #8A3B12; font-weight: 600; }
+
+/* The hidden attribute always wins, even on elements whose class sets display. */
+[hidden] { display: none !important; }
