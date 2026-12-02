@@ -4,14 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T05:18:00-08:00</updated>
+  <updated>2026-12-01T19:58:08-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:bb50e16ee9d2:new</id>
     <title>New meeting: Parks and Recreation Advisory Committee (2026-12-10 18:00)</title>
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://oregoncityor.portal.civicclerk.com/event/3654/overview"/>
-    <summary>City of Oregon City · 2026-12-10 18:00 (PT) · 625 Center Street, Oregon City</summary>
+    <summary>City of Oregon City · 2026-12-10 18:00 (PT) · 625 Center Street, Oregon City · On the agenda: PRAC Application Interviews</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bb50e16ee9d2:agenda</id>
+    <title>Agenda posted: Parks and Recreation Advisory Committee (2026-12-10 18:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3654/files/agenda/9452"/>
+    <summary>City of Oregon City · 2026-12-10 18:00 (PT) · 625 Center Street, Oregon City · On the agenda: PRAC Application Interviews</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:f837db52e279:agenda</id>

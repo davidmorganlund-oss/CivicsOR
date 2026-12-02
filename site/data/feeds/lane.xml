@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T05:18:00-08:00</updated>
+  <updated>2026-12-01T19:58:08-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:24c3165b6526:cancelled</id>
+    <title>Cancelled: City Council Work Session (2026-12-10 08:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=677"/>
+    <summary>City of Florence · 2026-12-10 08:30 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:28d9a1e288ba:new</id>
+    <title>New meeting: Creswell School Board Meeting (2026-12-03 18:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1558?meeting=779735"/>
+    <summary>Creswell School District · 2026-12-03 18:00 (PT) · Board Conference Room, 998 West A Street · On the agenda: II.1. Action - Establish a quorum; II.2. Pledge of Allegiance; X.1. Action - Approve Budget Calendar</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:3d4edbfdd9e2:new</id>
     <title>New meeting: Business Assistance Committee Meeting (2027-01-29 09:00)</title>
@@ -187,13 +201,6 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1166"/>
     <summary>City of Veneta · 2026-12-01 18:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8b47a94437fd:new</id>
-    <title>New meeting: State Transportation Improvement Fund (STIF) Advisory Committee Meeting (2026-12-01 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.ltd.org/event/state-transportation-improvement-fund-stif-advisory-committee-meeting-7/"/>
-    <summary>Lane Transit District · 2026-12-01 17:00 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:bb49bfabf7e9:new</id>

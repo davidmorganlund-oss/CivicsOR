@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T05:18:00-08:00</updated>
+  <updated>2026-12-01T19:58:08-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f95d60feb5ea:agenda</id>
+    <title>Agenda posted: Keizer Parks &amp; Recreation Advisory Board Meeting (2026-12-08 18:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3566/files/agenda/5942"/>
+    <summary>City of Keizer · 2026-12-08 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:ed8e2b7ebd70:new</id>
     <title>New meeting: Planning Commission Meeting (2027-01-28 18:30)</title>
