@@ -4,15 +4,8 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T19:58:08-08:00</updated>
+  <updated>2026-12-02T05:20:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
-  <entry>
-    <id>tag:civicsor.org,2026:8c056b38e989:cancelled</id>
-    <title>Cancelled: Urban Forestry Commission Meeting - CANCELLED NO QUORUM (2026-12-01 17:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=935"/>
-    <summary>City of Madras · 2026-12-01 17:00 (PT) · The Urban Forestry Committee meeting is cancelled for lack of quorum., 216 NW B Street</summary>
-  </entry>
   <entry>
     <id>tag:civicsor.org,2026:7e975d3e585e:new</id>
     <title>New meeting: City Council Meeting (2027-01-26 17:30)</title>
@@ -131,12 +124,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.madras.gov/Calendar.aspx?EID=1126"/>
     <summary>City of Madras · 2026-12-02 08:00 (PT) · City Hall, 125 SW E Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8c056b38e989:new</id>
-    <title>New meeting: Urban Forestry Commission Meeting - CANCELLED NO QUORUM (2026-12-01 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=935"/>
-    <summary>City of Madras · 2026-12-01 17:00 (PT) · The Urban Forestry Committee meeting is cancelled for lack of quorum., 216 NW B Street</summary>
   </entry>
 </feed>

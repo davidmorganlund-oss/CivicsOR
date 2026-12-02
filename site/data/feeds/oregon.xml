@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T19:58:08-08:00</updated>
+  <updated>2026-12-02T05:20:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:497071a5e2ec:new</id>
@@ -182,6 +182,13 @@
     <summary>City of Keizer · 2026-12-08 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:2880f7541ff6:new</id>
+    <title>New meeting: Special Meeting-Work Session of the KFCS Board of Education (2026-12-08 17:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1567?meeting=779909"/>
+    <summary>Klamath Falls City Schools · 2026-12-08 17:30 (PT) · Lucile O'Neill Education Center Boardroom, 1336 Avalon Street · On the agenda: Ponderosa Engineering Report</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:503da0ea8d99:new</id>
     <title>New meeting: City Council Swearing-in (2026-12-08 17:30)</title>
     <updated>2026-12-01T12:00:00Z</updated>
@@ -194,13 +201,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://sweethomeor.portal.civicclerk.com/event/2423/files/agenda/5388"/>
     <summary>City of Sweet Home · 2026-12-08 17:30 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2880f7541ff6:new</id>
-    <title>New meeting: Special Meeting-Work Session of the KFCS Board of Education (2026-12-08 17:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1567?meeting=779909"/>
-    <summary>Klamath Falls City Schools · 2026-12-08 17:30 (PT) · Lucile O'Neill Education Center Boardroom, 1336 Avalon Street · On the agenda: Ponderosa Engineering Report</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:4087803267c2:new</id>
@@ -327,34 +327,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13762"/>
     <summary>Washington County · 2026-12-02 10:00 (PT) · Virtual</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2af5ff6f39c7:new</id>
-    <title>New meeting: Notice of Possible Quorum - 4th Annual Jingle Mingle (2026-12-01 17:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/2721/overview"/>
-    <summary>City of Toledo · 2026-12-01 17:30 (PT) · 123 SE Alder St, Toledo · On the agenda: This is to inform the public of a possible quorum of the Toledo City Council at the 4th Annual Jingle Mingle meeting held at the Toledo…; NO CITY BUSINESS WILL BE DISCUSSED</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2af5ff6f39c7:agenda</id>
-    <title>Agenda posted: Notice of Possible Quorum - 4th Annual Jingle Mingle (2026-12-01 17:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/2721/files/agenda/6691"/>
-    <summary>City of Toledo · 2026-12-01 17:30 (PT) · 123 SE Alder St, Toledo · On the agenda: This is to inform the public of a possible quorum of the Toledo City Council at the 4th Annual Jingle Mingle meeting held at the Toledo…; NO CITY BUSINESS WILL BE DISCUSSED</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8c056b38e989:cancelled</id>
-    <title>Cancelled: Urban Forestry Commission Meeting - CANCELLED NO QUORUM (2026-12-01 17:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=935"/>
-    <summary>City of Madras · 2026-12-01 17:00 (PT) · The Urban Forestry Committee meeting is cancelled for lack of quorum., 216 NW B Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:be27b5209a06:new</id>
-    <title>New meeting: City Council Special Meeting (2026-12-01 16:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://ci.irrigon.or.us/event/city-council-special-meeting-2/"/>
-    <summary>City of Irrigon · 2026-12-01 16:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:3d4edbfdd9e2:new</id>
@@ -616,41 +588,6 @@
     <summary>Crook County · 2026-12-02 09:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Consider Approval of Order 2026–48 In the Matter of Appointments to the Ag Extension Service District Advisory Board; Consider Approval of Order 2026–49 In the Matter of Appointment to the Budget Committee; Consider Approval of FY28 Budget Process Calendar</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:7159f542e227:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-01 19:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://boardmanor.portal.civicclerk.com/event/26/files/agenda/1427"/>
-    <summary>City of Boardman · 2026-12-01 19:00 (PT) · 200 City Circle Center, Boardman · On the agenda: Morrow County School District - Boardman; Boardman Chamber of Commerce; Boardman Community Development Association</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6ed31213ca79:agenda</id>
-    <title>Agenda posted: City Council Business Meeting (2026-12-01 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1061/files/agenda/3798"/>
-    <summary>City of Ashland · 2026-12-01 18:00 (PT) · Council Chambers · On the agenda: Annual Climate &amp; Energy Action Plan Report; Public Hearing &amp; First Reading for Ordinance 3316 Amending 2.04 Rules of City Council and Resolution 2026-29 Council Practices and…; Second Readings for</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8701e291df4e:agenda</id>
-    <title>Agenda posted: City Council Workshop (2026-12-01 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://boardmanor.portal.civicclerk.com/event/603/files/agenda/1429"/>
-    <summary>City of Boardman · 2026-12-01 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c1e96e17dc29:agenda</id>
-    <title>Agenda posted: Community Spaces Committee Meeting (2026-12-01 14:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/1194/files/agenda/11183"/>
-    <summary>City of Yachats · 2026-12-01 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: Public Restroom Demo - NIUToilet; Goals and CIP Projects; Volunteer Appreciation Party - December 9</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:11a57e417d55:agenda</id>
-    <title>Agenda posted: Public Meeting of the SB 111 Deadly Physical Force Planning Authority (2026-12-01 09:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5563/files/agenda/9945"/>
-    <summary>Crook County · 2026-12-01 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Members of the Planning Authority; Review of Deadly Force Plan Requirements; Review of Deadly Force Plan</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:6141c499546d:new</id>
     <title>New meeting: Historic Review Board (2027-01-26 19:00)</title>
     <updated>2026-11-27T12:00:00Z</updated>
@@ -845,13 +782,6 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3756_A_Council_meeting_26-12-03_Agenda.pdf"/>
     <summary>Metro (regional government) · 2026-12-03 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Supportive Housing Services Fiscal Year 2026 County Annual Reports; Resolution No. 26-5649 For the Purpose of Authorizing a Full Faith and Credit Borrowing to Finance Needed Projects</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c49f8db58430:new</id>
-    <title>New meeting: Regular Meeting (2026-12-01 18:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/915?meeting=779903"/>
-    <summary>Portland Public Schools · 2026-12-01 18:00 (PT) · Benson High School, 546 NE 12th Ave. · On the agenda: (a)(i) Katrina Doughty; (a)(ii) Kris Howatt; (b)(i) José Gamero-Georgeson</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:e9f3c0158043:new</id>
@@ -1183,27 +1113,6 @@
     <summary>Umatilla County · 2026-12-02 09:00 (PT) · 214 SE 4th St, Pendleton, OR 97801, USA, Courthouse-1-North-Room 130</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:9c0a40df7eda:new</id>
-    <title>New meeting: Board of County Commissioners (BCC) (2026-12-01 11:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13315"/>
-    <summary>Washington County · 2026-12-01 11:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:abb5fd799a8b:new</id>
-    <title>New meeting: Housing Authority Board of Directors (2026-12-01 10:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13314"/>
-    <summary>Washington County · 2026-12-01 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:58328c04d910:new</id>
-    <title>New meeting: BCC Work Session (2026-12-01 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13312"/>
-    <summary>Washington County · 2026-12-01 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:024af040b40b:new</id>
     <title>New meeting: Regular Board Meeting (2027-01-20 18:00)</title>
     <updated>2026-11-24T12:00:00Z</updated>
@@ -1405,5 +1314,96 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHS/Overview"/>
     <summary>Oregon Legislature · 2026-12-02 17:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Rural Food Banks in Oregon; Stabilization and Crisis Unit (SACU) Report required by HB 5006 (2025)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d75b9acf368d:agenda</id>
+    <title>Agenda posted: House Interim Committee on Human Services (2026-12-02 17:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/HHS/2026-12-02-17-30"/>
+    <summary>Oregon Legislature · 2026-12-02 17:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Rural Food Banks in Oregon; Stabilization and Crisis Unit (SACU) Report required by HB 5006 (2025)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4c7bdd42bf84:new</id>
+    <title>New meeting: Joint Interim Subcommittee on Public Safety (2026-12-02 14:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/EBPS/Overview"/>
+    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room G · On the agenda: Senator Broadman, Presiding Co-Chair; Consent Grants 2. Judicial Department - Columbia County Adult Treatment Court 3. Judicial Department - Behavioral Health Facilitator Pilot…; Individual Items 1. Judicial Department - Compensation Plan Changes 14. Oregon Military Department - Combat Pistol Qualification Course 15.…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4c7bdd42bf84:agenda</id>
+    <title>Agenda posted: Joint Interim Subcommittee on Public Safety (2026-12-02 14:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/EBPS/2026-12-02-14-30"/>
+    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room G · On the agenda: Senator Broadman, Presiding Co-Chair; Consent Grants 2. Judicial Department - Columbia County Adult Treatment Court 3. Judicial Department - Behavioral Health Facilitator Pilot…; Individual Items 1. Judicial Department - Compensation Plan Changes 14. Oregon Military Department - Combat Pistol Qualification Course 15.…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:687980d77862:new</id>
+    <title>New meeting: Senate Interim Committee on Human Services (2026-12-02 14:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHS/Overview"/>
+    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is…; Wyatt v. Kotek Settlement Agreement and Neutral’s Annual Review Lacey Andresen, Deputy Director for Child Welfare, Oregon Department of…; Strengthening, Preserving, and Reunifying Families (SPRF) Program Rule Changes Molly Miller, Deputy Director, Child Welfare, ODHS Michelle…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:687980d77862:agenda</id>
+    <title>Agenda posted: Senate Interim Committee on Human Services (2026-12-02 14:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SHS/2026-12-02-14-30"/>
+    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is…; Wyatt v. Kotek Settlement Agreement and Neutral’s Annual Review Lacey Andresen, Deputy Director for Child Welfare, Oregon Department of…; Strengthening, Preserving, and Reunifying Families (SPRF) Program Rule Changes Molly Miller, Deputy Director, Child Welfare, ODHS Michelle…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:121a631adcfd:new</id>
+    <title>New meeting: Senate Interim Committee on Veterans, Emergency Management, Federal and World Affairs (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SVEMFW/Overview"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page; Studying the Use of Surveillance Technology (LC 3356); Plan for a Resilient Oregon Jonna Papaefthimiou, State Resilience Officer Debbie Cabrales, Centro de Servicios Para Campesinos Matt…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:121a631adcfd:agenda</id>
+    <title>Agenda posted: Senate Interim Committee on Veterans, Emergency Management, Federal and World Affairs (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SVEMFW/2026-12-02-11-30"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page; Studying the Use of Surveillance Technology (LC 3356); Plan for a Resilient Oregon Jonna Papaefthimiou, State Resilience Officer Debbie Cabrales, Centro de Servicios Para Campesinos Matt…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3c48c35b8463:new</id>
+    <title>New meeting: House Interim Committee on Commerce and Consumer Protection (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCCP/Overview"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room F · On the agenda: Crypto Scams Chad Mullen, National Senior Director of Financial Security, AARP Andrea Meyer, Director of Government Relations, AARP Oregon…; Oregon DOJ’s Work to Tackle High Costs, Scams, and Fraud Leslie Wu, Policy Advisor to Attorney General Dan Rayfield; Preview of Commerce and Consumer Protection Related Bills</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3c48c35b8463:agenda</id>
+    <title>Agenda posted: House Interim Committee on Commerce and Consumer Protection (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/HCCP/2026-12-02-11-30"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room F · On the agenda: Crypto Scams Chad Mullen, National Senior Director of Financial Security, AARP Andrea Meyer, Director of Government Relations, AARP Oregon…; Oregon DOJ’s Work to Tackle High Costs, Scams, and Fraud Leslie Wu, Policy Advisor to Attorney General Dan Rayfield; Preview of Commerce and Consumer Protection Related Bills</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:71e98a61d5cd:new</id>
+    <title>New meeting: Senate Interim Committee on Natural Resources and Wildfire (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SNRW/Overview"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 40 · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Wildfire Update and 2027 Legislative Priorities: Policy and Funding Needs Kyle Williams, Deputy Director, Fire Operations, Oregon…; Incentivizing Wildfire Risk Reduction Activities Chief Mariana Ruiz-Temple, State Fire Marshal, Oregon State Fire Marshal TK Keen, Oregon…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:71e98a61d5cd:agenda</id>
+    <title>Agenda posted: Senate Interim Committee on Natural Resources and Wildfire (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SNRW/2026-12-02-11-30"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 40 · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Wildfire Update and 2027 Legislative Priorities: Policy and Funding Needs Kyle Williams, Deputy Director, Fire Operations, Oregon…; Incentivizing Wildfire Risk Reduction Activities Chief Mariana Ruiz-Temple, State Fire Marshal, Oregon State Fire Marshal TK Keen, Oregon…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:79cb685c064d:new</id>
+    <title>New meeting: Senate Interim Committee on Health Care (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHC/Overview"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Oregon Insurance Coverage Mandate Impact Statements Oliver Droppers, Acting Director, Legislative Policy and Research Office (LPRO)…; Care First Coalition Reva Ricketts-Loriaux, President, Oregon Medical Association (OMA) Melissa Todd, President, Western Oregon Mental…; Hospital Discharge Challenges Nakeshia Knight, Director, Office of Aging &amp; People with Disabilities, Oregon Department of Human Services…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:79cb685c064d:agenda</id>
+    <title>Agenda posted: Senate Interim Committee on Health Care (2026-12-02 11:30)</title>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SHC/2026-12-02-11-30"/>
+    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Oregon Insurance Coverage Mandate Impact Statements Oliver Droppers, Acting Director, Legislative Policy and Research Office (LPRO)…; Care First Coalition Reva Ricketts-Loriaux, President, Oregon Medical Association (OMA) Melissa Todd, President, Western Oregon Mental…; Hospital Discharge Challenges Nakeshia Knight, Director, Office of Aging &amp; People with Disabilities, Oregon Department of Human Services…</summary>
   </entry>
 </feed>

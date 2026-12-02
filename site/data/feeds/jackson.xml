@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T19:58:08-08:00</updated>
+  <updated>2026-12-02T05:20:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:573a988e0fa7:new</id>
@@ -84,13 +84,6 @@
     <summary>City of Ashland · 2026-12-02 18:00 (PT) · 1175 E Main Street, Ashland · On the agenda: The Freshwater Trust Herbicide Report and NEW Request for Herbicide Use - IPM Policy #105; Ashland Parks Foundation Annual Report; Proposed 2027 Park Commission Meeting Schedule</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:6ed31213ca79:agenda</id>
-    <title>Agenda posted: City Council Business Meeting (2026-12-01 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1061/files/agenda/3798"/>
-    <summary>City of Ashland · 2026-12-01 18:00 (PT) · Council Chambers · On the agenda: Annual Climate &amp; Energy Action Plan Report; Public Hearing &amp; First Reading for Ordinance 3316 Amending 2.04 Rules of City Council and Resolution 2026-29 Council Practices and…; Second Readings for</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:c84e705f228c:new</id>
     <title>New meeting: Planning Commission Study Session (2027-01-26 19:00)</title>
     <updated>2026-11-27T12:00:00Z</updated>
@@ -131,13 +124,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1899"/>
     <summary>City of Talent · 2026-12-02 18:00 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:539625bcad57:new</id>
-    <title>New meeting: Regular School Board Session (2026-12-01 18:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1553?meeting=778126"/>
-    <summary>Central Point School District · 2026-12-01 18:30 (PT) · Central Point School District Office - Board Room, 300 Ash St · On the agenda: Discretionary Budget Carryover - DBD; The next Regular Board Session - January 12 at 6:30 pm in the District Office Board Room - site showcase, Central Point Elementary; Fall Sports Wrap Up</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:d5f6f44aacac:new</id>
@@ -439,33 +425,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1425/overview"/>
     <summary>City of Ashland · 2026-12-02 16:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6ed31213ca79:new</id>
-    <title>New meeting: City Council Business Meeting (2026-12-01 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1061/overview"/>
-    <summary>City of Ashland · 2026-12-01 18:00 (PT) · Council Chambers · On the agenda: Annual Climate &amp; Energy Action Plan Report; Public Hearing &amp; First Reading for Ordinance 3316 Amending 2.04 Rules of City Council and Resolution 2026-29 Council Practices and…; Second Readings for</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:70926927726e:new</id>
-    <title>New meeting: Planning Commission (2026-12-01 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=880"/>
-    <summary>City of Central Point · 2026-12-01 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ab2c81a3abb9:new</id>
-    <title>New meeting: City Council Meeting (2026-12-01 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=1731"/>
-    <summary>City of Jacksonville · 2026-12-01 18:00 (PT) · City Hall - Assembly Room, 206 N Fifth Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e01643780fc1:new</id>
-    <title>New meeting: Together for Talent Committee Meeting (2026-12-01 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1319"/>
-    <summary>City of Talent · 2026-12-01 17:00 (PT) · 104 E Main St</summary>
   </entry>
 </feed>

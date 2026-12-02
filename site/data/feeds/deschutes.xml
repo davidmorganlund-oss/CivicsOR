@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T19:58:08-08:00</updated>
+  <updated>2026-12-02T05:20:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:35adc3449478:cancelled</id>
@@ -19,13 +19,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=378"/>
     <summary>City of La Pine · 2026-12-02 17:30 (PT) · 16345 6th St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4f2a73a71802:cancelled</id>
-    <title>Cancelled: Urban Renewal Agency Meeting CANCELLED (2026-12-01 15:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=377"/>
-    <summary>City of La Pine · 2026-12-01 15:00 (PT) · 16345 6th St.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:5042739168b9:new</id>
@@ -75,12 +68,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://district.ssd6.org/event/school-board-meeting-6/"/>
     <summary>Sisters School District 6 · 2026-12-02 17:30 (PT) · Sisters School District 006, 525 E Cascade Ave, Sisters, OR 97759, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4f2a73a71802:new</id>
-    <title>New meeting: Urban Renewal Agency Meeting CANCELLED (2026-12-01 15:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=377"/>
-    <summary>City of La Pine · 2026-12-01 15:00 (PT) · 16345 6th St.</summary>
   </entry>
 </feed>

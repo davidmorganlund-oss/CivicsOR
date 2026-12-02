@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-01T19:58:08-08:00</updated>
+  <updated>2026-12-02T05:20:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:75d0b75fdf46:new</id>
@@ -187,12 +187,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://sweethomeor.portal.civicclerk.com/event/90/overview"/>
     <summary>City of Sweet Home · 2026-12-03 18:30 (PT) · 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0bb74b4b6cf5:new</id>
-    <title>New meeting: Planning Commission Work Session Meeting (2026-12-01 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=440"/>
-    <summary>City of Millersburg · 2026-12-01 18:00 (PT) · 4222 NE Old Salem Road</summary>
   </entry>
 </feed>
