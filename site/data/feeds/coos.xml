@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-02T05:20:22-08:00</updated>
+  <updated>2026-12-03T23:19:53-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:841076cb9c55:new</id>
+    <title>New meeting: CITY COUNCIL EXECUTIVE SESSION (2026-12-03 16:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bandon-or.gov/Calendar.aspx?EID=441"/>
+    <summary>City of Bandon · 2026-12-03 16:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:eb23a1cd03be:new</id>
     <title>New meeting: City Council Meeting (2027-01-04 18:30)</title>
@@ -15,7 +22,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:54e4018d6261:new</id>
-    <title>New meeting: CITY COUNCIL MEETING (2026-12-07 19:00)</title>
+    <title>New meeting: CITY COUNCIL MEETING AND EXECUTIVE SESSION (2026-12-07 19:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.bandon-or.gov/Calendar.aspx?EID=382"/>
     <summary>City of Bandon · 2026-12-07 19:00 (PT) · CITY COUNCIL CHAMBERS, 555 HIGHWAY 101</summary>

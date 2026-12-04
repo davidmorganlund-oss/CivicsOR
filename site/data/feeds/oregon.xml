@@ -4,8 +4,477 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-02T05:20:22-08:00</updated>
+  <updated>2026-12-03T23:19:53-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f60e28913428:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-01 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2226/overview"/>
+    <summary>City of Independence · 2027-02-01 19:00 (PT) · City Hall - Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1c788a820874:new</id>
+    <title>New meeting: City Council Meeting (2027-02-01 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.klamathfalls.city/Calendar.aspx?EID=842"/>
+    <summary>City of Klamath Falls · 2027-02-01 19:00 (PT) · 500 Klamath Ave.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8a520244b799:new</id>
+    <title>New meeting: City Council meeting (Verify meetings, get virtual meeting details, and more meeting information can be found on our website at www.scappoose.gov.) (2027-02-01 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.scappoose.gov/Calendar.aspx?EID=391"/>
+    <summary>City of Scappoose · 2027-02-01 19:00 (PT) · City Hall, 33568 E Columbia Ave</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5ceefd60cf39:new</id>
+    <title>New meeting: City Council (2027-02-01 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3469/overview"/>
+    <summary>City of Wilsonville · 2027-02-01 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a83cfadd8593:new</id>
+    <title>New meeting: City Council Meeting (2027-02-01 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3470/overview"/>
+    <summary>City of Keizer · 2027-02-01 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0f7ce96530cf:new</id>
+    <title>New meeting: City Council Study Session (2027-02-01 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1505/overview"/>
+    <summary>City of Ashland · 2027-02-01 17:30 (PT) · Council Chambers, 1175 E Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5cc708118468:new</id>
+    <title>New meeting: Talent Public Arts Committee Meeting (2027-02-01 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1222"/>
+    <summary>City of Talent · 2027-02-01 17:00 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:59785db62c54:new</id>
+    <title>New meeting: City Council Workshop (2027-02-01 11:45)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5615"/>
+    <summary>City of Grants Pass · 2027-02-01 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fcd7060b01d6:new</id>
+    <title>New meeting: Work Session - All Comms (2027-02-01 09:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.umatillacounty.gov/"/>
+    <summary>Umatilla County · 2027-02-01 09:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:66e91cdad487:new</id>
+    <title>New meeting: Junta Directive Escolar (Sesión de trabajo) - 01/26/27 (2027-01-26 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=240"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-26 18:00 (PT) · Sala de juntos, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:27906005e19a:new</id>
+    <title>New meeting: January Board Meeting (2027-01-20 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/january-board-meeting-2/"/>
+    <summary>Lane Transit District · 2027-01-20 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:129dea94af83:new</id>
+    <title>New meeting: Board of Commissioners Special Meeting (2027-01-19 15:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5571/overview"/>
+    <summary>Crook County · 2027-01-19 15:00 (PT) · 320 NE Court Street, Prineville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1122d427704a:new</id>
+    <title>New meeting: Board of Commissioners Special Meeting (2027-01-14 14:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5570/overview"/>
+    <summary>Crook County · 2027-01-14 14:00 (PT) · 320 NE Court Street, Prineville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:2e462540cf15:new</id>
+    <title>New meeting: Junta Directive Escolar (Sesión de negocios) - 01/12/27 (2027-01-12 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=239"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 18:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4edd4786a252:new</id>
+    <title>New meeting: Board of Commissioners Special Meeting (2027-01-12 14:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5569/overview"/>
+    <summary>Crook County · 2027-01-12 14:00 (PT) · 320 NE Court Street, Prineville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:68cc36a57b0c:new</id>
+    <title>New meeting: Board Meeting (Winter Retreat) - 01/09/27 (2027-01-09 08:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=190"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-09 08:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6dfdec6a27e4:new</id>
+    <title>New meeting: Junta Directive Escolar (Retiro de Invierno) - 01/09/27 (2027-01-09 08:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=238"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-09 08:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8ee7874222d8:new</id>
+    <title>New meeting: Board of Commissioners Special Meeting (2027-01-07 10:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5568/overview"/>
+    <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:85ffabfce00f:new</id>
+    <title>New meeting: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13763"/>
+    <summary>Washington County · 2027-01-06 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:85ffabfce00f:cancelled</id>
+    <title>Cancelled: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13763"/>
+    <summary>Washington County · 2027-01-06 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e6124a518c15:new</id>
+    <title>New meeting: Strategic Planning Committee (2027-01-05 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/strategic-planning-committee-3/"/>
+    <summary>Lane Transit District · 2027-01-05 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:780b25f96ca6:new</id>
+    <title>New meeting: City Council Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3482/overview"/>
+    <summary>City of Keizer · 2027-01-04 18:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5e1fec421252:cancelled</id>
+    <title>Cancelled: Planning Commission Meeting (2026-12-24 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.woodburn-or.gov/Calendar.aspx?EID=936"/>
+    <summary>City of Woodburn · 2026-12-24 18:30 (PT) · City Hall, 270 Montgomery Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7b68deecb73f:cancelled</id>
+    <title>Cancelled: City Council Work Session (2026-12-22 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2238/overview"/>
+    <summary>City of Independence · 2026-12-22 18:30 (PT) · City Hall - Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b13b4a07183b:new</id>
+    <title>New meeting: Special City Council Meeting (2026-12-17 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/4327/overview"/>
+    <summary>City of Independence · 2026-12-17 18:30 (PT) · City Hall - Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8b1672e06222:agenda</id>
+    <title>Agenda posted: Parks Board Meeting (2026-12-17 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2289/files/agenda/10799"/>
+    <summary>City of Independence · 2026-12-17 18:00 (PT) · Event Center-Heritage Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8b1672e06222:cancelled</id>
+    <title>Cancelled: Parks Board Meeting (2026-12-17 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2289/overview"/>
+    <summary>City of Independence · 2026-12-17 18:00 (PT) · Event Center-Heritage Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6b8ac7d81756:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Balancing Working Lands and Energy (2026-12-17 13:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5561/files/agenda/10010"/>
+    <summary>Crook County · 2026-12-17 13:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome – Marlo Dill; Review of minutes; Review of Goal 5 administrative rules and current comprehensive plan related to groundwater resources</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c08c0f1f484d:cancelled</id>
+    <title>Cancelled: Planning Commission - Dec 16 2026 (2026-12-16 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13419"/>
+    <summary>Washington County · 2026-12-16 18:30 (PT) · Hybrid meeting (in-person and virtual)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fc0e4711b7e9:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Protecting Our Natural Heritage (2026-12-16 13:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5560/files/agenda/10008"/>
+    <summary>Crook County · 2026-12-16 13:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome – Hunter Neuharth; Review of minutes; Initial review of programs to address Goal 5 – riparian areas and wilderness areas</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fde50b38a20c:new</id>
+    <title>New meeting: Special City Council meeting (2026-12-15 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ci.carlton.or.us/"/>
+    <summary>City of Carlton · 2026-12-15 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:daec7f4eb7c6:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Preserving Our Community Character (2026-12-15 10:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5562/files/agenda/10005"/>
+    <summary>Crook County · 2026-12-15 10:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome – Kirk Giovanini, Chair; Review of minutes; Review of existing comprehensive plan materials for Scenic Areas</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a39eef0c32c8:new</id>
+    <title>New meeting: City Council Meeting (2026-12-14 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=675"/>
+    <summary>City of Florence · 2026-12-14 18:00 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cd2d079f344e:new</id>
+    <title>New meeting: Joint Task Force on Municipal Solid Waste in the Willamette Valley (2026-12-11 13:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFMSW/Overview"/>
+    <summary>Oregon Legislature · 2026-12-11 13:00 (PT) · Virtual HR 50 · On the agenda: This is a virtual meeting. A livestream can be watched at the State Capitol; Task Force Report Overview LPRO Staff; Adoption of Task Force Report</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cd2d079f344e:agenda</id>
+    <title>Agenda posted: Joint Task Force on Municipal Solid Waste in the Willamette Valley (2026-12-11 13:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JTFMSW/2026-12-11-13-00"/>
+    <summary>Oregon Legislature · 2026-12-11 13:00 (PT) · Virtual HR 50 · On the agenda: This is a virtual meeting. A livestream can be watched at the State Capitol; Task Force Report Overview LPRO Staff; Adoption of Task Force Report</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9b1669dd0d77:new</id>
+    <title>New meeting: Board of Director's Meeting (2026-12-10 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1566?meeting=771344"/>
+    <summary>Estacada School District · 2026-12-10 19:00 (PT) · Estacada High School Room 35, 255 NE 6th St · On the agenda: I.1.a. Approval of November 10, 2026 Board Meeting Minutes; I.1.b. Approval of Personnel Action as presented in &quot;Staff Reports&quot;</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c7294f190f3a:agenda</id>
+    <title>Agenda posted: Kitakata Sister City Advisory Board (2026-12-10 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3438/files/agenda/6267"/>
+    <summary>City of Wilsonville · 2026-12-10 18:00 (PT) · Wilsonville Parks and Recreation Admin Office, 29600 SW Park Place, Wilsonville · On the agenda: Delegation Visit - Planning &amp; Brainstorming; Host Family Recruitment Strategies &amp; Timelines</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e5a46126e3e5:new</id>
+    <title>New meeting: Board Workshop (2026-12-10 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1566?meeting=780651"/>
+    <summary>Estacada School District · 2026-12-10 18:00 (PT) · Estacada High School Room 35, 255 NE 6th St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b0b7e99e3b0f:new</id>
+    <title>New meeting: Housing &amp; Human Services Advisory Committee (2026-12-10 16:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1556/overview"/>
+    <summary>City of Ashland · 2026-12-10 16:30 (PT) · 51 Winburn Way, Ashland · On the agenda: 2200 Ashland Street RFP; Work Plan Review and Approval; Strategic Goal Review and Refine</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b0b7e99e3b0f:agenda</id>
+    <title>Agenda posted: Housing &amp; Human Services Advisory Committee (2026-12-10 16:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1556/files/agenda/3823"/>
+    <summary>City of Ashland · 2026-12-10 16:30 (PT) · 51 Winburn Way, Ashland · On the agenda: 2200 Ashland Street RFP; Work Plan Review and Approval; Strategic Goal Review and Refine</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:51c946ccd551:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-09 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://rockawaybeachor.portal.civicclerk.com/event/2756/files/agenda/8802"/>
+    <summary>City of Rockaway Beach · 2026-12-09 18:00 (PT) · Rockaway Beach City Hall, 276 S Hwy 101, Rockaway Beach · On the agenda: Presentation – Neah-Kah-Nie Coast Art Music &amp; Cultural Foundation (NCAM) 2025-2026 Large Community Grant Closeout Report - Kristin…; Consideration of Resolution No. 2026-40: A Resolution Setting the Meeting Calendar for 2027; Consideration of Resolution No. 2026-41: A Resolution Approving City Manager Performance Evaluation Annual Summary</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:578cc9d33781:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2026-12-09 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/1721/files/agenda/6701"/>
+    <summary>City of Toledo · 2026-12-09 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo · On the agenda: Conditional Use Permit for a food production ​operation in the Commercial Zone (File #CU-1-26), for property located at 496 NE Hwy 20…; City Project Updates; Updates and Reports</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ebc990ba2993:agenda</id>
+    <title>Agenda posted: Planning Commission (2026-12-09 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3410/files/agenda/6255"/>
+    <summary>City of Wilsonville · 2026-12-09 18:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Consideration of the October 14, 2026 Planning Commission minutes; Housing Statutory Compliance, Part 2 (Rybold)(60 minutes); Food Cart Policy (Mombert/Pearlman)(30 minutes)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fcdd8ed2d687:agenda</id>
+    <title>Agenda posted: Museum Advisory Board Meeting (2026-12-09 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2276/files/agenda/10797"/>
+    <summary>City of Independence · 2026-12-09 17:30 (PT) · Heritage Room, Event Center · On the agenda: Status updates from volunteer tasks from last meeting</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a622ed4b762b:agenda</id>
+    <title>Agenda posted: City Council Workshop (2026-12-09 16:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://rockawaybeachor.portal.civicclerk.com/event/2743/files/agenda/8796"/>
+    <summary>City of Rockaway Beach · 2026-12-09 16:30 (PT) · Rockaway Beach City Hall, 276 S Hwy 101, Rockaway Beach · On the agenda: Review 2027 Meeting Calendar (4:31 p.m.); Review of Draft Rules &amp; Regulations for Utility Services (4:36 p.m.); Façade Grant/Business Reinvestment Program Policy Discussion (5:00 p.m.)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:64a79496e1b5:agenda</id>
+    <title>Agenda posted: Board of Commissioners Work Session (2026-12-09 09:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/4502/files/agenda/10014"/>
+    <summary>Crook County · 2026-12-09 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Crook County Foundation – General Operating Support Request; Treasurer's Report November 2026; Public Records Request Module – Implementation Update</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:67a50e8fe8a6:new</id>
+    <title>New meeting: Beaverton School Board Business Meeting (2026-12-08 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1443?meeting=780477"/>
+    <summary>Beaverton School District · 2026-12-08 19:00 (PT) · District Office, 1260 NW Waterhouse Avenue · On the agenda: I.A. Call to Order; I.B. Attendance; I.C. Agenda Review</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c0aaa6e22f26:new</id>
+    <title>New meeting: City Council - Special Recognition Event (2026-12-08 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.troutdaleoregon.gov/Calendar.aspx?EID=705"/>
+    <summary>City of Troutdale · 2026-12-08 18:30 (PT) · Troutdale Police Community Center - Kellogg Room, 234 SW Kendall Ct</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4e1ad609de6b:agenda</id>
+    <title>Agenda posted: Diversity, Equity and Inclusion (DEI) Committee (2026-12-08 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3542/files/agenda/6266"/>
+    <summary>City of Wilsonville · 2026-12-08 18:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Las Posadas; Language Access; 2027 Priorities</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f08f648da7b8:agenda</id>
+    <title>Agenda posted: City Commission Work Session (2026-12-08 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3538/files/agenda/9462"/>
+    <summary>City of Oregon City · 2026-12-08 18:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City · On the agenda: Legislative Affairs Discussion and Updates; Public Works Center Street Property — Rezoning, Site Preparation and Disposition; Upcoming Work Session Agenda Items</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cdd27b83c825:new</id>
+    <title>New meeting: Regular Board Meeting (2026-12-08 17:45)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1562?meeting=780467"/>
+    <summary>Woodburn School District · 2026-12-08 17:45 (PT) · Woodburn School District Office, 1390 Meridian Dr. · On the agenda: )1. Woodburn High School and Success High School; )2.1. Woodburn High School and Success High School (6:32-6:52); )2.2. Interim Assessment Report (6:52-7:02)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8d97b41085b7:new</id>
+    <title>New meeting: 2026-12-08 City Council Work Session (2026-12-08 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bakercity.com/Calendar.aspx?EID=514"/>
+    <summary>City of Baker City · 2026-12-08 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:80943dfb1343:new</id>
+    <title>New meeting: 2026-12-08 City Council Executive Session (2026-12-08 17:15)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bakercity.com/Calendar.aspx?EID=513"/>
+    <summary>City of Baker City · 2026-12-08 17:15 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:18d685d7330a:cancelled</id>
+    <title>Cancelled: State Transportation Improvement Fund (STIF) Advisory Committee Meeting (2026-12-08 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/state-transportation-improvement-fund-stif-advisory-committee-meeting-8/"/>
+    <summary>Lane Transit District · 2026-12-08 17:00 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4b786db1c443:new</id>
+    <title>New meeting: City Council Executive Session Meeting (2026-12-08 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=1294"/>
+    <summary>City of Millersburg · 2026-12-08 17:00 (PT) · City Hall, 4222 NE Old Salem Road</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6f056646b3a2:new</id>
+    <title>New meeting: Council work session (2026-12-08 11:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3758&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6f056646b3a2:agenda</id>
+    <title>Agenda posted: Council work session (2026-12-08 11:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3758_A_Council_work_session_26-12-08_Agenda.pdf"/>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5b2f0a6a525e:agenda</id>
+    <title>Agenda posted: City Council (2026-12-07 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3467/files/agenda/6262"/>
+    <summary>City of Wilsonville · 2026-12-07 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Election Integrity, Civil Discourse, and Civic Participation (Mayor); 2027 Legislative Agenda (Wild) [30 min]; General Fund Strategic Assessment Meeting #1 (Rymer) [60 min]</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b4a22d236e05:new</id>
+    <title>New meeting: Urban Renewal Agency (2026-12-07 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3605/overview"/>
+    <summary>City of Wilsonville · 2026-12-07 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Motion to approve the following order of the agenda</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b4a22d236e05:agenda</id>
+    <title>Agenda posted: Urban Renewal Agency (2026-12-07 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3605/files/agenda/6260"/>
+    <summary>City of Wilsonville · 2026-12-07 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Motion to approve the following order of the agenda</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1308d4f340bf:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-07 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3525/files/agenda/5945"/>
+    <summary>City of Keizer · 2026-12-07 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: RESOLUTION - Accepting the Canvass of Election Votes from the November 3, 2026, General Election for the Keizer City Council Positions…; Parks &amp; Recreation Advisory Board Recommended Strategy for the Parks Masterplan Revision; ORDINANCE - Relating to Street Naming and Addresses; Amending Keizer Code Chapter 36, Article III</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ec5f45da5b74:new</id>
+    <title>New meeting: Regular Meeting (2026-12-07 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1543?meeting=779008"/>
+    <summary>West Linn-Wilsonville School District · 2026-12-07 18:00 (PT) · Administration Building, 22210 SW Stafford Road · On the agenda: Riverside High School - Appollonia Munoz; West Linn High School - Bianca Perry; Wilsonville High School - Avery Novitsky</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:51a39597cbaa:new</id>
+    <title>New meeting: Work Session and Regular Board Meeting (2026-12-07 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/4152?meeting=781226"/>
+    <summary>Tigard-Tualatin School District · 2026-12-07 17:00 (PT) · Tigard-Tualatin Training Center, 9550 SW Murdock St. · On the agenda: I.A. School Continuous Improvement Plans – Roundtable Discussions – Jessica Swindle, Director of Teaching &amp; Learning; X.A. 8:15 PM — RESOLUTION 2627-10 — Supplemental Budget — General Fund — Jessica Seay, Chief Financial Officer; X.B. 8:30 PM — Video Camera System — Jarvis Gomes, Administrator of Risk and Safety</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fccabed76fde:agenda</id>
+    <title>Agenda posted: Marina Advisory Committee Meeting (2026-12-07 14:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/1167/files/agenda/6387"/>
+    <summary>City of Warrenton · 2026-12-07 14:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Officer Elections; Ordinance and Resolution Recommendations</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:236671218ed9:cancelled</id>
+    <title>Cancelled: Community Diversity Engagement Committee Meeting ~ CANCELLED (2026-12-03 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3542/overview"/>
+    <summary>City of Keizer · 2026-12-03 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b715e8980bd6:new</id>
+    <title>New meeting: Public Listening Session and Work Session (2026-12-03 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/915?meeting=780987"/>
+    <summary>Portland Public Schools · 2026-12-03 17:00 (PT) · Benson High School, 546 NE 12th Ave.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:841076cb9c55:new</id>
+    <title>New meeting: CITY COUNCIL EXECUTIVE SESSION (2026-12-03 16:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bandon-or.gov/Calendar.aspx?EID=441"/>
+    <summary>City of Bandon · 2026-12-03 16:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:497071a5e2ec:new</id>
     <title>New meeting: Citizenship Class (SOAR) (2027-01-30 11:00)</title>
@@ -144,7 +613,7 @@
     <title>New meeting: Planning Commission Meeting (2026-12-09 18:00)</title>
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://toledoor.portal.civicclerk.com/event/1721/overview"/>
-    <summary>City of Toledo · 2026-12-09 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo</summary>
+    <summary>City of Toledo · 2026-12-09 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo · On the agenda: Conditional Use Permit for a food production ​operation in the Commercial Zone (File #CU-1-26), for property located at 496 NE Hwy 20…; City Project Updates; Updates and Reports</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1ba6e1df8ae9:agenda</id>
@@ -157,7 +626,7 @@
     <id>tag:civicsor.org,2026:2d549f0d2c2c:agenda</id>
     <title>Agenda posted: City Council Meeting (2026-12-08 18:30)</title>
     <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/40/files/agenda/5387"/>
+    <link href="https://sweethomeor.portal.civicclerk.com/event/40/files/agenda/5389"/>
     <summary>City of Sweet Home · 2026-12-08 18:30 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
   </entry>
   <entry>
@@ -301,34 +770,6 @@
     <summary>Klamath County School District · 2026-12-03 14:00 (PT) · Klamath County School District Office, 2845 Greensprings Dr.</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:22a208fc3ef7:new</id>
-    <title>New meeting: Urban Renewal Agency Meeting (2026-12-02 17:45)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/1720/overview"/>
-    <summary>City of Toledo · 2026-12-02 17:45 (PT) · 206 N Main Street, PO Box 220, Toledo · On the agenda: Comments ​​​​; Discussion; Request for Agency Action</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:22a208fc3ef7:agenda</id>
-    <title>Agenda posted: Urban Renewal Agency Meeting (2026-12-02 17:45)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/1720/files/agenda/6699"/>
-    <summary>City of Toledo · 2026-12-02 17:45 (PT) · 206 N Main Street, PO Box 220, Toledo · On the agenda: Comments ​​​​; Discussion; Request for Agency Action</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1acf9a53c0c4:new</id>
-    <title>New meeting: Teaching, Learning, and Enrollment Committee Meeting (2026-12-02 16:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/915?meeting=780055"/>
-    <summary>Portland Public Schools · 2026-12-02 16:30 (PT) · Dr. Matthew Prophet Education Center, 501 N. Dixon St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f1ba5e39201a:new</id>
-    <title>New meeting: Developmental Disabilities Council (2026-12-02 10:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13762"/>
-    <summary>Washington County · 2026-12-02 10:00 (PT) · Virtual</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:3d4edbfdd9e2:new</id>
     <title>New meeting: Business Assistance Committee Meeting (2027-01-29 09:00)</title>
     <updated>2026-11-30T12:00:00Z</updated>
@@ -397,13 +838,6 @@
     <updated>2026-11-29T12:00:00Z</updated>
     <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=191"/>
     <summary>Salem-Keizer Public Schools · 2027-01-12 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:585ae9838fa4:new</id>
-    <title>New meeting: Board Meeting (Winter Retreat) - 01/09/27 (2027-01-09 18:00)</title>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=190"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-09 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:579e4897119c:new</id>
@@ -500,7 +934,7 @@
     <id>tag:civicsor.org,2026:9f50a46a0ce4:agenda</id>
     <title>Agenda posted: Planning Commission Regular Meeting (2026-12-09 16:00)</title>
     <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5516/files/agenda/9925"/>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5516/files/agenda/10002"/>
     <summary>Crook County · 2026-12-09 16:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Planning Commission position vacancy interviews and recommendation; 217-26-000141-PLNG Comprehensive Plan Amendment &amp; 217-26-000142-PLNG Zone Map Amendment; Community Development Updates</summary>
   </entry>
   <entry>
@@ -533,7 +967,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:236671218ed9:agenda</id>
-    <title>Agenda posted: Community Diversity Engagement Committee Meeting (2026-12-03 18:00)</title>
+    <title>Agenda posted: Community Diversity Engagement Committee Meeting ~ CANCELLED (2026-12-03 18:00)</title>
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3542/files/agenda/5937"/>
     <summary>City of Keizer · 2026-12-03 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
@@ -544,48 +978,6 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1437/files/agenda/3796"/>
     <summary>City of Ashland · 2026-12-03 14:30 (PT) · Council Chambers, 1175 E. Main Street · On the agenda: City of Ashland Annual Comprehensive Financial Report (ACFR); Management Letter; Questions and answers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:12cb2897db9c:agenda</id>
-    <title>Agenda posted: City Commission Regular Meeting (first Wednesdays) (2026-12-02 19:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://oregoncityor.portal.civicclerk.com/event/3569/files/agenda/9445"/>
-    <summary>City of Oregon City · 2026-12-02 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City · On the agenda: Please see the public comment guidelines below; Oregon Department of Transportation Update; Oregon City Watershed Council Annual Report</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:eec41709ba1f:agenda</id>
-    <title>Agenda posted: Library Board (2026-12-02 18:30)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/1787/files/agenda/6245"/>
-    <summary>City of Wilsonville · 2026-12-02 18:30 (PT) · Wilsonville Public Library, 8200 SW Wilsonville Road, Wilsonville · On the agenda: Initial FY28 Budget Discuccion; Work Plans/Goals; E-Books Presentation</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:566c63a66966:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/94/files/agenda/6682"/>
-    <summary>City of Toledo · 2026-12-02 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo · On the agenda: Comments; Request for Council Action; Tracker</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a2209c00e5a5:agenda</id>
-    <title>Agenda posted: Park Commission Regular Business Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1311/files/agenda/3794"/>
-    <summary>City of Ashland · 2026-12-02 18:00 (PT) · 1175 E Main Street, Ashland · On the agenda: The Freshwater Trust Herbicide Report and NEW Request for Herbicide Use - IPM Policy #105; Ashland Parks Foundation Annual Report; Proposed 2027 Park Commission Meeting Schedule</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0bdac0c574b3:new</id>
-    <title>New meeting: Site Council Meeting (2026-12-02 17:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1554?meeting=780148"/>
-    <summary>Corbett School District · 2026-12-02 17:00 (PT) · District Office in old MS/Room 6, 35800 E Historic Columbia River Highway</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:15f01b6123e1:agenda</id>
-    <title>Agenda posted: Board of Commissioners Regular Session Meeting (2026-12-02 09:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/4498/files/agenda/9994"/>
-    <summary>Crook County · 2026-12-02 09:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Consider Approval of Order 2026–48 In the Matter of Appointments to the Ag Extension Service District Advisory Board; Consider Approval of Order 2026–49 In the Matter of Appointment to the Budget Committee; Consider Approval of FY28 Budget Process Calendar</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6141c499546d:new</id>
@@ -974,7 +1366,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c08c0f1f484d:new</id>
-    <title>New meeting: Planning Commission (2026-12-16 18:30)</title>
+    <title>New meeting: Planning Commission - Dec 16 2026 (2026-12-16 18:30)</title>
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13419"/>
     <summary>Washington County · 2026-12-16 18:30 (PT) · Hybrid meeting (in-person and virtual)</summary>
@@ -1013,397 +1405,5 @@
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13464"/>
     <summary>Washington County · 2026-12-15 17:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1cb44dba1898:new</id>
-    <title>New meeting: BCC Work Session (2026-12-15 14:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13288"/>
-    <summary>Washington County · 2026-12-15 14:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c3a7c52c8710:new</id>
-    <title>New meeting: School Board Business Meeting (2026-12-14 18:30)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc93bihmeglb881ofdqen5g%40group.calendar.google.com"/>
-    <summary>McMinnville School District · 2026-12-14 18:30 (PT) · 800 NE Lafayette Avenue, McMinnville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:01abc4a37635:new</id>
-    <title>New meeting: Work Session - All Comms (2026-12-14 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://www.umatillacounty.gov/"/>
-    <summary>Umatilla County · 2026-12-14 09:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:111fc3bc6838:new</id>
-    <title>New meeting: Strengthening Participation and Reaching Communities (SPARC) Joint Districts 2&amp;4 (2026-12-10 19:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13760"/>
-    <summary>Washington County · 2026-12-10 19:00 (PT) · Hybrid</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7fbd9a2ab01c:new</id>
-    <title>New meeting: Garbage and Recycling Advisory Committee (2026-12-10 18:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13551"/>
-    <summary>Washington County · 2026-12-10 18:00 (PT) · Virtual</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2a085eba3d06:new</id>
-    <title>New meeting: BCC Work Session (2026-12-08 13:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13235"/>
-    <summary>Washington County · 2026-12-08 13:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a2d92a5b68c5:new</id>
-    <title>New meeting: Board of County Commissioners (BCC) (2026-12-08 11:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13290"/>
-    <summary>Washington County · 2026-12-08 11:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:aa113decf160:new</id>
-    <title>New meeting: Clean Water Services (CWS) Board of Directors Work Session (2026-12-08 09:30)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13462"/>
-    <summary>Washington County · 2026-12-08 09:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b708d96b363a:new</id>
-    <title>New meeting: Clean Water Services (CWS) Board of Directors (2026-12-08 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13463"/>
-    <summary>Washington County · 2026-12-08 09:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d3babd1d8674:new</id>
-    <title>New meeting: Advisory Council on Racial Equity (ACRE) (2026-12-07 18:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13328"/>
-    <summary>Washington County · 2026-12-07 18:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room, Room 120D</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1217ef3e4a1f:new</id>
-    <title>New meeting: Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC) (2026-12-03 13:30)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13367"/>
-    <summary>Washington County · 2026-12-03 13:30 (PT) · Zoom</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ef3d6d1cf4c3:new</id>
-    <title>New meeting: BCC Work Session (2026-12-03 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13752"/>
-    <summary>Washington County · 2026-12-03 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:bebce5b4a289:new</id>
-    <title>New meeting: Planning Commission (2026-12-02 13:30)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13412"/>
-    <summary>Washington County · 2026-12-02 13:30 (PT) · Hybrid meeting (in-person and virtual)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:cc39eeb285f5:new</id>
-    <title>New meeting: Board of Commissioners Meeting - Public Meeting (2026-12-02 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://www.umatillacounty.gov/"/>
-    <summary>Umatilla County · 2026-12-02 09:00 (PT) · 214 SE 4th St, Pendleton, OR 97801, USA, Courthouse-1-North-Room 130</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:024af040b40b:new</id>
-    <title>New meeting: Regular Board Meeting (2027-01-20 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
-    <summary>Eugene School District 4J · 2027-01-20 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9180c0889f1d:new</id>
-    <title>New meeting: School Board Regular Session (2027-01-14 18:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1537"/>
-    <summary>Ashland School District · 2027-01-14 18:30 (PT) · Ashland City Council Chamber, 1175 East Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2be7adafe5b9:new</id>
-    <title>New meeting: Kitakata Sister City Advisory Board (2027-01-14 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3439/overview"/>
-    <summary>City of Wilsonville · 2027-01-14 18:00 (PT) · Wilsonville Parks and Recreation Admin Office, 29600 SW Park Place, Wilsonville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:52b423ee63ab:new</id>
-    <title>New meeting: Board Retreat (2027-01-13 17:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
-    <summary>Eugene School District 4J · 2027-01-13 17:30 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fecbd0f8ac5e:new</id>
-    <title>New meeting: One Book, One Beaverton: Simon Benson: Lumber King &amp; Portland Civic Leader (2027-01-12 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://wccls.bibliocommons.com/events/6b060ba08d474500d09816b6"/>
-    <summary>Washington County Cooperative Library Services · 2027-01-12 18:00 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e9fc9fece846:new</id>
-    <title>New meeting: Board Meeting (2027-01-06 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
-    <summary>Eugene School District 4J · 2027-01-06 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c6e1a8895229:new</id>
-    <title>New meeting: School Board Regular Session (2026-12-17 18:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1537"/>
-    <summary>Ashland School District · 2026-12-17 18:30 (PT) · Ashland City Council Chamber, 1175 East Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ff3557c914c9:new</id>
-    <title>New meeting: Planning Commission (2026-12-17 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://boardmanor.portal.civicclerk.com/event/606/overview"/>
-    <summary>City of Boardman · 2026-12-17 18:00 (PT) · 200 City Center Circle, Boardman · On the agenda: RVW26-000062: Chris Baugh Architect, applicant, Tyler Spencer, owner. Property is described as tax lot 4400 of Assessor’s Map 4N 25E 09DB…; Boardman Comprehensive Plan: City of Boardman, applicant. This request is to replace the Comprehensive Plan, adopt a Comprehensive Plan…; Planning Official Update</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:659fce5aea88:new</id>
-    <title>New meeting: Transportation Advisory Committee and Planning Commission Joint Meeting (2026-12-17 16:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1554/overview"/>
-    <summary>City of Ashland · 2026-12-17 16:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b89539cb3767:new</id>
-    <title>New meeting: Board Work Session (2026-12-16 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
-    <summary>Eugene School District 4J · 2026-12-16 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:35adc3449478:cancelled</id>
-    <title>Cancelled: Planning Commission Meeting CANCELLED (2026-12-16 17:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=380"/>
-    <summary>City of La Pine · 2026-12-16 17:30 (PT) · 16345 6th St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8497917021ff:new</id>
-    <title>New meeting: Arts, Culture, and Heritage Commission (2026-12-16 17:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3625/overview"/>
-    <summary>City of Wilsonville · 2026-12-16 17:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6e0d5515730b:cancelled</id>
-    <title>Cancelled: Development Review Board A (2026-12-14 18:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3397/overview"/>
-    <summary>City of Wilsonville · 2026-12-14 18:30 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c7294f190f3a:new</id>
-    <title>New meeting: Kitakata Sister City Advisory Board (2026-12-10 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3438/overview"/>
-    <summary>City of Wilsonville · 2026-12-10 18:00 (PT) · Wilsonville Parks and Recreation Admin Office, 29600 SW Park Place, Wilsonville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:102be800c29d:new</id>
-    <title>New meeting: Planning Commission (2026-12-09 19:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.troutdaleoregon.gov/Calendar.aspx?EID=703"/>
-    <summary>City of Troutdale · 2026-12-09 19:00 (PT) · Troutdale Police Community Center - Kellogg Room, 234 SW Kendall Ct</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8f853946a74b:new</id>
-    <title>New meeting: City Council (2026-12-08 19:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.troutdaleoregon.gov/Calendar.aspx?EID=702"/>
-    <summary>City of Troutdale · 2026-12-08 19:00 (PT) · Troutdale Police Community Center - Kellogg Room, 234 SW Kendall Ct</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b2eee1ca5f67:new</id>
-    <title>New meeting: Legislative Breakfast (2026-12-07 07:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
-    <summary>Eugene School District 4J · 2026-12-07 07:30 (PT) · District Office, 200 North Monroe Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9779edbc9480:new</id>
-    <title>New meeting: Policy Committee Meeting (2026-12-03 19:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1539?meeting=778358"/>
-    <summary>Molalla River School District · 2026-12-03 19:00 (PT) · MRSD Board Room, 412 S. Swiegle Ave</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2533bb324454:new</id>
-    <title>New meeting: Joint Committee on Legislative Audits (2026-12-03 12:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAUD/Overview"/>
-    <summary>Oregon Legislature · 2026-12-03 12:30 (PT) · Oregon State Capitol, Hearing Room 30 · On the agenda: Senator Lieber, Presiding Co-Chair; Secretary of State / Oregon Health Authority - Medicaid Duplicate IDs Put Federal Funding at Risk (Report No. 2026-26); Secretary of State / Department of Corrections / Oregon Youth Authority - Youth and Adults in Close-Custody Correctional Facilities Need…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2533bb324454:agenda</id>
-    <title>Agenda posted: Joint Committee on Legislative Audits (2026-12-03 12:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JLAUD/2026-12-03-12-30"/>
-    <summary>Oregon Legislature · 2026-12-03 12:30 (PT) · Oregon State Capitol, Hearing Room 30 · On the agenda: Senator Lieber, Presiding Co-Chair; Secretary of State / Oregon Health Authority - Medicaid Duplicate IDs Put Federal Funding at Risk (Report No. 2026-26); Secretary of State / Department of Corrections / Oregon Youth Authority - Youth and Adults in Close-Custody Correctional Facilities Need…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0b11be9fd513:new</id>
-    <title>New meeting: Joint: Emergency Board (2026-12-03 08:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/EB/Overview"/>
-    <summary>Oregon Legislature · 2026-12-03 08:30 (PT) · Oregon State Capitol, Hearing Room 40 · On the agenda: Representative Fahey, Presiding Co-Chair; Consent Grants - Natural Resources Subcommittee 29. Department of Fish and Wildlife - Native Seed Supply Chain 30. Department of Fish and…; Consent Grants - Public Safety Subcommittee 2. Judicial Department - Columbia County Adult Treatment Court 3. Judicial Department -…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0b11be9fd513:agenda</id>
-    <title>Agenda posted: Joint: Emergency Board (2026-12-03 08:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/EB/2026-12-03-08-30"/>
-    <summary>Oregon Legislature · 2026-12-03 08:30 (PT) · Oregon State Capitol, Hearing Room 40 · On the agenda: Representative Fahey, Presiding Co-Chair; Consent Grants - Natural Resources Subcommittee 29. Department of Fish and Wildlife - Native Seed Supply Chain 30. Department of Fish and…; Consent Grants - Public Safety Subcommittee 2. Judicial Department - Columbia County Adult Treatment Court 3. Judicial Department -…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:95f554ed13be:new</id>
-    <title>New meeting: Joint Committee on Information Management and Technology (2026-12-03 08:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCIMT/Overview"/>
-    <summary>Oregon Legislature · 2026-12-03 08:30 (PT) · Oregon State Capitol, Hearing Room G · On the agenda: Representative Chotzen, Presiding Co-Chair; Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Cybersecurity Briefing - Local Government Ransomware Attack (2023) Presenter: Jay Trost, Curry County Commissioner</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:95f554ed13be:agenda</id>
-    <title>Agenda posted: Joint Committee on Information Management and Technology (2026-12-03 08:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JLCIMT/2026-12-03-08-30"/>
-    <summary>Oregon Legislature · 2026-12-03 08:30 (PT) · Oregon State Capitol, Hearing Room G · On the agenda: Representative Chotzen, Presiding Co-Chair; Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Cybersecurity Briefing - Local Government Ransomware Attack (2023) Presenter: Jay Trost, Curry County Commissioner</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:44201b006dc7:new</id>
-    <title>New meeting: Citizens Advisory Committee (2026-12-02 19:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.troutdaleoregon.gov/Calendar.aspx?EID=701"/>
-    <summary>City of Troutdale · 2026-12-02 19:00 (PT) · Troutdale Police Community Center - Kellogg Room, 234 SW Kendall Ct</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:301ca932a0e2:new</id>
-    <title>New meeting: Regular Board Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1549?meeting=753232"/>
-    <summary>Eugene School District 4J · 2026-12-02 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street · On the agenda: X.1. Monthly Financial Report Presenter: Bob Blyth, Interim Director for Financial Services; X.2. Star Renaissance Interim Assessments Fall Report Presenters: Erin Gaston, Elementary Curriculum &amp; MTSS Administrator Courtney Leonard…; X.3. Student Device Care and 3-Year Technology Plan Presenter: Dan Farley, Director of Technology</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b3e329b118de:new</id>
-    <title>New meeting: City Council Study Session (2026-12-02 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1899"/>
-    <summary>City of Talent · 2026-12-02 18:00 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1bdb88702f53:cancelled</id>
-    <title>Cancelled: Planning Commission Meeting CANCELLED (2026-12-02 17:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=378"/>
-    <summary>City of La Pine · 2026-12-02 17:30 (PT) · 16345 6th St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d75b9acf368d:new</id>
-    <title>New meeting: House Interim Committee on Human Services (2026-12-02 17:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHS/Overview"/>
-    <summary>Oregon Legislature · 2026-12-02 17:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Rural Food Banks in Oregon; Stabilization and Crisis Unit (SACU) Report required by HB 5006 (2025)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d75b9acf368d:agenda</id>
-    <title>Agenda posted: House Interim Committee on Human Services (2026-12-02 17:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/HHS/2026-12-02-17-30"/>
-    <summary>Oregon Legislature · 2026-12-02 17:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Rural Food Banks in Oregon; Stabilization and Crisis Unit (SACU) Report required by HB 5006 (2025)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4c7bdd42bf84:new</id>
-    <title>New meeting: Joint Interim Subcommittee on Public Safety (2026-12-02 14:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/EBPS/Overview"/>
-    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room G · On the agenda: Senator Broadman, Presiding Co-Chair; Consent Grants 2. Judicial Department - Columbia County Adult Treatment Court 3. Judicial Department - Behavioral Health Facilitator Pilot…; Individual Items 1. Judicial Department - Compensation Plan Changes 14. Oregon Military Department - Combat Pistol Qualification Course 15.…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4c7bdd42bf84:agenda</id>
-    <title>Agenda posted: Joint Interim Subcommittee on Public Safety (2026-12-02 14:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/EBPS/2026-12-02-14-30"/>
-    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room G · On the agenda: Senator Broadman, Presiding Co-Chair; Consent Grants 2. Judicial Department - Columbia County Adult Treatment Court 3. Judicial Department - Behavioral Health Facilitator Pilot…; Individual Items 1. Judicial Department - Compensation Plan Changes 14. Oregon Military Department - Combat Pistol Qualification Course 15.…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:687980d77862:new</id>
-    <title>New meeting: Senate Interim Committee on Human Services (2026-12-02 14:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHS/Overview"/>
-    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is…; Wyatt v. Kotek Settlement Agreement and Neutral’s Annual Review Lacey Andresen, Deputy Director for Child Welfare, Oregon Department of…; Strengthening, Preserving, and Reunifying Families (SPRF) Program Rule Changes Molly Miller, Deputy Director, Child Welfare, ODHS Michelle…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:687980d77862:agenda</id>
-    <title>Agenda posted: Senate Interim Committee on Human Services (2026-12-02 14:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SHS/2026-12-02-14-30"/>
-    <summary>Oregon Legislature · 2026-12-02 14:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Language Access Services For more information: https://www.oregonlegislature.gov/lpro/Pages/language-access.aspx Spanish interpretation is…; Wyatt v. Kotek Settlement Agreement and Neutral’s Annual Review Lacey Andresen, Deputy Director for Child Welfare, Oregon Department of…; Strengthening, Preserving, and Reunifying Families (SPRF) Program Rule Changes Molly Miller, Deputy Director, Child Welfare, ODHS Michelle…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:121a631adcfd:new</id>
-    <title>New meeting: Senate Interim Committee on Veterans, Emergency Management, Federal and World Affairs (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SVEMFW/Overview"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page; Studying the Use of Surveillance Technology (LC 3356); Plan for a Resilient Oregon Jonna Papaefthimiou, State Resilience Officer Debbie Cabrales, Centro de Servicios Para Campesinos Matt…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:121a631adcfd:agenda</id>
-    <title>Agenda posted: Senate Interim Committee on Veterans, Emergency Management, Federal and World Affairs (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SVEMFW/2026-12-02-11-30"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room D · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee's OLIS page; Studying the Use of Surveillance Technology (LC 3356); Plan for a Resilient Oregon Jonna Papaefthimiou, State Resilience Officer Debbie Cabrales, Centro de Servicios Para Campesinos Matt…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3c48c35b8463:new</id>
-    <title>New meeting: House Interim Committee on Commerce and Consumer Protection (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCCP/Overview"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room F · On the agenda: Crypto Scams Chad Mullen, National Senior Director of Financial Security, AARP Andrea Meyer, Director of Government Relations, AARP Oregon…; Oregon DOJ’s Work to Tackle High Costs, Scams, and Fraud Leslie Wu, Policy Advisor to Attorney General Dan Rayfield; Preview of Commerce and Consumer Protection Related Bills</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3c48c35b8463:agenda</id>
-    <title>Agenda posted: House Interim Committee on Commerce and Consumer Protection (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/HCCP/2026-12-02-11-30"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room F · On the agenda: Crypto Scams Chad Mullen, National Senior Director of Financial Security, AARP Andrea Meyer, Director of Government Relations, AARP Oregon…; Oregon DOJ’s Work to Tackle High Costs, Scams, and Fraud Leslie Wu, Policy Advisor to Attorney General Dan Rayfield; Preview of Commerce and Consumer Protection Related Bills</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:71e98a61d5cd:new</id>
-    <title>New meeting: Senate Interim Committee on Natural Resources and Wildfire (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SNRW/Overview"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 40 · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Wildfire Update and 2027 Legislative Priorities: Policy and Funding Needs Kyle Williams, Deputy Director, Fire Operations, Oregon…; Incentivizing Wildfire Risk Reduction Activities Chief Mariana Ruiz-Temple, State Fire Marshal, Oregon State Fire Marshal TK Keen, Oregon…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:71e98a61d5cd:agenda</id>
-    <title>Agenda posted: Senate Interim Committee on Natural Resources and Wildfire (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SNRW/2026-12-02-11-30"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 40 · On the agenda: Introduction of Committee Legislative Concepts When available, LC drafts will be posted on the committee’s OLIS page; Wildfire Update and 2027 Legislative Priorities: Policy and Funding Needs Kyle Williams, Deputy Director, Fire Operations, Oregon…; Incentivizing Wildfire Risk Reduction Activities Chief Mariana Ruiz-Temple, State Fire Marshal, Oregon State Fire Marshal TK Keen, Oregon…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:79cb685c064d:new</id>
-    <title>New meeting: Senate Interim Committee on Health Care (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHC/Overview"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Oregon Insurance Coverage Mandate Impact Statements Oliver Droppers, Acting Director, Legislative Policy and Research Office (LPRO)…; Care First Coalition Reva Ricketts-Loriaux, President, Oregon Medical Association (OMA) Melissa Todd, President, Western Oregon Mental…; Hospital Discharge Challenges Nakeshia Knight, Director, Office of Aging &amp; People with Disabilities, Oregon Department of Human Services…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:79cb685c064d:agenda</id>
-    <title>Agenda posted: Senate Interim Committee on Health Care (2026-12-02 11:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/SHC/2026-12-02-11-30"/>
-    <summary>Oregon Legislature · 2026-12-02 11:30 (PT) · Oregon State Capitol, Hearing Room 60 · On the agenda: Oregon Insurance Coverage Mandate Impact Statements Oliver Droppers, Acting Director, Legislative Policy and Research Office (LPRO)…; Care First Coalition Reva Ricketts-Loriaux, President, Oregon Medical Association (OMA) Melissa Todd, President, Western Oregon Mental…; Hospital Discharge Challenges Nakeshia Knight, Director, Office of Aging &amp; People with Disabilities, Oregon Department of Human Services…</summary>
   </entry>
 </feed>

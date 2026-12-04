@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-02T05:20:22-08:00</updated>
+  <updated>2026-12-03T23:19:53-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:85ffabfce00f:new</id>
+    <title>New meeting: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13763"/>
+    <summary>Washington County · 2027-01-06 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:85ffabfce00f:cancelled</id>
+    <title>Cancelled: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13763"/>
+    <summary>Washington County · 2027-01-06 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c08c0f1f484d:cancelled</id>
+    <title>Cancelled: Planning Commission - Dec 16 2026 (2026-12-16 18:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13419"/>
+    <summary>Washington County · 2026-12-16 18:30 (PT) · Hybrid meeting (in-person and virtual)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:67a50e8fe8a6:new</id>
+    <title>New meeting: Beaverton School Board Business Meeting (2026-12-08 19:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1443?meeting=780477"/>
+    <summary>Beaverton School District · 2026-12-08 19:00 (PT) · District Office, 1260 NW Waterhouse Avenue · On the agenda: I.A. Call to Order; I.B. Attendance; I.C. Agenda Review</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6f056646b3a2:new</id>
+    <title>New meeting: Council work session (2026-12-08 11:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3758&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6f056646b3a2:agenda</id>
+    <title>Agenda posted: Council work session (2026-12-08 11:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3758_A_Council_work_session_26-12-08_Agenda.pdf"/>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:51a39597cbaa:new</id>
+    <title>New meeting: Work Session and Regular Board Meeting (2026-12-07 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/4152?meeting=781226"/>
+    <summary>Tigard-Tualatin School District · 2026-12-07 17:00 (PT) · Tigard-Tualatin Training Center, 9550 SW Murdock St. · On the agenda: I.A. School Continuous Improvement Plans – Roundtable Discussions – Jessica Swindle, Director of Teaching &amp; Learning; X.A. 8:15 PM — RESOLUTION 2627-10 — Supplemental Budget — General Fund — Jessica Seay, Chief Financial Officer; X.B. 8:30 PM — Video Camera System — Jarvis Gomes, Administrator of Risk and Safety</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:497071a5e2ec:new</id>
     <title>New meeting: Citizenship Class (SOAR) (2027-01-30 11:00)</title>
@@ -54,13 +103,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f82"/>
     <summary>Washington County Cooperative Library Services · 2027-01-09 11:00 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f1ba5e39201a:new</id>
-    <title>New meeting: Developmental Disabilities Council (2026-12-02 10:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13762"/>
-    <summary>Washington County · 2026-12-02 10:00 (PT) · Virtual</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c9ed34e130bf:new</id>
@@ -253,7 +295,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c08c0f1f484d:new</id>
-    <title>New meeting: Planning Commission (2026-12-16 18:30)</title>
+    <title>New meeting: Planning Commission - Dec 16 2026 (2026-12-16 18:30)</title>
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13419"/>
     <summary>Washington County · 2026-12-16 18:30 (PT) · Hybrid meeting (in-person and virtual)</summary>
@@ -350,13 +392,6 @@
     <summary>Washington County · 2026-12-03 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:bebce5b4a289:new</id>
-    <title>New meeting: Planning Commission (2026-12-02 13:30)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13412"/>
-    <summary>Washington County · 2026-12-02 13:30 (PT) · Hybrid meeting (in-person and virtual)</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:fecbd0f8ac5e:new</id>
     <title>New meeting: One Book, One Beaverton: Simon Benson: Lumber King &amp; Portland Civic Leader (2027-01-12 18:00)</title>
     <updated>2026-11-24T12:00:00Z</updated>
@@ -418,12 +453,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://cedarmillbethany.libcal.com/event/17162082"/>
     <summary>Cedar Mill &amp; Bethany Community Libraries · 2026-12-08 17:30 (PT) · Bethany Library, Annex</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a06b5a56f0e5:new</id>
-    <title>New meeting: Library Board Meeting (2026-12-03 18:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://cornelius-or.libcal.com/event/16263032"/>
-    <summary>Cornelius Public Library · 2026-12-03 18:30 (PT) · Westerling Board Room</summary>
   </entry>
 </feed>

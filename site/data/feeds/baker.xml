@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-02T05:20:22-08:00</updated>
+  <updated>2026-12-03T23:19:53-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:8d97b41085b7:new</id>
+    <title>New meeting: 2026-12-08 City Council Work Session (2026-12-08 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bakercity.com/Calendar.aspx?EID=514"/>
+    <summary>City of Baker City · 2026-12-08 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:80943dfb1343:new</id>
+    <title>New meeting: 2026-12-08 City Council Executive Session (2026-12-08 17:15)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bakercity.com/Calendar.aspx?EID=513"/>
+    <summary>City of Baker City · 2026-12-08 17:15 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:cfba2f27bf91:new</id>
     <title>New meeting: 2026-12-08 City Council Regular Session (2026-12-08 18:00)</title>

@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-02T05:20:22-08:00</updated>
+  <updated>2026-12-03T23:19:53-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:27906005e19a:new</id>
+    <title>New meeting: January Board Meeting (2027-01-20 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/january-board-meeting-2/"/>
+    <summary>Lane Transit District · 2027-01-20 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e6124a518c15:new</id>
+    <title>New meeting: Strategic Planning Committee (2027-01-05 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/strategic-planning-committee-3/"/>
+    <summary>Lane Transit District · 2027-01-05 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a39eef0c32c8:new</id>
+    <title>New meeting: City Council Meeting (2026-12-14 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=675"/>
+    <summary>City of Florence · 2026-12-14 18:00 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:18d685d7330a:cancelled</id>
+    <title>Cancelled: State Transportation Improvement Fund (STIF) Advisory Committee Meeting (2026-12-08 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/state-transportation-improvement-fund-stif-advisory-committee-meeting-8/"/>
+    <summary>Lane Transit District · 2026-12-08 17:00 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:24c3165b6526:cancelled</id>
     <title>Cancelled: City Council Work Session (2026-12-10 08:30)</title>
@@ -84,13 +112,6 @@
     <summary>Eugene School District 4J · 2026-12-07 07:30 (PT) · District Office, 200 North Monroe Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:301ca932a0e2:new</id>
-    <title>New meeting: Regular Board Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1549?meeting=753232"/>
-    <summary>Eugene School District 4J · 2026-12-02 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street · On the agenda: X.1. Monthly Financial Report Presenter: Bob Blyth, Interim Director for Financial Services; X.2. Star Renaissance Interim Assessments Fall Report Presenters: Erin Gaston, Elementary Curriculum &amp; MTSS Administrator Courtney Leonard…; X.3. Student Device Care and 3-Year Technology Plan Presenter: Dan Farley, Director of Technology</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:0127dad94da5:new</id>
     <title>New meeting: Economic Development Committee Meeting (2027-01-20 15:30)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -161,13 +182,6 @@
     <summary>City of Veneta · 2026-12-14 18:00 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:5bb03f04559d:new</id>
-    <title>New meeting: City Council Meeting (2026-12-14 17:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=675"/>
-    <summary>City of Florence · 2026-12-14 17:30 (PT) · City Hall, 250 Hwy 101</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:24c3165b6526:new</id>
     <title>New meeting: City Council Work Session (2026-12-10 08:30)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -187,12 +201,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.ltd.org/event/state-transportation-improvement-fund-stif-advisory-committee-meeting-8/"/>
     <summary>Lane Transit District · 2026-12-08 17:00 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:264cc82f5cd6:new</id>
-    <title>New meeting: Public Arts Committee Meeting (2026-12-02 16:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=695"/>
-    <summary>City of Florence · 2026-12-02 16:00 (PT) · City Hall, 250 Hwy 101</summary>
   </entry>
 </feed>

@@ -3,181 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Oregon Legislature
 BEGIN:VEVENT
-UID:725e33928746@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T163000Z
-DTEND:20261202T173000Z
-SUMMARY:House Interim Committee on Judiciary (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 50
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HJUD/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:e223acd0091d@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T163000Z
-DTEND:20261202T173000Z
-SUMMARY:House Interim Committee on Labor and Workforce Development (Oregon 
- Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room F
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HLWD/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:5901b3f5c1d5@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T163000Z
-DTEND:20261202T173000Z
-SUMMARY:House Interim Committee on Revenue (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room A
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HREV/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:780852ca4c2c@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T163000Z
-DTEND:20261202T173000Z
-SUMMARY:Joint Interim Subcommittee on Natural Resources (Oregon Legislature
- )
-LOCATION:Oregon State Capitol\, Hearing Room G
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/EBNR/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:4df87501d997@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T163000Z
-DTEND:20261202T173000Z
-SUMMARY:Senate Interim Committee on Early Childhood and Behavioral Health (
- Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 40
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SECBH/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:b4626a136396@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T163000Z
-DTEND:20261202T173000Z
-SUMMARY:Senate Interim Committee on Education (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 60
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SED/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:3c48c35b8463@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T193000Z
-DTEND:20261202T203000Z
-SUMMARY:House Interim Committee on Commerce and Consumer Protection (Oregon
-  Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room F
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HCCP/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:eb658be9edc9@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T193000Z
-DTEND:20261202T203000Z
-SUMMARY:House Interim Committee on Emergency Management and Veterans (Orego
- n Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room E
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HEMV/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:79cb685c064d@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T193000Z
-DTEND:20261202T203000Z
-SUMMARY:Senate Interim Committee on Health Care (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 60
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHC/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:71e98a61d5cd@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T193000Z
-DTEND:20261202T203000Z
-SUMMARY:Senate Interim Committee on Natural Resources and Wildfire (Oregon 
- Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 40
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SNRW/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:33778a5394bf@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T193000Z
-DTEND:20261202T203000Z
-SUMMARY:Senate Interim Committee on Transportation (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 50
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SCT/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:121a631adcfd@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T193000Z
-DTEND:20261202T203000Z
-SUMMARY:Senate Interim Committee on Veterans\, Emergency Management\, Feder
- al and World Affairs (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room D
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SVEMFW/Overvie
- w
-END:VEVENT
-BEGIN:VEVENT
-UID:384d9c4d299b@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T223000Z
-DTEND:20261202T233000Z
-SUMMARY:House Interim Committee on Health Care (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room E
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHC/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:d9863615250b@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T223000Z
-DTEND:20261202T233000Z
-SUMMARY:House Interim Committee on Housing and Homelessness (Oregon Legisla
- ture)
-LOCATION:Oregon State Capitol\, Hearing Room 40
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHOUSH/Overvie
- w
-END:VEVENT
-BEGIN:VEVENT
-UID:4c7bdd42bf84@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T223000Z
-DTEND:20261202T233000Z
-SUMMARY:Joint Interim Subcommittee on Public Safety (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room G
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/EBPS/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:42f0b2569d4d@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T223000Z
-DTEND:20261202T233000Z
-SUMMARY:Senate Interim Committee on Housing and Development (Oregon Legisla
- ture)
-LOCATION:Oregon State Capitol\, Hearing Room 50
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHDEV/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:687980d77862@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261202T223000Z
-DTEND:20261202T233000Z
-SUMMARY:Senate Interim Committee on Human Services (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 60
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/SHS/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:d75b9acf368d@civicsor
-DTSTAMP:20261202T132022Z
-DTSTART:20261203T013000Z
-DTEND:20261203T023000Z
-SUMMARY:House Interim Committee on Human Services (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room D
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHS/Overview
-END:VEVENT
-BEGIN:VEVENT
 UID:95f554ed13be@civicsor
-DTSTAMP:20261202T132022Z
+DTSTAMP:20261204T071953Z
 DTSTART:20261203T163000Z
 DTEND:20261203T173000Z
 SUMMARY:Joint Committee on Information Management and Technology (Oregon Le
@@ -188,7 +15,7 @@ URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCIMT/Overvie
 END:VEVENT
 BEGIN:VEVENT
 UID:0b11be9fd513@civicsor
-DTSTAMP:20261202T132022Z
+DTSTAMP:20261204T071953Z
 DTSTART:20261203T163000Z
 DTEND:20261203T173000Z
 SUMMARY:Joint: Emergency Board (Oregon Legislature)
@@ -197,7 +24,7 @@ URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/EB/Overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1d13d178fcad@civicsor
-DTSTAMP:20261202T132022Z
+DTSTAMP:20261204T071953Z
 DTSTART:20261203T203000Z
 DTEND:20261203T213000Z
 SUMMARY:House Interim Committee on Behavioral Health (Oregon Legislature)
@@ -206,7 +33,7 @@ URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HBH/Overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6f3feb8ad1bd@civicsor
-DTSTAMP:20261202T132022Z
+DTSTAMP:20261204T071953Z
 DTSTART:20261203T203000Z
 DTEND:20261203T213000Z
 SUMMARY:House Interim Committee on Higher Education (Oregon Legislature)
@@ -215,7 +42,7 @@ URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHED/Overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2533bb324454@civicsor
-DTSTAMP:20261202T132022Z
+DTSTAMP:20261204T071953Z
 DTSTART:20261203T203000Z
 DTEND:20261203T213000Z
 SUMMARY:Joint Committee on Legislative Audits (Oregon Legislature)
@@ -224,12 +51,23 @@ URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAUD/Overview
 END:VEVENT
 BEGIN:VEVENT
 UID:208ccea4ee6a@civicsor
-DTSTAMP:20261202T132022Z
+DTSTAMP:20261204T071953Z
 DTSTART:20261203T203000Z
 DTEND:20261203T213000Z
 SUMMARY:Joint Interim Committee on Transportation Oversight (Oregon Legisla
  ture)
 LOCATION:Oregon State Capitol\, Hearing Room 50
 URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTO/Overview
+END:VEVENT
+BEGIN:VEVENT
+UID:cd2d079f344e@civicsor
+DTSTAMP:20261204T071953Z
+DTSTART:20261211T210000Z
+DTEND:20261211T220000Z
+SUMMARY:Joint Task Force on Municipal Solid Waste in the Willamette Valley 
+ (Oregon Legislature)
+LOCATION:Virtual HR 50
+URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFMSW/Overvie
+ w
 END:VEVENT
 END:VCALENDAR

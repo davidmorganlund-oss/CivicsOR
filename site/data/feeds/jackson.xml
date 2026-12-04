@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-02T05:20:22-08:00</updated>
+  <updated>2026-12-03T23:19:53-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:0f7ce96530cf:new</id>
+    <title>New meeting: City Council Study Session (2027-02-01 17:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1505/overview"/>
+    <summary>City of Ashland · 2027-02-01 17:30 (PT) · Council Chambers, 1175 E Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5cc708118468:new</id>
+    <title>New meeting: Talent Public Arts Committee Meeting (2027-02-01 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1222"/>
+    <summary>City of Talent · 2027-02-01 17:00 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b0b7e99e3b0f:new</id>
+    <title>New meeting: Housing &amp; Human Services Advisory Committee (2026-12-10 16:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1556/overview"/>
+    <summary>City of Ashland · 2026-12-10 16:30 (PT) · 51 Winburn Way, Ashland · On the agenda: 2200 Ashland Street RFP; Work Plan Review and Approval; Strategic Goal Review and Refine</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b0b7e99e3b0f:agenda</id>
+    <title>Agenda posted: Housing &amp; Human Services Advisory Committee (2026-12-10 16:30)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1556/files/agenda/3823"/>
+    <summary>City of Ashland · 2026-12-10 16:30 (PT) · 51 Winburn Way, Ashland · On the agenda: 2200 Ashland Street RFP; Work Plan Review and Approval; Strategic Goal Review and Refine</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:573a988e0fa7:new</id>
     <title>New meeting: Planning Commission Meeting (2027-01-26 18:30)</title>
@@ -77,13 +105,6 @@
     <summary>City of Ashland · 2026-12-03 14:30 (PT) · Council Chambers, 1175 E. Main Street · On the agenda: City of Ashland Annual Comprehensive Financial Report (ACFR); Management Letter; Questions and answers</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:a2209c00e5a5:agenda</id>
-    <title>Agenda posted: Park Commission Regular Business Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1311/files/agenda/3794"/>
-    <summary>City of Ashland · 2026-12-02 18:00 (PT) · 1175 E Main Street, Ashland · On the agenda: The Freshwater Trust Herbicide Report and NEW Request for Herbicide Use - IPM Policy #105; Ashland Parks Foundation Annual Report; Proposed 2027 Park Commission Meeting Schedule</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:c84e705f228c:new</id>
     <title>New meeting: Planning Commission Study Session (2027-01-26 19:00)</title>
     <updated>2026-11-27T12:00:00Z</updated>
@@ -117,13 +138,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1554/overview"/>
     <summary>City of Ashland · 2026-12-17 16:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b3e329b118de:new</id>
-    <title>New meeting: City Council Study Session (2026-12-02 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1899"/>
-    <summary>City of Talent · 2026-12-02 18:00 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:d5f6f44aacac:new</id>
@@ -390,40 +404,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1437/overview"/>
     <summary>City of Ashland · 2026-12-03 14:30 (PT) · Council Chambers, 1175 E. Main Street · On the agenda: City of Ashland Annual Comprehensive Financial Report (ACFR); Management Letter; Questions and answers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:dd8b2a666d62:new</id>
-    <title>New meeting: City Council Regular Meeting (2026-12-02 18:45)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1676"/>
-    <summary>City of Talent · 2026-12-02 18:45 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:00b7abd3b1d3:new</id>
-    <title>New meeting: Planning Commission Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=2724"/>
-    <summary>City of Jacksonville · 2026-12-02 18:00 (PT) · City Hall - Assembly Room, 206 N Fifth St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:00b7abd3b1d3:cancelled</id>
-    <title>Cancelled: Planning Commission Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=2724"/>
-    <summary>City of Jacksonville · 2026-12-02 18:00 (PT) · City Hall - Assembly Room, 206 N Fifth St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a2209c00e5a5:new</id>
-    <title>New meeting: Park Commission Regular Business Meeting (2026-12-02 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1311/overview"/>
-    <summary>City of Ashland · 2026-12-02 18:00 (PT) · 1175 E Main Street, Ashland · On the agenda: The Freshwater Trust Herbicide Report and NEW Request for Herbicide Use - IPM Policy #105; Ashland Parks Foundation Annual Report; Proposed 2027 Park Commission Meeting Schedule</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9b8969b20671:new</id>
-    <title>New meeting: Historic Preservation Advisory Commission Meeting (2026-12-02 16:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1425/overview"/>
-    <summary>City of Ashland · 2026-12-02 16:00 (PT)</summary>
   </entry>
 </feed>
