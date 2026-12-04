@@ -3,65 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Oregon Legislature
 BEGIN:VEVENT
-UID:95f554ed13be@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T163000Z
-DTEND:20261203T173000Z
-SUMMARY:Joint Committee on Information Management and Technology (Oregon Le
- gislature)
-LOCATION:Oregon State Capitol\, Hearing Room G
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLCIMT/Overvie
- w
-END:VEVENT
-BEGIN:VEVENT
-UID:0b11be9fd513@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T163000Z
-DTEND:20261203T173000Z
-SUMMARY:Joint: Emergency Board (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 40
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/EB/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:1d13d178fcad@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T203000Z
-DTEND:20261203T213000Z
-SUMMARY:House Interim Committee on Behavioral Health (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 40
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HBH/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:6f3feb8ad1bd@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T203000Z
-DTEND:20261203T213000Z
-SUMMARY:House Interim Committee on Higher Education (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 60
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/HHED/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:2533bb324454@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T203000Z
-DTEND:20261203T213000Z
-SUMMARY:Joint Committee on Legislative Audits (Oregon Legislature)
-LOCATION:Oregon State Capitol\, Hearing Room 30
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JLAUD/Overview
-END:VEVENT
-BEGIN:VEVENT
-UID:208ccea4ee6a@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T203000Z
-DTEND:20261203T213000Z
-SUMMARY:Joint Interim Committee on Transportation Oversight (Oregon Legisla
- ture)
-LOCATION:Oregon State Capitol\, Hearing Room 50
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTO/Overview
-END:VEVENT
-BEGIN:VEVENT
 UID:cd2d079f344e@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261211T210000Z
 DTEND:20261211T220000Z
 SUMMARY:Joint Task Force on Municipal Solid Waste in the Willamette Valley 

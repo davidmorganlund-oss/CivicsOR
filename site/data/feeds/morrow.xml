@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-03T23:19:53-08:00</updated>
+  <updated>2026-12-04T11:43:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:5f87d688bb9a:new</id>
+    <title>New meeting: City Council Meeting (2027-02-02 19:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/28/overview"/>
+    <summary>City of Boardman · 2027-02-02 19:00 (PT) · 200 City Circle Center, Boardman</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4993be67659c:new</id>
+    <title>New meeting: City Council Workshop (2027-01-19 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/607/overview"/>
+    <summary>City of Boardman · 2027-01-19 18:00 (PT) · 200 City Circle Center, Boardman</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:ff3557c914c9:agenda</id>
     <title>Agenda posted: Planning Commission (2026-12-17 18:00)</title>

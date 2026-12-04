@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-03T23:19:53-08:00</updated>
+  <updated>2026-12-04T11:43:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:2f568bb02bf2:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-08 18:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/3302/files/agenda/10802"/>
+    <summary>City of Independence · 2026-12-08 18:30 (PT) · City Hall - Council Chambers · On the agenda: Proposed Resolution 26-1668, A Resolution Accepting the Canvass of Election Votes, City of Independence Measure 27-151, November 3, 2026…; Proposed Resolution 26-1667, A Resolution Establishing the City of Independence Parks Volunteers, Maintenance, Condition Reporting, and…; Proposed Ordinance 1641, Revisions to Park and Open Space Dedication Requirements for New Subdivisions and Multi-unit Developments (Evander)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:f60e28913428:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-01 19:00)</title>
@@ -144,7 +151,7 @@
     <title>New meeting: City Council Meeting (2026-12-08 18:30)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://independenceor.portal.civicclerk.com/event/3302/overview"/>
-    <summary>City of Independence · 2026-12-08 18:30 (PT) · City Hall - Council Chambers</summary>
+    <summary>City of Independence · 2026-12-08 18:30 (PT) · City Hall - Council Chambers · On the agenda: Proposed Resolution 26-1668, A Resolution Accepting the Canvass of Election Votes, City of Independence Measure 27-151, November 3, 2026…; Proposed Resolution 26-1667, A Resolution Establishing the City of Independence Parks Volunteers, Maintenance, Condition Reporting, and…; Proposed Ordinance 1641, Revisions to Park and Open Space Dedication Requirements for New Subdivisions and Multi-unit Developments (Evander)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1a1196cc7532:new</id>

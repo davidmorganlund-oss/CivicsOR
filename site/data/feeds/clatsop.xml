@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-03T23:19:53-08:00</updated>
+  <updated>2026-12-04T11:43:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3582b5c39cde:new</id>
+    <title>New meeting: Fair Board Meeting (2027-02-02 17:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=478"/>
+    <summary>Clatsop County · 2027-02-02 17:00 (PT) · Fairgrounds &amp; Expo Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d63b42378560:agenda</id>
+    <title>Agenda posted: City Commission Meeting (2026-12-08 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/17/files/agenda/6389"/>
+    <summary>City of Warrenton · 2026-12-08 18:00 (PT) · City Hall, 225 S. Main, Warrenton · On the agenda: RZ-2026-02 Myers Rezone - Ordinance Number 1307; RZ-2026-03 McGrath Rezone - Ordinance Number 1308; RZ-2026-04 Ben Thomas Holdings Rezone - Ordinance Number 1309</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:fccabed76fde:agenda</id>
     <title>Agenda posted: Marina Advisory Committee Meeting (2026-12-07 14:00)</title>
@@ -26,13 +40,6 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=422"/>
     <summary>Clatsop County · 2027-01-27 17:00 (PT) · Judge Guy Boyington Building, 857 Commercial Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1c1749bfc1ad:agenda</id>
-    <title>Agenda posted: Planning Commission Special Meeting (2026-12-03 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/47/files/agenda/6385"/>
-    <summary>City of Warrenton · 2026-12-03 18:00 (PT) · City Hall, 225 S. Main, Warrenton · On the agenda: DCR-2026-03 – RV parks text amendment; Business Items – None; Discussion Items – None</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:502ad4dee00a:new</id>
@@ -270,7 +277,7 @@
     <title>New meeting: City Commission Meeting (2026-12-08 18:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/17/overview"/>
-    <summary>City of Warrenton · 2026-12-08 18:00 (PT) · City Hall, 225 S. Main, Warrenton</summary>
+    <summary>City of Warrenton · 2026-12-08 18:00 (PT) · City Hall, 225 S. Main, Warrenton · On the agenda: RZ-2026-02 Myers Rezone - Ordinance Number 1307; RZ-2026-03 McGrath Rezone - Ordinance Number 1308; RZ-2026-04 Ben Thomas Holdings Rezone - Ordinance Number 1309</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:b2e0ea790f77:new</id>
@@ -285,12 +292,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/1167/overview"/>
     <summary>City of Warrenton · 2026-12-07 14:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Officer Elections; Ordinance and Resolution Recommendations</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1c1749bfc1ad:new</id>
-    <title>New meeting: Planning Commission Special Meeting (2026-12-03 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/47/overview"/>
-    <summary>City of Warrenton · 2026-12-03 18:00 (PT) · City Hall, 225 S. Main, Warrenton · On the agenda: DCR-2026-03 – RV parks text amendment; Business Items – None; Discussion Items – None</summary>
   </entry>
 </feed>

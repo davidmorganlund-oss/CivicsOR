@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-03T23:19:53-08:00</updated>
+  <updated>2026-12-04T11:43:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:a83cfadd8593:new</id>
@@ -70,13 +70,6 @@
     <summary>City of Keizer · 2026-12-07 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: RESOLUTION - Accepting the Canvass of Election Votes from the November 3, 2026, General Election for the Keizer City Council Positions…; Parks &amp; Recreation Advisory Board Recommended Strategy for the Parks Masterplan Revision; ORDINANCE - Relating to Street Naming and Addresses; Amending Keizer Code Chapter 36, Article III</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:236671218ed9:cancelled</id>
-    <title>Cancelled: Community Diversity Engagement Committee Meeting ~ CANCELLED (2026-12-03 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3542/overview"/>
-    <summary>City of Keizer · 2026-12-03 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:f95d60feb5ea:agenda</id>
     <title>Agenda posted: Keizer Parks &amp; Recreation Advisory Board Meeting (2026-12-08 18:00)</title>
     <updated>2026-12-01T12:00:00Z</updated>
@@ -124,13 +117,6 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3527/files/agenda/5861"/>
     <summary>City of Keizer · 2026-12-05 18:00 (PT) · Lot north of 6489 14th Avenue NE, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:236671218ed9:agenda</id>
-    <title>Agenda posted: Community Diversity Engagement Committee Meeting ~ CANCELLED (2026-12-03 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3542/files/agenda/5937"/>
-    <summary>City of Keizer · 2026-12-03 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:755033ee375c:new</id>
@@ -320,12 +306,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3527/overview"/>
     <summary>City of Keizer · 2026-12-05 18:00 (PT) · Lot north of 6489 14th Avenue NE, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:236671218ed9:new</id>
-    <title>New meeting: Community Diversity Engagement Committee Meeting ~ CANCELLED (2026-12-03 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3542/overview"/>
-    <summary>City of Keizer · 2026-12-03 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
 </feed>

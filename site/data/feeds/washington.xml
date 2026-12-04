@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-03T23:19:53-08:00</updated>
+  <updated>2026-12-04T11:43:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:79d671e5a0e2:new</id>
+    <title>New meeting: Board of County Commissioners (BCC) (2027-02-02 10:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13642"/>
+    <summary>Washington County · 2027-02-02 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a0b461574876:new</id>
+    <title>New meeting: Housing Authority Board of Directors (2027-02-02 10:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13643"/>
+    <summary>Washington County · 2027-02-02 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f9822096ad46:new</id>
+    <title>New meeting: BCC Work Session (2027-02-02 09:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13641"/>
+    <summary>Washington County · 2027-02-02 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b0597f7c2c3f:new</id>
+    <title>New meeting: Beaverton School Board Work Session (2026-12-08 17:45)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1443?meeting=780476"/>
+    <summary>Beaverton School District · 2026-12-08 17:45 (PT) · District Office, 1260 NW Waterhouse Avenue · On the agenda: I.A. Call to Order; I.B. Attendance; III.A. Adjourn</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:85ffabfce00f:new</id>
     <title>New meeting: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
@@ -152,20 +180,6 @@
     <updated>2026-11-27T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13617"/>
     <summary>Washington County · 2027-01-26 09:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:46301d0a7dfb:new</id>
-    <title>New meeting: Council meeting (2026-12-03 10:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3756&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-03 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Supportive Housing Services Fiscal Year 2026 County Annual Reports; Resolution No. 26-5649 For the Purpose of Authorizing a Full Faith and Credit Borrowing to Finance Needed Projects</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:46301d0a7dfb:agenda</id>
-    <title>Agenda posted: Council meeting (2026-12-03 10:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3756_A_Council_meeting_26-12-03_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-03 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Supportive Housing Services Fiscal Year 2026 County Annual Reports; Resolution No. 26-5649 For the Purpose of Authorizing a Full Faith and Credit Borrowing to Finance Needed Projects</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:e9f3c0158043:new</id>
@@ -376,20 +390,6 @@
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13328"/>
     <summary>Washington County · 2026-12-07 18:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room, Room 120D</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1217ef3e4a1f:new</id>
-    <title>New meeting: Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC) (2026-12-03 13:30)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13367"/>
-    <summary>Washington County · 2026-12-03 13:30 (PT) · Zoom</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ef3d6d1cf4c3:new</id>
-    <title>New meeting: BCC Work Session (2026-12-03 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13752"/>
-    <summary>Washington County · 2026-12-03 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:fecbd0f8ac5e:new</id>

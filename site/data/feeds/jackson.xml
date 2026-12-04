@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-03T23:19:53-08:00</updated>
+  <updated>2026-12-04T11:43:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f0c15a81b8ef:new</id>
+    <title>New meeting: City Council Business Meeting (2027-02-02 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1479/overview"/>
+    <summary>City of Ashland · 2027-02-02 18:00 (PT) · Council Chambers, 1175 E Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cdc959439a5d:new</id>
+    <title>New meeting: Planning Commission (2027-02-02 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=894"/>
+    <summary>City of Central Point · 2027-02-02 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e90501b49ff2:new</id>
+    <title>New meeting: City Council Meeting (2027-02-02 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=1733"/>
+    <summary>City of Jacksonville · 2027-02-02 18:00 (PT) · City Hall - Assembly Room, 206 N Fifth Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:154ff96e311f:new</id>
+    <title>New meeting: Together for Talent Committee Meeting (2027-02-02 17:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1321"/>
+    <summary>City of Talent · 2027-02-02 17:00 (PT) · 104 E Main St</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:0f7ce96530cf:new</id>
     <title>New meeting: City Council Study Session (2027-02-01 17:30)</title>
@@ -63,13 +91,6 @@
     <summary>City of Jacksonville · 2026-12-08 13:00 (PT) · City Hall - Confernece Room, 206 N Fifth St</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:cd52909fcaf8:agenda</id>
-    <title>Agenda posted: Social Equity and Racial Justice Advisory Committee Meeting (2026-12-03 16:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1439/files/agenda/3817"/>
-    <summary>City of Ashland · 2026-12-03 16:30 (PT) · 51 Winburn Way, ASHLAND · On the agenda: Labor Acknowledgment - We also pause to recognize and acknowledge the labor upon which our country, state, and institutions are built. We…; Update on recommendation to City Council for November 23 as Aidan Ellison Day; 2027 Work Plan and 2026 Accomplishments</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:aa9d22d5bdec:new</id>
     <title>New meeting: School Board Work Session (2027-01-28 18:30)</title>
     <updated>2026-11-29T12:00:00Z</updated>
@@ -96,13 +117,6 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1481"/>
     <summary>City of Talent · 2027-01-27 18:30 (PT) · Community Center - Conference Room D and Zoom, 104 East Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:546760e9318d:agenda</id>
-    <title>Agenda posted: Municipal Audit Committee (2026-12-03 14:30)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1437/files/agenda/3796"/>
-    <summary>City of Ashland · 2026-12-03 14:30 (PT) · Council Chambers, 1175 E. Main Street · On the agenda: City of Ashland Annual Comprehensive Financial Report (ACFR); Management Letter; Questions and answers</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c84e705f228c:new</id>
@@ -390,19 +404,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1220"/>
     <summary>City of Talent · 2026-12-07 17:00 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:cd52909fcaf8:new</id>
-    <title>New meeting: Social Equity and Racial Justice Advisory Committee Meeting (2026-12-03 16:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1439/overview"/>
-    <summary>City of Ashland · 2026-12-03 16:30 (PT) · 51 Winburn Way, ASHLAND · On the agenda: Labor Acknowledgment - We also pause to recognize and acknowledge the labor upon which our country, state, and institutions are built. We…; Update on recommendation to City Council for November 23 as Aidan Ellison Day; 2027 Work Plan and 2026 Accomplishments</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:546760e9318d:new</id>
-    <title>New meeting: Municipal Audit Committee (2026-12-03 14:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1437/overview"/>
-    <summary>City of Ashland · 2026-12-03 14:30 (PT) · Council Chambers, 1175 E. Main Street · On the agenda: City of Ashland Annual Comprehensive Financial Report (ACFR); Management Letter; Questions and answers</summary>
   </entry>
 </feed>

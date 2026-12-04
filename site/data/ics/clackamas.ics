@@ -3,30 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Clackamas County
 BEGIN:VEVENT
-UID:b79d3de903f6@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T180000Z
-DTEND:20261203T190000Z
-SUMMARY:Board of County Commissioners business meeting (Clackamas County)
-LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
-  Zoom)
-URL:https://www.clackamas.us/meetings/bcc/business
-END:VEVENT
-BEGIN:VEVENT
-UID:46301d0a7dfb@civicsor
-DTSTAMP:20261204T071953Z
-DTSTART:20261203T180000Z
-DTEND:20261203T190000Z
-SUMMARY:Council meeting (Metro (regional government))
-LOCATION:Metro Regional Center\, Council chamber\; https://zoom.us/j/615079
- 992 (Webinar ID: 615079992) or 253-205-0468 (toll free)\, https://www.yout
- ube.com/@OregonMetro/streams
-URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3756&GID=641&
- G=7309CF62-5730-456F-B280-2DEB3B0BE132
-END:VEVENT
-BEGIN:VEVENT
 UID:ec5f45da5b74@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261208T020000Z
 DTEND:20261208T030000Z
 SUMMARY:Regular Meeting (West Linn-Wilsonville School District)
@@ -35,7 +13,7 @@ URL:https://meetings.boardbook.org/Public/Agenda/1543?meeting=779008
 END:VEVENT
 BEGIN:VEVENT
 UID:f837db52e279@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261208T030000Z
 DTEND:20261208T040000Z
 SUMMARY:Citizen Involvement Committee (City of Oregon City)
@@ -44,7 +22,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3653/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2f0a6a525e@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261208T030000Z
 DTEND:20261208T040000Z
 SUMMARY:City Council (City of Wilsonville)
@@ -53,7 +31,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3467/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b4a22d236e05@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261208T030000Z
 DTEND:20261208T040000Z
 SUMMARY:Urban Renewal Agency (City of Wilsonville)
@@ -62,7 +40,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3605/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6f056646b3a2@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261208T190000Z
 DTEND:20261208T200000Z
 SUMMARY:Council work session (Metro (regional government))
@@ -74,7 +52,7 @@ URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3758&GID=641&
 END:VEVENT
 BEGIN:VEVENT
 UID:55a0fdb3a531@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261209T011500Z
 DTEND:20261209T021500Z
 SUMMARY:City Council study session (City of Milwaukie)
@@ -83,7 +61,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:f08f648da7b8@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261209T020000Z
 DTEND:20261209T030000Z
 SUMMARY:City Commission Work Session (City of Oregon City)
@@ -92,7 +70,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3538/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4e1ad609de6b@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261209T020000Z
 DTEND:20261209T030000Z
 SUMMARY:Diversity\, Equity and Inclusion (DEI) Committee (City of Wilsonvil
@@ -102,7 +80,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3542/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ebc990ba2993@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261210T020000Z
 DTEND:20261210T030000Z
 SUMMARY:Planning Commission (City of Wilsonville)
@@ -111,7 +89,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3410/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:683ed569670b@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261210T023000Z
 DTEND:20261210T033000Z
 SUMMARY:Natural Resources Committee (City of Oregon City)
@@ -120,7 +98,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3599/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3159761be702@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261210T180000Z
 DTEND:20261210T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -130,7 +108,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:bb50e16ee9d2@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:Parks and Recreation Advisory Committee (City of Oregon City)
@@ -139,7 +117,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3654/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c7294f190f3a@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:Kitakata Sister City Advisory Board (City of Wilsonville)
@@ -149,7 +127,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3438/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e5a46126e3e5@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:Board Workshop (Estacada School District)
@@ -158,7 +136,7 @@ URL:https://meetings.boardbook.org/Public/Agenda/1566?meeting=780651
 END:VEVENT
 BEGIN:VEVENT
 UID:bd51de5214a4@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:Board business meeting (North Clackamas School District)
@@ -169,7 +147,7 @@ URL:https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:9b1669dd0d77@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261211T030000Z
 DTEND:20261211T040000Z
 SUMMARY:Board of Director's Meeting (Estacada School District)
@@ -178,7 +156,7 @@ URL:https://meetings.boardbook.org/Public/Agenda/1566?meeting=771344
 END:VEVENT
 BEGIN:VEVENT
 UID:6e0d5515730b@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261215T023000Z
 DTEND:20261215T033000Z
 SUMMARY:CANCELLED: Development Review Board A (City of Wilsonville)
@@ -188,7 +166,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:662ff68c1506@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261215T030000Z
 DTEND:20261215T040000Z
 SUMMARY:Planning Commission Meeting (Second Monday) (City of Oregon City)
@@ -197,7 +175,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3619/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f90ecf160f00@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261215T031500Z
 DTEND:20261215T041500Z
 SUMMARY:Youth Advisory Commission (City of Oregon City)
@@ -206,7 +184,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3647/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5c35594c1b87@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:City Council meeting (City of Lake Oswego)
 LOCATION:
@@ -214,7 +192,7 @@ URL:https://www.ci.oswego.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:d18e6ee6d4f3@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261216T000000Z
 DTEND:20261216T010000Z
 SUMMARY:City Council work session (City of Milwaukie)
@@ -223,7 +201,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:ffef86c0c5c5@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:City Council work session (City of Happy Valley)
@@ -232,7 +210,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:93c0a7a10160@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:City Council regular session (City of Milwaukie)
@@ -241,7 +219,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef30b00af1f9@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261216T030000Z
 DTEND:20261216T040000Z
 SUMMARY:City Council meeting (City of Happy Valley)
@@ -250,7 +228,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:8497917021ff@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261217T010000Z
 DTEND:20261217T020000Z
 SUMMARY:Arts\, Culture\, and Heritage Commission (City of Wilsonville)
@@ -259,7 +237,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3625/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:de91395022d9@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
 SUMMARY:City Council meeting (City of Canby)
@@ -268,7 +246,7 @@ URL:https://canbyoregon.gov/node/98
 END:VEVENT
 BEGIN:VEVENT
 UID:04a68ae797ee@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
 SUMMARY:City Commission Regular Meeting (third Wednesdays) (City of Oregon 
@@ -278,7 +256,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3582/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:82671ff0780b@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261217T180000Z
 DTEND:20261217T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -288,7 +266,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:f146f0ea09a1@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261218T023000Z
 DTEND:20261218T033000Z
 SUMMARY:Arts Commission (City of Oregon City)
@@ -297,7 +275,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3553/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:410c7c0d1956@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261222T030000Z
 DTEND:20261222T040000Z
 SUMMARY:CANCELLED: City Council (City of Wilsonville)
@@ -307,7 +285,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:579227619cd4@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261224T180000Z
 DTEND:20261224T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -317,7 +295,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:cb1a9df1e217@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261229T023000Z
 DTEND:20261229T033000Z
 SUMMARY:Development Review Board B (City of Wilsonville)
@@ -326,7 +304,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3452/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:86113e58aa00@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20261231T180000Z
 DTEND:20261231T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -336,7 +314,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:3cf67c211762@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270105T030000Z
 DTEND:20270105T040000Z
 SUMMARY:City Council (City of Wilsonville)
@@ -345,7 +323,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3468/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:217b30f6c7a9@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:City Council meeting (City of Lake Oswego)
 LOCATION:
@@ -353,7 +331,7 @@ URL:https://www.ci.oswego.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e23eec197b2@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
 SUMMARY:City Council work session (City of Milwaukie)
@@ -362,7 +340,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:4bfe42c65f88@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council work session (City of Happy Valley)
@@ -371,7 +349,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:792595f13a6b@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council regular session (City of Milwaukie)
@@ -380,7 +358,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:ee05e60cee18@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270106T030000Z
 DTEND:20270106T040000Z
 SUMMARY:City Council meeting (City of Happy Valley)
@@ -389,7 +367,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:b688ecf2f278@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270106T180000Z
 DTEND:20270106T190000Z
 SUMMARY:Tourism Promotion Committee (City of Wilsonville)
@@ -398,7 +376,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3564/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4d6f341f6896@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270107T030000Z
 DTEND:20270107T040000Z
 SUMMARY:City Council meeting (City of Canby)
@@ -407,7 +385,7 @@ URL:https://canbyoregon.gov/node/98
 END:VEVENT
 BEGIN:VEVENT
 UID:d7dfc5f27628@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270107T030000Z
 DTEND:20270107T040000Z
 SUMMARY:City Commission Regular Meeting (first Wednesdays) (City of Oregon 
@@ -417,7 +395,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3570/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ff1679770e24@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270107T180000Z
 DTEND:20270107T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -427,7 +405,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:da5e64678c8a@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Development Review Board (City of Wilsonville)
@@ -436,7 +414,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3515/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:915997503d34@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270112T030000Z
 DTEND:20270112T040000Z
 SUMMARY:Planning Commission Meeting (Second Monday) (City of Oregon City)
@@ -445,7 +423,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3620/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5c2a2754c4@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270113T011500Z
 DTEND:20270113T021500Z
 SUMMARY:City Council study session (City of Milwaukie)
@@ -454,7 +432,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:67cdfce50bfb@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Commission Work Session (City of Oregon City)
@@ -463,7 +441,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3539/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:97b52eb0d32f@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Diversity\, Equity and Inclusion (DEI) Committee (City of Wilsonvil
@@ -473,7 +451,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3543/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:956226aec6fd@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Planning Commission (City of Wilsonville)
@@ -482,7 +460,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3411/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9d5310d62c78@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270114T180000Z
 DTEND:20270114T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -492,7 +470,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:8ffe214e1b01@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270115T000000Z
 DTEND:20270115T010000Z
 SUMMARY:Parks and Recreation Advisory Board (City of Wilsonville)
@@ -502,7 +480,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/1780/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2be7adafe5b9@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:Kitakata Sister City Advisory Board (City of Wilsonville)
@@ -512,7 +490,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3439/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d5dda7bd94fa@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:School Board meeting (North Clackamas School District)
@@ -523,7 +501,7 @@ URL:https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:143f4f523678@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:City Council meeting (City of Lake Oswego)
 LOCATION:
@@ -531,7 +509,7 @@ URL:https://www.ci.oswego.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:18b5fc5be478@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:City Council work session (City of Milwaukie)
@@ -540,7 +518,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:39029774b79b@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council work session (City of Happy Valley)
@@ -549,7 +527,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:c985ec162ec8@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council regular session (City of Milwaukie)
@@ -558,7 +536,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:4a0f6fc1e444@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270120T030000Z
 DTEND:20270120T040000Z
 SUMMARY:City Council meeting (City of Happy Valley)
@@ -567,7 +545,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:8dae3d269524@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270121T010000Z
 DTEND:20270121T020000Z
 SUMMARY:Arts\, Culture\, and Heritage Commission (City of Wilsonville)
@@ -576,7 +554,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3626/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:54e3e2e863bc@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:City Council meeting (City of Canby)
@@ -585,7 +563,7 @@ URL:https://canbyoregon.gov/node/98
 END:VEVENT
 BEGIN:VEVENT
 UID:70630a9bc256@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:City Commission Regular Meeting (third Wednesdays) (City of Oregon 
@@ -595,7 +573,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3583/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a9ca1dcc16d3@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270121T180000Z
 DTEND:20270121T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -605,7 +583,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:efd28e5017a0@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270122T023000Z
 DTEND:20270122T033000Z
 SUMMARY:Arts Commission (City of Oregon City)
@@ -614,7 +592,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3554/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:20bf0865d4e0@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270122T030000Z
 DTEND:20270122T040000Z
 SUMMARY:City Council (City of Wilsonville)
@@ -623,7 +601,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3481/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ce0aeed6f90a@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270126T030000Z
 DTEND:20270126T040000Z
 SUMMARY:Planning Commission Meeting (4th Monday) (City of Oregon City)
@@ -632,7 +610,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3608/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6141c499546d@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270127T030000Z
 DTEND:20270127T040000Z
 SUMMARY:Historic Review Board (City of Oregon City)
@@ -641,7 +619,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3524/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:eb1469cba982@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270128T023000Z
 DTEND:20270128T033000Z
 SUMMARY:Library Board (City of Wilsonville)
@@ -651,7 +629,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/1788/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:cb9e18a112ec@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270128T180000Z
 DTEND:20270128T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -661,7 +639,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:a73bbed93397@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:School Board meeting (North Clackamas School District)
@@ -672,11 +650,55 @@ URL:https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:5ceefd60cf39@civicsor
-DTSTAMP:20261204T071953Z
+DTSTAMP:20261204T194322Z
 DTSTART:20270202T030000Z
 DTEND:20270202T040000Z
 SUMMARY:City Council (City of Wilsonville)
 LOCATION:City Hall\, 29799 SW Town Center Loop E\, Wilsonville
 URL:https://wilsonvilleor.portal.civicclerk.com/event/3469/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:8dc91efc9b22@civicsor
+DTSTAMP:20261204T194322Z
+DTSTART;VALUE=DATE:20270202
+SUMMARY:City Council meeting (City of Lake Oswego)
+LOCATION:
+URL:https://www.ci.oswego.or.us/
+END:VEVENT
+BEGIN:VEVENT
+UID:50bba5ea87b5@civicsor
+DTSTAMP:20261204T194322Z
+DTSTART:20270203T000000Z
+DTEND:20270203T010000Z
+SUMMARY:City Council work session (City of Milwaukie)
+LOCATION:Milwaukie City Hall\, Council Chambers (and online)
+URL:https://www.milwaukieoregon.gov/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8f229bb826b@civicsor
+DTSTAMP:20261204T194322Z
+DTSTART:20270203T020000Z
+DTEND:20270203T030000Z
+SUMMARY:City Council work session (City of Happy Valley)
+LOCATION:Happy Valley City Hall\, 16000 SE Misty Dr.
+URL:https://www.happyvalleyor.gov/city-hall/city-council/
+END:VEVENT
+BEGIN:VEVENT
+UID:e180483a4c80@civicsor
+DTSTAMP:20261204T194322Z
+DTSTART:20270203T020000Z
+DTEND:20270203T030000Z
+SUMMARY:City Council regular session (City of Milwaukie)
+LOCATION:Milwaukie City Hall\, Council Chambers (and online)
+URL:https://www.milwaukieoregon.gov/
+END:VEVENT
+BEGIN:VEVENT
+UID:784bc53a3983@civicsor
+DTSTAMP:20261204T194322Z
+DTSTART:20270203T030000Z
+DTEND:20270203T040000Z
+SUMMARY:City Council meeting (City of Happy Valley)
+LOCATION:Happy Valley City Hall\, 16000 SE Misty Dr.
+URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 END:VCALENDAR
