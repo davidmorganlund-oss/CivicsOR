@@ -1,5 +1,5 @@
 {
- "_note": "Official websites for Oregon's 36 counties and meetings pages for some of its larger cities, gathered in November 2026. County addresses are checked by the link check in .github/workflows/links.yml; fix any it reports. 'meetings' is the county's or city's own meetings or agendas page. 'cities' lists each city's official website as published in the Oregon Blue Book (November 2026), and each county's 'schools' lists its school districts, from the Oregon Department of Education's school directory. Added November 2026: cities with no website of their own carry 'bluebook', their Oregon Blue Book page; each county's 'districts' lists its education service district, ports and libraries. Added November 2026: Portland's 'council_districts' (three councilors per district, from portland.gov/council) and Multnomah County's 'commissioner_districts' (from the county board's page), used by the reps lookup with the City's and County's district maps. Check both after each election.",
+ "_note": "Official websites for Oregon's 36 counties and meetings pages for some of its larger cities, gathered in November 2026. County addresses are checked by the link check in .github/workflows/links.yml; fix any it reports. 'meetings' is the county's or city's own meetings or agendas page. 'cities' lists each city's official website as published in the Oregon Blue Book (November 2026), and each county's 'schools' lists its school districts, from the Oregon Department of Education's school directory. Added November 2026: cities with no website of their own carry 'bluebook', their Oregon Blue Book page; each county's 'districts' lists its education service district, ports and libraries. Added November 2026: Portland's 'council_districts' (three councilors per district, from portland.gov/council) and Multnomah County's 'commissioner_districts' (from the county board's page), used by the reps lookup with the City's and County's district maps. Check both after each election. Updated December 5, 2026 after a link and coverage audit: city links that pointed at a county, wrong school sites, moved addresses, Mount Vernon, five ESDs, two ports, six Harney County school districts and 27 libraries.",
  "counties": {
   "Baker": {
    "site": "https://www.bakercounty.org/",
@@ -10,7 +10,7 @@
     },
     {
      "name": "Burnt River SD 30J",
-     "site": "https://burntriversd.org/"
+     "site": "https://www.burntriver.k12.or.us/"
     },
     {
      "name": "Huntington SD 16J",
@@ -26,6 +26,11 @@
      "name": "InterMountain ESD",
      "kind": "esd",
      "site": "https://www.imesd.k12.or.us/"
+    },
+    {
+     "name": "Baker County Library District",
+     "kind": "library",
+     "site": "https://www.bakerlib.org/"
     }
    ],
    "emergency": {
@@ -36,7 +41,7 @@
    }
   },
   "Benton": {
-   "site": "https://www.co.benton.or.us/",
+   "site": "https://www.bentoncountyor.gov/",
    "schools": [
     {
      "name": "Alsea School District 7J",
@@ -60,6 +65,11 @@
      "name": "Linn Benton Lincoln ESD",
      "kind": "esd",
      "site": "https://www.lblesd.gov/"
+    },
+    {
+     "name": "Corvallis-Benton County Public Library",
+     "kind": "library",
+     "site": "https://cbcpubliclibrary.net/"
     }
    ],
    "emergency": {
@@ -116,6 +126,11 @@
    ],
    "districts": [
     {
+     "name": "Clackamas ESD",
+     "kind": "esd",
+     "site": "https://www.clackesd.org/"
+    },
+    {
      "name": "Port of Portland",
      "kind": "port",
      "site": "https://www.portofportland.com/"
@@ -141,6 +156,11 @@
      "site": "https://www.clackamas.us/lib"
     },
     {
+     "name": "Happy Valley Public Library",
+     "kind": "library",
+     "site": "https://www.happyvalleyor.gov/community/happy-valley-library/"
+    },
+    {
      "name": "Lake Oswego Public Library",
      "kind": "library",
      "site": "https://www.ci.oswego.or.us/library"
@@ -159,6 +179,11 @@
      "name": "Molalla Public Library",
      "kind": "library",
      "site": "https://www.cityofmolalla.com/Departments/Library"
+    },
+    {
+     "name": "Oregon City Public Library",
+     "kind": "library",
+     "site": "https://www.orcity.org/159/Library"
     },
     {
      "name": "West Linn Public Library",
@@ -197,10 +222,6 @@
      "site": "https://www.knappa.k12.or.us"
     },
     {
-     "name": "Public Schools",
-     "site": "https://www.jewell.k12.or.us"
-    },
-    {
      "name": "Seaside SD 10",
      "site": "https://www.seasidek12.org/"
     },
@@ -210,6 +231,11 @@
     }
    ],
    "districts": [
+    {
+     "name": "Northwest Regional ESD",
+     "kind": "esd",
+     "site": "https://www.nwresd.org/"
+    },
     {
      "name": "Port of Astoria",
      "kind": "port",
@@ -233,7 +259,7 @@
    ],
    "emergency": {
     "office": "Clatsop County Emergency Management",
-    "url": "https://www.clatsopcounty.gov/em",
+    "url": "https://www.clatsopcounty.gov/621/Emergency-Management",
     "alerts": "ClatsopALERTS!",
     "alerts_url": "https://member.everbridge.net/1772417038942600/new",
     "zones": "Tsunami evacuation maps",
@@ -262,10 +288,15 @@
     },
     {
      "name": "Vernonia SD 47J",
-     "site": "https://www.vernonia.k12.or.us"
+     "site": "https://www.vernoniak12.org/"
     }
    ],
    "districts": [
+    {
+     "name": "Northwest Regional ESD",
+     "kind": "esd",
+     "site": "https://www.nwresd.org/"
+    },
     {
      "name": "Port of Columbia County",
      "kind": "port",
@@ -285,6 +316,11 @@
      "name": "Scappoose Public Library District",
      "kind": "library",
      "site": "https://www.scappooselibrary.org/"
+    },
+    {
+     "name": "St. Helens Public Library",
+     "kind": "library",
+     "site": "https://www.sthelensoregon.gov/library"
     },
     {
      "name": "Vernonia Public Library",
@@ -324,7 +360,7 @@
     },
     {
      "name": "Powers SD 31",
-     "site": "https://www.powersschools.com"
+     "site": "https://www.powersschools.org/"
     }
    ],
    "districts": [
@@ -403,11 +439,11 @@
     "alerts_url": "https://www.alertcrookcounty.org/",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
-    "zones_url": "https://protect.genasys.com"
+    "zones_url": "https://www.genasysprotect.com/"
    }
   },
   "Curry": {
-   "site": "https://www.co.curry.or.us/",
+   "site": "https://www.currycountyor.gov/",
    "schools": [
     {
      "name": "Brookings-Harbor SD 17C",
@@ -444,11 +480,6 @@
      "site": "https://portofportorford.org/"
     },
     {
-     "name": "Agness Community Library District",
-     "kind": "library",
-     "site": "https://agnesscommunitylibrary.weebly.com/"
-    },
-    {
      "name": "Chetco Community Public Library",
      "kind": "library",
      "site": "https://chetcolibrary.org/"
@@ -477,7 +508,7 @@
    }
   },
   "Deschutes": {
-   "site": "https://www.deschutes.org/",
+   "site": "https://www.deschutescounty.gov/",
    "schools": [
     {
      "name": "Bend-LaPine Admin SD 1",
@@ -489,7 +520,7 @@
     },
     {
      "name": "Sisters SD 6",
-     "site": "http://ssd6.org"
+     "site": "https://district.ssd6.org/"
     }
    ],
    "districts": [
@@ -497,6 +528,11 @@
      "name": "High Desert ESD",
      "kind": "esd",
      "site": "https://www.hdesd.org/"
+    },
+    {
+     "name": "Deschutes Public Library District",
+     "kind": "library",
+     "site": "https://www.deschuteslibrary.org/"
     }
    ],
    "emergency": {
@@ -506,7 +542,7 @@
     "alerts_url": "https://member.everbridge.net/892807736723736/login",
     "zones": "Current evacuations map",
     "zones_es": "Mapa de evacuaciones actuales",
-    "zones_url": "https://www.deschutes.org/emergency"
+    "zones_url": "https://experience.arcgis.com/experience/6f8868c4477e462b8a653a89260268fc"
    }
   },
   "Douglas": {
@@ -526,7 +562,7 @@
     },
     {
      "name": "Elkton SD 34",
-     "site": "https://www.northdouglas.k12.or.us"
+     "site": "https://elkton.k12.or.us/"
     },
     {
      "name": "Glendale SD 77",
@@ -575,6 +611,16 @@
    ],
    "districts": [
     {
+     "name": "Douglas ESD",
+     "kind": "esd",
+     "site": "https://douglasesd.k12.or.us/"
+    },
+    {
+     "name": "Port of Umpqua",
+     "kind": "port",
+     "site": "https://portofumpqua.net/"
+    },
+    {
      "name": "C. Giles Hunt Memorial Library",
      "kind": "library",
      "site": "https://www.sutherlinlibrary.org/"
@@ -608,7 +654,7 @@
    }
   },
   "Gilliam": {
-   "site": "https://www.co.gilliam.or.us/",
+   "site": "https://www.gilliamcountyor.gov/",
    "schools": [
     {
      "name": "Arlington SD 3",
@@ -665,7 +711,7 @@
     },
     {
      "name": "Monument SD 8",
-     "site": "http://www.monumentschool.com/"
+     "site": "https://www.monumentsd.org/"
     },
     {
      "name": "Prairie City SD 4",
@@ -697,12 +743,32 @@
      "site": "https://harneyesd.k12.or.us/"
     },
     {
+     "name": "Double O SD 28",
+     "site": "https://harneyesd.k12.or.us/component-schools/double-o-elementary-school/"
+    },
+    {
+     "name": "Drewsey SD 13",
+     "site": "https://harneyesd.k12.or.us/component-schools/drewsey-elementary-school/"
+    },
+    {
      "name": "Frenchglen School District",
      "site": "https://frenchglen.school/"
     },
     {
      "name": "Harney County SD 3",
      "site": "https://www.hcsd3.org/"
+    },
+    {
+     "name": "Harney County SD 4",
+     "site": "https://www.craneedu.org/"
+    },
+    {
+     "name": "Harney County Union High SD 1J",
+     "site": "https://www.craneedu.org/"
+    },
+    {
+     "name": "Pine Creek SD 5",
+     "site": "https://harneyesd.k12.or.us/component-schools/pine-creek-elementary-school/"
     },
     {
      "name": "South Harney School District",
@@ -751,6 +817,11 @@
      "name": "Port of Hood River",
      "kind": "port",
      "site": "https://www.portofhoodriver.com/"
+    },
+    {
+     "name": "Hood River County Library District",
+     "kind": "library",
+     "site": "https://www.hoodriverlibrary.org/"
     }
    ],
    "emergency": {
@@ -808,6 +879,11 @@
      "name": "Southern Oregon ESD",
      "kind": "esd",
      "site": "https://www.soesd.k12.or.us/"
+    },
+    {
+     "name": "Jackson County Library Services",
+     "kind": "library",
+     "site": "https://jcls.org/"
     }
    ],
    "emergency": {
@@ -845,6 +921,11 @@
      "name": "Jefferson County ESD",
      "kind": "esd",
      "site": "https://jcesd.k12.or.us/"
+    },
+    {
+     "name": "Jefferson County Library District",
+     "kind": "library",
+     "site": "https://www.jcld.org/"
     }
    ],
    "emergency": {
@@ -855,7 +936,7 @@
    }
   },
   "Josephine": {
-   "site": "https://www.co.josephine.or.us/",
+   "site": "https://www.josephinecounty.gov/",
    "schools": [
     {
      "name": "Grants Pass SD 7",
@@ -863,7 +944,7 @@
     },
     {
      "name": "Three Rivers/Josephine County SD",
-     "site": "https://www.threerivers.k12.or.us/"
+     "site": "https://www.3rsd.org/"
     }
    ],
    "districts": [
@@ -871,6 +952,11 @@
      "name": "Southern Oregon ESD",
      "kind": "esd",
      "site": "https://www.soesd.k12.or.us/"
+    },
+    {
+     "name": "Josephine Community Library District",
+     "kind": "library",
+     "site": "https://josephinelibrary.org/"
     }
    ],
    "emergency": {
@@ -880,7 +966,7 @@
     "alerts_url": "https://member.everbridge.net/1332612387832182/ov",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
-    "zones_url": "https://protect.genasys.com/search"
+    "zones_url": "https://www.genasysprotect.com/search"
    }
   },
   "Klamath": {
@@ -1023,6 +1109,11 @@
    ],
    "districts": [
     {
+     "name": "Lane ESD",
+     "kind": "esd",
+     "site": "https://lesd.k12.or.us/"
+    },
+    {
      "name": "Port of Siuslaw",
      "kind": "port",
      "site": "https://portofsiuslaw.com/"
@@ -1033,9 +1124,24 @@
      "site": "https://www.eugene-or.gov/library"
     },
     {
+     "name": "Fern Ridge Library District",
+     "kind": "library",
+     "site": "https://www.fernridgelibrary.org/"
+    },
+    {
      "name": "Junction City Public Library",
      "kind": "library",
      "site": "https://junctioncity.ploud.net/"
+    },
+    {
+     "name": "Lane Library District (Creswell)",
+     "kind": "library",
+     "site": "https://www.creswell-library.org/"
+    },
+    {
+     "name": "Springfield Public Library",
+     "kind": "library",
+     "site": "https://wheremindsgrow.org/"
     }
    ],
    "emergency": {
@@ -1102,6 +1208,11 @@
      "site": "https://siletzpubliclibrary.org/"
     },
     {
+     "name": "Toledo Public Library",
+     "kind": "library",
+     "site": "https://cityoftoledo.org/library"
+    },
+    {
      "name": "Waldport Public Library",
      "kind": "library",
      "site": "https://www.waldportlibrary.org/"
@@ -1139,7 +1250,7 @@
     },
     {
      "name": "Lebanon Community SD 9",
-     "site": "https://www.santiam.k12.or.us"
+     "site": "https://www.lebanon.k12.or.us/"
     },
     {
      "name": "Santiam Canyon SD 129J",
@@ -1147,7 +1258,11 @@
     },
     {
      "name": "Scio SD 95",
-     "site": "https://www.sciok12.org/"
+     "site": "https://scio.k12.or.us/"
+    },
+    {
+     "name": "Sweet Home SD 55",
+     "site": "https://www.shsd55or.gov/"
     }
    ],
    "districts": [
@@ -1203,7 +1318,7 @@
     },
     {
      "name": "Annex SD 29",
-     "site": "https://www.annexsd.org/"
+     "site": "https://www.annex.k12.or.us/"
     },
     {
      "name": "Arock School District",
@@ -1223,15 +1338,11 @@
     },
     {
      "name": "Nyssa SD 26",
-     "site": "https://www.nyssasd.org/"
+     "site": "https://www.nyssa.k12.or.us/"
     },
     {
      "name": "Ontario SD 8C",
      "site": "https://www.ontario.k12.or.us"
-    },
-    {
-     "name": "Sweet Home SD 55",
-     "site": "https://www.shsd55or.gov/"
     },
     {
      "name": "Vale SD 84",
@@ -1323,6 +1434,11 @@
      "site": "https://ccrls.org/"
     },
     {
+     "name": "Jefferson Public Library",
+     "kind": "library",
+     "site": "https://jeffersonpubliclibrary.org/"
+    },
+    {
      "name": "Keizer Community Library",
      "kind": "library",
      "site": "https://keizerlibrary.org/"
@@ -1346,6 +1462,11 @@
      "name": "Stayton Public Library",
      "kind": "library",
      "site": "https://www.staytonoregon.gov/page/library_home"
+    },
+    {
+     "name": "Woodburn Public Library",
+     "kind": "library",
+     "site": "https://woodburn-or.gov/library"
     }
    ],
    "emergency": {
@@ -1418,7 +1539,7 @@
     },
     {
      "name": "Parkrose SD 3",
-     "site": "https://www.parkrose.k12.or.us"
+     "site": "https://www.parkrose.com/"
     },
     {
      "name": "Portland SD 1J",
@@ -1435,9 +1556,19 @@
    ],
    "districts": [
     {
+     "name": "Multnomah ESD",
+     "kind": "esd",
+     "site": "https://www.multnomahesd.org/"
+    },
+    {
      "name": "Port of Portland",
      "kind": "port",
      "site": "https://www.portofportland.com/"
+    },
+    {
+     "name": "Multnomah County Library",
+     "kind": "library",
+     "site": "https://multcolib.org/"
     }
    ],
    "commissioner_districts": {
@@ -1479,7 +1610,7 @@
    }
   },
   "Polk": {
-   "site": "https://www.co.polk.or.us/",
+   "site": "https://www.polkcountyor.gov/",
    "schools": [
     {
      "name": "Central SD 13J",
@@ -1505,6 +1636,11 @@
      "site": "https://www.wesd.org/"
     },
     {
+     "name": "Dallas Public Library",
+     "kind": "library",
+     "site": "https://www.dallasor.gov/476/Library"
+    },
+    {
      "name": "Independence Public Library",
      "kind": "library",
      "site": "https://www.ci.independence.or.us/library/"
@@ -1521,7 +1657,7 @@
    }
   },
   "Sherman": {
-   "site": "https://www.co.sherman.or.us/",
+   "site": "https://www.shermancountyor.gov/",
    "schools": [
     {
      "name": "Sherman County SD",
@@ -1565,9 +1701,19 @@
    ],
    "districts": [
     {
+     "name": "Northwest Regional ESD",
+     "kind": "esd",
+     "site": "https://www.nwresd.org/"
+    },
+    {
      "name": "Port of Garibaldi",
      "kind": "port",
      "site": "https://www.portofgaribaldi.org/"
+    },
+    {
+     "name": "Port of Nehalem",
+     "kind": "port",
+     "site": "https://www.portofnehalem.gov/"
     },
     {
      "name": "Port of Tillamook Bay",
@@ -1623,7 +1769,7 @@
     },
     {
      "name": "Stanfield SD 61",
-     "site": "https://stanfieldsd.org/"
+     "site": "https://www.stanfield.k12.or.us/"
     },
     {
      "name": "Ukiah SD 80R",
@@ -1678,7 +1824,7 @@
     {
      "name": "Pendleton Public Library",
      "kind": "library",
-     "site": "https://www.pendletonor.gov/library"
+     "site": "https://www.pendletonor.gov/453/Library"
     },
     {
      "name": "Pilot Rock Public Library",
@@ -1696,6 +1842,16 @@
      "site": "http://ukiahlibrary.weebly.com/"
     },
     {
+     "name": "Umatilla County Special Library District",
+     "kind": "library",
+     "site": "https://www.ucsld.org/"
+    },
+    {
+     "name": "Umatilla Public Library",
+     "kind": "library",
+     "site": "https://umatillapubliclibrary.org/"
+    },
+    {
      "name": "Weston Public Library",
      "kind": "library",
      "site": "https://www.cityofweston.org/departments/library"
@@ -1708,11 +1864,11 @@
     "alerts_url": "https://member.everbridge.net/2590041373147145/login",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
-    "zones_url": "https://protect.genasys.com/en?lat=45.6881&lng=-118.4046&z=10.7"
+    "zones_url": "https://www.genasysprotect.com/en?lat=45.6881&lng=-118.4046&z=10.7"
    }
   },
   "Union": {
-   "site": "https://union-county.org/",
+   "site": "https://unioncountyor.gov/",
    "schools": [
     {
      "name": "Cove SD 15",
@@ -1759,6 +1915,11 @@
      "name": "North Powder City Library",
      "kind": "library",
      "site": "https://northpowderoregon.org/city-library/"
+    },
+    {
+     "name": "Union Carnegie Public Library",
+     "kind": "library",
+     "site": "https://www.cityofunionor.gov/pages/union-carnegie-public-library"
     }
    ],
    "emergency": {
@@ -1769,7 +1930,7 @@
    }
   },
   "Wallowa": {
-   "site": "https://co.wallowa.or.us/",
+   "site": "https://www.wallowacounty.gov/",
    "schools": [
     {
      "name": "Enterprise SD 21",
@@ -1781,7 +1942,7 @@
     },
     {
      "name": "Troy SD 54",
-     "site": "https://www.dufur.k12.or.us"
+     "site": "https://www.troy.k12.or.us/"
     },
     {
      "name": "Wallowa SD 12",
@@ -1812,13 +1973,13 @@
    ],
    "emergency": {
     "office": "Wallowa County Department of Emergency Services",
-    "url": "https://www.co.wallowa.or.us/emergency-services",
-    "alerts": "AlertSense",
-    "alerts_url": "https://public.alertsense.com/signup/?regioniD=1107"
+    "url": "https://www.wallowacounty.gov/",
+    "alerts": "OR-Alert",
+    "alerts_url": "https://oralert.gov/"
    }
   },
   "Wasco": {
-   "site": "https://www.co.wasco.or.us/",
+   "site": "https://www.wascocountyor.gov/",
    "schools": [
     {
      "name": "Dufur SD 29",
@@ -1851,6 +2012,11 @@
     },
     {
      "name": "The Dalles-Wasco County Library",
+     "kind": "library",
+     "site": "https://www.wascocountylibrary.com/"
+    },
+    {
+     "name": "Wasco County Library Service District",
      "kind": "library",
      "site": "https://www.wascocountylibrary.com/"
     }
@@ -1898,6 +2064,11 @@
    ],
    "districts": [
     {
+     "name": "Northwest Regional ESD",
+     "kind": "esd",
+     "site": "https://www.nwresd.org/"
+    },
+    {
      "name": "Port of Portland",
      "kind": "port",
      "site": "https://www.portofportland.com/"
@@ -1906,6 +2077,21 @@
      "name": "Aloha Community Library",
      "kind": "library",
      "site": "https://alohalibrary.org/"
+    },
+    {
+     "name": "Beaverton City Library",
+     "kind": "library",
+     "site": "https://www.beavertonlibrary.org/"
+    },
+    {
+     "name": "Cedar Mill & Bethany Community Libraries",
+     "kind": "library",
+     "site": "https://library.cedarmill.org/"
+    },
+    {
+     "name": "Cornelius Public Library",
+     "kind": "library",
+     "site": "https://or-cornelius.civicplus.com/191/Library"
     },
     {
      "name": "Forest Grove City Library",
@@ -1923,6 +2109,11 @@
      "site": "https://www.hillsboro-oregon.gov/our-city/departments/library"
     },
     {
+     "name": "North Plains Public Library",
+     "kind": "library",
+     "site": "https://nplibrary.org/"
+    },
+    {
      "name": "Sherwood Public Library",
      "kind": "library",
      "site": "https://www.sherwoodoregon.gov/library"
@@ -1936,6 +2127,11 @@
      "name": "Tualatin Public Library",
      "kind": "library",
      "site": "https://library.tualatinoregon.gov/"
+    },
+    {
+     "name": "Washington County Cooperative Library Services",
+     "kind": "library",
+     "site": "https://www.wccls.org/"
     }
    ],
    "emergency": {
@@ -1980,11 +2176,11 @@
     "alerts_url": "https://member.everbridge.net/index/892807736724035#/login",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
-    "zones_url": "https://protect.genasys.com/"
+    "zones_url": "https://www.genasysprotect.com/"
    }
   },
   "Yamhill": {
-   "site": "https://www.co.yamhill.or.us/",
+   "site": "https://www.yamhillcounty.gov/",
    "schools": [
     {
      "name": "Amity SD 4J",
@@ -2054,7 +2250,7 @@
    ],
    "emergency": {
     "office": "Yamhill County Emergency Management",
-    "url": "https://yamhillcounty.gov/Directory.aspx?DID=7",
+    "url": "https://yamhillcounty.gov/m/directory/department?did=7",
     "alerts": "Everbridge",
     "alerts_url": "https://member.everbridge.net/index/892807736727638#/signup"
    }
@@ -2071,7 +2267,7 @@
   },
   "Adrian": {
    "county": "Malheur",
-   "site": "https://www.adrianoregon.com/"
+   "bluebook": "https://sos.oregon.gov/blue-book/government/Pages/adrian.aspx"
   },
   "Albany": {
    "county": "Linn",
@@ -2171,7 +2367,7 @@
   },
   "Canyon City": {
    "county": "Grant",
-   "bluebook": "https://sos.oregon.gov/blue-book/government/Pages/canyon-city.aspx"
+   "site": "https://townofcanyoncityor.com/"
   },
   "Canyonville": {
    "county": "Douglas",
@@ -2437,7 +2633,7 @@
   },
   "Hood River": {
    "county": "Hood River",
-   "site": "https://www.hoodrivercounty.gov/"
+   "site": "https://cityofhoodriver.gov/"
   },
   "Hubbard": {
    "county": "Marion",
@@ -2477,7 +2673,7 @@
   },
   "Jefferson": {
    "county": "Marion",
-   "site": "https://www.jeffersoncountyor.gov/"
+   "site": "https://jeffersonoregon.org/"
   },
   "John Day": {
    "county": "Grant",
@@ -2597,7 +2793,7 @@
   },
   "Merrill": {
    "county": "Klamath",
-   "site": "https://cityofmerrill.org/"
+   "bluebook": "https://sos.oregon.gov/blue-book/government/Pages/merrill.aspx"
   },
   "Metolius": {
    "county": "Jefferson",
@@ -2646,6 +2842,10 @@
   "Mosier": {
    "county": "Wasco",
    "site": "https://cityofmosier.gov/"
+  },
+  "Mount Vernon": {
+   "county": "Grant",
+   "site": "https://www.cityofmtvernonor.com/"
   },
   "Mt. Angel": {
    "county": "Marion",
@@ -2903,7 +3103,7 @@
   },
   "Silverton": {
    "county": "Marion",
-   "site": "https://www.silverton.or.us/"
+   "site": "https://www.silvertonoregon.gov/"
   },
   "Sisters": {
    "county": "Deschutes",
@@ -2976,7 +3176,7 @@
   },
   "Tillamook": {
    "county": "Tillamook",
-   "site": "https://www.tillamookcounty.gov/"
+   "site": "https://www.tillamookor.gov/"
   },
   "Toledo": {
    "county": "Lincoln",
@@ -3000,15 +3200,15 @@
   },
   "Umatilla": {
    "county": "Umatilla",
-   "site": "https://www.co.umatilla.or.us/"
+   "site": "https://www.umatilla.gov/"
   },
   "Union": {
    "county": "Union",
-   "site": "https://unioncountyor.gov/"
+   "site": "https://www.cityofunionor.gov/"
   },
   "Unity": {
    "county": "Baker",
-   "site": "https://www.bakercountyor.gov/"
+   "bluebook": "https://sos.oregon.gov/blue-book/government/Pages/unity.aspx"
   },
   "Vale": {
    "county": "Malheur",
@@ -3028,7 +3228,7 @@
   },
   "Wallowa": {
    "county": "Wallowa",
-   "site": "https://www.co.wallowa.or.us/"
+   "site": "https://cityofwallowa.weebly.com/"
   },
   "Warrenton": {
    "county": "Clatsop",
@@ -3036,7 +3236,7 @@
   },
   "Wasco": {
    "county": "Sherman",
-   "site": "https://www.wascocountyor.gov/"
+   "site": "https://wascooregon.com/"
   },
   "Waterloo": {
    "county": "Linn",
@@ -3056,7 +3256,7 @@
   },
   "Wheeler": {
    "county": "Tillamook",
-   "site": "https://www.wheelercountyoregon.com/"
+   "site": "https://www.cityofwheeleror.gov/"
   },
   "Willamina": {
    "county": "Yamhill",
@@ -3084,7 +3284,7 @@
   },
   "Yamhill": {
    "county": "Yamhill",
-   "site": "https://www.yamhillcounty.gov/"
+   "site": "https://cityofyamhill.org/"
   },
   "Yoncalla": {
    "county": "Douglas",
