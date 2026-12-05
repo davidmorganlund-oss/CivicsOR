@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-04T11:43:22-08:00</updated>
+  <updated>2026-12-05T11:15:00-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:ac7500cacd8f:new</id>
+    <title>New meeting: Regular Board Meeting (2027-02-03 18:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
+    <summary>Eugene School District 4J · 2027-02-03 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:897081e882bc:new</id>
+    <title>New meeting: Regular Meeting (2026-12-08 18:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1565?meeting=779620"/>
+    <summary>Lane Education Service District · 2026-12-08 18:00 (PT) · District Office, 1200 Highway 99 N · On the agenda: Information from Administrative Staff; Grant Proposal | Native Youth Wellness Suicide Prevention; Grant Proposal | Our Empowered Youth's Grow Your Own Initiative</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:465346cac68d:new</id>
+    <title>New meeting: Board Workforce Negotiations Ad Hoc Committee (2026-12-07 12:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1549?meeting=781598"/>
+    <summary>Eugene School District 4J · 2026-12-07 12:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street · On the agenda: II.1. Continued Review and Discussion Recommendations to the Board</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:56fbaa4e2af2:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-02 18:30)</title>

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-04T11:43:22-08:00</updated>
+  <updated>2026-12-05T11:15:00-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:fc2ae81c9037:new</id>
+    <title>New meeting: City Council Executive Session (2026-12-07 19:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3591/overview"/>
+    <summary>City of Keizer · 2026-12-07 19:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: ORS 192.660 (2) (e)To conduct deliberations with persons designated by the governing body to negotiate real property transactions</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fc2ae81c9037:agenda</id>
+    <title>Agenda posted: City Council Executive Session (2026-12-07 19:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3591/files/agenda/5952"/>
+    <summary>City of Keizer · 2026-12-07 19:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: ORS 192.660 (2) (e)To conduct deliberations with persons designated by the governing body to negotiate real property transactions</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a83cfadd8593:new</id>
     <title>New meeting: City Council Meeting (2027-02-01 18:00)</title>

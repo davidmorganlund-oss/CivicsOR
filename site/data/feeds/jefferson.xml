@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-04T11:43:22-08:00</updated>
+  <updated>2026-12-05T11:15:00-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:5dfe7507b267:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-03 18:30)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.madras.gov/Calendar.aspx?EID=739"/>
+    <summary>City of Madras · 2027-02-03 18:30 (PT) · City Hall, 125 SW E Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:8b23d78be93d:new</id>
     <title>New meeting: Urban Forestry Commission Meeting (2027-02-02 17:00)</title>

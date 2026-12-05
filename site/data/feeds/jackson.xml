@@ -4,14 +4,28 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-04T11:43:22-08:00</updated>
+  <updated>2026-12-05T11:15:00-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
-    <id>tag:civicsor.org,2026:f0c15a81b8ef:new</id>
-    <title>New meeting: City Council Business Meeting (2027-02-02 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1479/overview"/>
-    <summary>City of Ashland · 2027-02-02 18:00 (PT) · Council Chambers, 1175 E Main Street</summary>
+    <id>tag:civicsor.org,2026:7adab14a9b41:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-03 18:45)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1678"/>
+    <summary>City of Talent · 2027-02-03 18:45 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:299e1ec9b7bd:new</id>
+    <title>New meeting: Park Commission Study Session (2027-02-03 18:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1551/overview"/>
+    <summary>City of Ashland · 2027-02-03 18:00 (PT) · 1175 E Main Street, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:479a4f6dc41c:new</id>
+    <title>New meeting: Historic Preservation Advisory Commission Meeting (2027-02-03 16:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1427/overview"/>
+    <summary>City of Ashland · 2027-02-03 16:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:cdc959439a5d:new</id>
@@ -26,6 +40,13 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=1733"/>
     <summary>City of Jacksonville · 2027-02-02 18:00 (PT) · City Hall - Assembly Room, 206 N Fifth Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f0c15a81b8ef:new</id>
+    <title>New meeting: City Council Business Meeting (2027-02-02 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1479/overview"/>
+    <summary>City of Ashland · 2027-02-02 18:00 (PT) · Council Chambers, 1175 E Main Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:154ff96e311f:new</id>

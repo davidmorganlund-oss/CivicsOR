@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-04T11:43:22-08:00</updated>
+  <updated>2026-12-05T11:15:00-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:06fcfd3d9c9a:new</id>
+    <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5591"/>
+    <summary>City of Grants Pass · 2027-02-03 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:9a0c6742e042:new</id>
     <title>New meeting: Tourism Advisory Committee (2027-02-02 16:00)</title>
