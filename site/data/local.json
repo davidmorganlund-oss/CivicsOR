@@ -1,5 +1,5 @@
 {
- "_note": "Official websites for Oregon's 36 counties and meetings pages for some of its larger cities, gathered in November 2026. County addresses are checked by the link check in .github/workflows/links.yml; fix any it reports. 'meetings' is the county's or city's own meetings or agendas page. 'cities' lists each city's official website as published in the Oregon Blue Book (November 2026), and each county's 'schools' lists its school districts, from the Oregon Department of Education's school directory. Added November 2026: cities with no website of their own carry 'bluebook', their Oregon Blue Book page; each county's 'districts' lists its education service district, ports and libraries. Added November 2026: Portland's 'council_districts' (three councilors per district, from portland.gov/council) and Multnomah County's 'commissioner_districts' (from the county board's page), used by the reps lookup with the City's and County's district maps. Check both after each election. Updated December 5, 2026 after a link and coverage audit: city links that pointed at a county, wrong school sites, moved addresses, Mount Vernon, five ESDs, two ports, six Harney County school districts and 27 libraries.",
+ "_note": "Official websites for Oregon's 36 counties and meetings pages for some of its larger cities, gathered in November 2026. County addresses are checked by the link check in .github/workflows/links.yml; fix any it reports. 'meetings' is the county's or city's own meetings or agendas page. 'cities' lists each city's official website as published in the Oregon Blue Book (November 2026), and each county's 'schools' lists its school districts, from the Oregon Department of Education's school directory. Added November 2026: cities with no website of their own carry 'bluebook', their Oregon Blue Book page; each county's 'districts' lists its education service district, ports and libraries. Added November 2026: Portland's 'council_districts' (three councilors per district, from portland.gov/council) and Multnomah County's 'commissioner_districts' (from the county board's page), used by the reps lookup with the City's and County's district maps. Check both after each election. Updated December 5, 2026 after a link and coverage audit: city links that pointed at a county, wrong school sites, moved addresses, Mount Vernon, five ESDs, two ports, six Harney County school districts and 24 libraries.",
  "counties": {
   "Baker": {
    "site": "https://www.bakercountyor.gov/",
@@ -1208,11 +1208,6 @@
      "site": "https://siletzpubliclibrary.org/"
     },
     {
-     "name": "Toledo Public Library",
-     "kind": "library",
-     "site": "https://cityoftoledo.org/library"
-    },
-    {
      "name": "Waldport Public Library",
      "kind": "library",
      "site": "https://www.waldportlibrary.org/"
@@ -1462,11 +1457,6 @@
      "name": "Stayton Public Library",
      "kind": "library",
      "site": "https://www.staytonoregon.gov/page/library_home"
-    },
-    {
-     "name": "Woodburn Public Library",
-     "kind": "library",
-     "site": "https://woodburn-or.gov/library"
     }
    ],
    "emergency": {
@@ -2091,7 +2081,7 @@
     {
      "name": "Cornelius Public Library",
      "kind": "library",
-     "site": "https://or-cornelius.civicplus.com/191/Library"
+     "site": "http://www.ci.cornelius.or.us/library"
     },
     {
      "name": "Forest Grove City Library",
@@ -2107,11 +2097,6 @@
      "name": "Hillsboro Public Library",
      "kind": "library",
      "site": "https://www.hillsboro-oregon.gov/our-city/departments/library"
-    },
-    {
-     "name": "North Plains Public Library",
-     "kind": "library",
-     "site": "https://nplibrary.org/"
     },
     {
      "name": "Sherwood Public Library",
