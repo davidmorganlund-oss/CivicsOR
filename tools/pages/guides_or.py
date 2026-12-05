@@ -7,7 +7,7 @@ Facts were checked against the linked sources in November 2026.
 G = {}
 
 PML = "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html"
-OGEC_PML = "https://www.oregon.gov/ogec/Public-Meetings-Law"
+OGEC_PML = "https://www.oregon.gov/ogec/Public-Meetings-Law/Pages/default.aspx"
 OLIS = "https://olis.oregonlegislature.gov/liz/"
 TESTIFY = "https://www.oregonlegislature.gov/citizen_engagement/Pages/Submit-Exhibits.aspx"
 TESTIFY_HELP = "https://www.oregonlegislature.gov/OLIS_help/Pages/Testimony.aspx"
@@ -96,7 +96,7 @@ G["local-government"] = dict(
              ("https://www.oregonmetro.gov/", "Metro"),
              ("https://www.oregon.gov/lcd/op/pages/goals.aspx", "Oregon's statewide land use planning goals (DLCD)"),
              ("https://www.portland.gov/council/agenda", "Portland City Council agendas"),
-             ("https://washingtoncountyor.gov/CAO/CPO", "SPARC, which replaced the former CPOs (Washington County)")],
+             ("https://www.washingtoncountyor.gov/oao/sparc", "SPARC, which replaced the former CPOs (Washington County)")],
 )
 
 G["speak-at-a-public-meeting"] = dict(
@@ -337,7 +337,7 @@ G["state-initiatives"] = dict(
   <p>Counties, cities and districts have their own initiative and referendum process. For a county, an initiative takes signatures equal to 6 percent of the county's votes for governor, and a referendum 4 percent. Your county elections office can tell you the rules.</p>
 """,
     sources=[(SOS_IR, "State initiatives, referendums and referrals (Oregon Secretary of State)"),
-             ("https://sos.oregon.gov/elections/Pages/locallaw.aspx", "Local initiatives and referendums (Oregon Secretary of State)"),
+             ("https://sos.oregon.gov/elections/pages/local-law.aspx", "Local initiatives and referendums (Oregon Secretary of State)"),
              ("https://www.oregonlegislature.gov/bills_laws/ors/ors250.html", "ORS chapter 250, initiative and referendum and the Citizens' Initiative Review")],
 )
 

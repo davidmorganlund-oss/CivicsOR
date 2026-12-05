@@ -12,7 +12,7 @@ COURTS = "https://www.courts.oregon.gov/"
 BLUE = "https://sos.oregon.gov/blue-book/Pages/default.aspx"
 LFO = "https://www.oregonlegislature.gov/lfo/Pages/default.aspx"
 BOARDS = "https://www.oregon.gov/gov/Pages/board-list.aspx"
-BULLETIN = "https://sos.oregon.gov/archives/Pages/oregon_administrative_rules.aspx"
+BULLETIN = "https://sos.oregon.gov/archives/administrative-rules/pages/default.aspx"
 
 G["courts"] = dict(
     cat="State", title="Oregon's courts, and where you fit in",
@@ -163,7 +163,7 @@ G["your-school-board"] = dict(
   </ul>
 """,
     sources=[("https://ballotpedia.org/Rules_governing_school_board_election_dates_and_timing_in_Oregon", "School board election dates in Oregon (Ballotpedia)"),
-             ("https://sos.oregon.gov/elections/Documents/Candidate-SEL190-Highlighted.pdf", "2027 district election filing dates, form SEL 190 (Oregon Secretary of State)"),
+             ("https://sos.oregon.gov/elections/Pages/candidate-filing-district-sel-190.aspx", "District candidate filing, form SEL 190 (Oregon Secretary of State)"),
              ("https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/candidate-filing-window-opens-today-new-deadlines", "Earlier filing deadline for elected incumbents (Oregon Secretary of State)"),
              ("https://sos.oregon.gov/elections/Pages/registration.aspx", "Register to vote: who can register (Oregon Secretary of State)"),
              ("https://www.oregonlegislature.gov/bills_laws/ors/ors332.html", "ORS chapter 332, local administration of education (Oregon Legislature)"),
@@ -203,7 +203,7 @@ G["your-neighborhood"] = dict(
 """,
     sources=[("https://www.oregon.gov/lcd/op/pages/goal-1.aspx", "Goal 1: Citizen Involvement (Department of Land Conservation and Development)"),
              ("https://www.portland.gov/civic/myneighborhood/about-neighborhood-system", "About neighborhood associations and district offices (City of Portland)"),
-             ("https://washingtoncountyor.gov/CAO/CPO", "SPARC, which replaced the former CPOs (Washington County)")],
+             ("https://www.washingtoncountyor.gov/oao/sparc", "SPARC, which replaced the former CPOs (Washington County)")],
 )
 
 G["local-ballot-measures"] = dict(
@@ -236,8 +236,8 @@ G["local-ballot-measures"] = dict(
   <p>Counties, cities and districts have their own initiative and referendum process. See <a href="state-initiatives.html">initiatives and referendums</a> and ask your county elections office.</p>
 """,
     sources=[("https://www.oregon.gov/DOR/forms/FormsPubs/tax-election-ballot-measures_504-421.pdf", "Tax election ballot measures (Oregon Department of Revenue)"),
-             ("https://sos.oregon.gov/elections/Pages/locallaw.aspx", "Local initiatives and referendums (Oregon Secretary of State)"),
-             ("https://ballotpedia.org/Oregon_Ballot_Measure_56_(2008)", "Measure 56 (2008), the double majority (Ballotpedia)")],
+             ("https://sos.oregon.gov/elections/pages/local-law.aspx", "Local initiatives and referendums (Oregon Secretary of State)"),
+             ("https://ballotpedia.org/Oregon_Measure_56,_Eliminate_Voter_Turnout_Requirement_for_Property_Tax_Elections_Amendment_(2008)", "Measure 56 (2008), the double majority (Ballotpedia)")],
 )
 
 G["state-agencies"] = dict(
@@ -306,7 +306,7 @@ G["campaign-finance"] = dict(
   <p>You can file a complaint about a possible campaign finance violation with the Secretary of State's Elections Division.</p>
 """,
     sources=[(ORESTAR, "ORESTAR campaign finance search (Oregon Secretary of State)"),
-             ("https://sos.oregon.gov/elections/Pages/campaign-finance-legislation.aspx", "Campaign finance legislation, HB 4024 (Oregon Secretary of State)"),
+             ("https://sos.oregon.gov/elections/campaign-finance/pages/campaign-finance-legislation.aspx", "Campaign finance legislation, HB 4024 (Oregon Secretary of State)"),
              ("https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4018", "HB 4018 (2026), changes to the campaign finance law (Oregon Legislature)"),
              ("https://www.oregon.gov/ogec/Pages/default.aspx", "Oregon Government Ethics Commission"),
              ("https://www.fec.gov/", "Federal Election Commission")],
@@ -480,7 +480,7 @@ G["volunteer-and-public-service"] = dict(
   <p>Public jobs range from engineers and nurses to planners, mechanics, analysts and clerks, and many qualify for the federal Public Service Loan Forgiveness program.</p>
 """,
     sources=[("https://www.oregon.gov/oregonserves/Pages/default.aspx", "OregonServes"),
-             ("https://www.oregon.gov/jobs/Pages/default.aspx", "State of Oregon jobs"),
+             ("https://www.oregon.gov/jobs/Pages/index.aspx", "State of Oregon jobs"),
              ("https://www.usajobs.gov/", "USAJOBS"),
-             ("https://www.doj.state.or.us/charities/", "Charitable Activities (Oregon Department of Justice)")],
+             ("https://www.doj.state.or.us/charitable-activities/", "Charitable Activities (Oregon Department of Justice)")],
 )

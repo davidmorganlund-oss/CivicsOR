@@ -2,7 +2,7 @@
  "_note": "Official websites for Oregon's 36 counties and meetings pages for some of its larger cities, gathered in November 2026. County addresses are checked by the link check in .github/workflows/links.yml; fix any it reports. 'meetings' is the county's or city's own meetings or agendas page. 'cities' lists each city's official website as published in the Oregon Blue Book (November 2026), and each county's 'schools' lists its school districts, from the Oregon Department of Education's school directory. Added November 2026: cities with no website of their own carry 'bluebook', their Oregon Blue Book page; each county's 'districts' lists its education service district, ports and libraries. Added November 2026: Portland's 'council_districts' (three councilors per district, from portland.gov/council) and Multnomah County's 'commissioner_districts' (from the county board's page), used by the reps lookup with the City's and County's district maps. Check both after each election. Updated December 5, 2026 after a link and coverage audit: city links that pointed at a county, wrong school sites, moved addresses, Mount Vernon, five ESDs, two ports, six Harney County school districts and 27 libraries.",
  "counties": {
   "Baker": {
-   "site": "https://www.bakercounty.org/",
+   "site": "https://www.bakercountyor.gov/",
    "schools": [
     {
      "name": "Baker SD 5J",
@@ -18,7 +18,7 @@
     },
     {
      "name": "Pine Eagle SD 61",
-     "site": "https://www.pineeagle.org/"
+     "site": "https://www.pineeaglesd.org/"
     }
    ],
    "districts": [
@@ -512,7 +512,7 @@
    "schools": [
     {
      "name": "Bend-LaPine Admin SD 1",
-     "site": "https://www.bend.k12.or.us"
+     "site": "https://www.blschools.org/"
     },
     {
      "name": "Redmond SD 2J",
@@ -643,7 +643,7 @@
     {
      "name": "Roseburg Public Library",
      "kind": "library",
-     "site": "https://cityofroseburg.org/departments/library"
+     "site": "https://roseburgor.gov/departments/library"
     }
    ],
    "emergency": {
@@ -691,11 +691,11 @@
     "office": "Gilliam County Sheriff's Office Emergency Management",
     "url": "https://www.gilliamcountyor.gov/government/offices/sheriff/emergency_management.php",
     "alerts": "Frontier Regional 911 alerts",
-    "alerts_url": "https://member.everbridge.net/index/892807736724035#/login"
+    "alerts_url": "https://member.everbridge.net/892807736724035/login"
    }
   },
   "Grant": {
-   "site": "https://gcoregonlive.com/",
+   "site": "https://www.grantcountyoregon.net/",
    "schools": [
     {
      "name": "Dayville SD 16J",
@@ -897,7 +897,7 @@
    }
   },
   "Jefferson": {
-   "site": "https://www.jeffco.net/",
+   "site": "https://www.jeffersoncountyor.gov/",
    "schools": [
     {
      "name": "Ashwood SD 8",
@@ -1121,7 +1121,7 @@
     {
      "name": "Eugene Public Library",
      "kind": "library",
-     "site": "https://www.eugene-or.gov/library"
+     "site": "https://www.eugene-or.gov/4422/Eugene-Public-Library"
     },
     {
      "name": "Fern Ridge Library District",
@@ -1477,7 +1477,7 @@
    }
   },
   "Morrow": {
-   "site": "https://www.co.morrow.or.us/",
+   "site": "https://www.morrowcountyor.gov/",
    "schools": [
     {
      "name": "Ione School District 2",
@@ -1626,7 +1626,7 @@
     },
     {
      "name": "Perrydale SD 21",
-     "site": "https://www.perrydale.k12.or.us/"
+     "site": "https://www.perrydaleschool.com/"
     }
    ],
    "districts": [
@@ -1730,7 +1730,7 @@
     "office": "Tillamook County Emergency Management",
     "url": "https://www.tillamookcounty.gov/972/Emergency-Management",
     "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/index/453003085611895",
+    "alerts_url": "https://member.everbridge.net/453003085611895/login",
     "zones": "Tsunami evacuation zones",
     "zones_es": "Zonas de evacuación por tsunami",
     "zones_url": "https://nvs.nanoos.org/TsunamiEvac"
@@ -1757,7 +1757,7 @@
     },
     {
      "name": "Milton-Freewater Unified SD 7",
-     "site": "https://www.mfsd.k12.or.us/"
+     "site": "https://www.miltfree.k12.or.us/"
     },
     {
      "name": "Pendleton SD 16",
@@ -1819,7 +1819,7 @@
     {
      "name": "Milton-Freewater Public Library",
      "kind": "library",
-     "site": "https://milton-freewater-or.gov/library"
+     "site": "https://www.mfcity.com/library"
     },
     {
      "name": "Pendleton Public Library",
@@ -1974,8 +1974,8 @@
    "emergency": {
     "office": "Wallowa County Department of Emergency Services",
     "url": "https://www.wallowacounty.gov/",
-    "alerts": "OR-Alert",
-    "alerts_url": "https://oralert.gov/"
+    "alerts": "Wallowa County Emergency Alerts",
+    "alerts_url": "https://www.wallowacounty.gov/474/Sign-up-for-Emergency-Alerts"
    }
   },
   "Wasco": {
@@ -2173,7 +2173,7 @@
     "office": "Wheeler County Emergency Management",
     "url": "https://www.wheelercountyoregon.com/emergency-management",
     "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/index/892807736724035#/login",
+    "alerts_url": "https://member.everbridge.net/892807736724035/login",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
     "zones_url": "https://www.genasysprotect.com/"

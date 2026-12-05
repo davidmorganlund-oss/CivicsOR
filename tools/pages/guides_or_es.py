@@ -27,7 +27,7 @@ Glosario (para mantener los términos iguales en todas las guías):
 G = {}
 
 PML = "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html"
-OGEC_PML = "https://www.oregon.gov/ogec/Public-Meetings-Law"
+OGEC_PML = "https://www.oregon.gov/ogec/Public-Meetings-Law/Pages/default.aspx"
 FIND_LEG = "https://geo.maps.arcgis.com/apps/instant/lookup/index.html?appid=fd070b56c975456ea2a25f7e3f4289d1"
 VOTE = "https://sos.oregon.gov/voting-elections/Pages/default.aspx"
 REGISTER = "https://sos.oregon.gov/elections/Pages/registration.aspx"
@@ -234,7 +234,7 @@ G["your-school-board"] = dict(
   </ul>
 """,
     sources=[("https://ballotpedia.org/Rules_governing_school_board_election_dates_and_timing_in_Oregon", "Fechas de elecciones de juntas escolares en Oregon, Ballotpedia (en inglés)"),
-             ("https://sos.oregon.gov/elections/Documents/Candidate-SEL190-Highlighted.pdf", "Fechas de inscripción para las elecciones de distrito de 2027, formulario SEL 190, Secretaría de Estado de Oregon (en inglés)"),
+             ("https://sos.oregon.gov/elections/Pages/candidate-filing-district-sel-190.aspx", "Inscripción de candidatos de distrito, formulario SEL 190, Secretaría de Estado de Oregon (en inglés)"),
              ("https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/candidate-filing-window-opens-today-new-deadlines", "Plazo de inscripción más temprano para quienes ya ocupan el cargo por elección, Secretaría de Estado de Oregon (en inglés)"),
              (REGISTER, "Registrarse para votar: quién puede registrarse, Secretaría de Estado de Oregon (en inglés)"),
              ("https://www.oregonlegislature.gov/bills_laws/ors/ors332.html", "ORS capítulo 332, administración local de la educación, Legislatura de Oregon (en inglés)"),
