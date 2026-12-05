@@ -1,24 +1,6 @@
 {
- "generated": "2026-12-05T11:15:00-08:00",
+ "generated": "2026-12-05T14:00:05-08:00",
  "events": [
-  {
-   "id": "1d90baf16a13",
-   "title": "Citizenship Class",
-   "host": "Washington County Cooperative Library Services",
-   "source": "wccls",
-   "area": "Beaverton",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "library",
-   "start": "2026-12-05T11:00:00-08:00",
-   "end": "2026-12-05T13:30:00-08:00",
-   "all_day": false,
-   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
-   "url": "https://wccls.bibliocommons.com/events/6aab209bf9ed2e0038514218",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
   {
    "id": "ba3d2ab74915",
    "title": "Notice of Possible Quorum - Hometown Holiday",
@@ -1974,9 +1956,15 @@
    "all_day": false,
    "location": "225 S Main Ave, Warrenton",
    "url": "https://warrentonor.portal.civicclerk.com/event/2181/overview",
-   "agenda_url": "",
+   "agenda_url": "https://warrentonor.portal.civicclerk.com/event/2181/files/agenda/6446",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Friends of Warrenton Community Library Update",
+    "Library Director's Report",
+    "2027 Officer Nominations"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "2a18f691547f",

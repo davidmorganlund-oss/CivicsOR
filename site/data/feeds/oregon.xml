@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-05T11:15:00-08:00</updated>
+  <updated>2026-12-05T14:00:05-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:0315f17bc5d0:new</id>
@@ -35,20 +35,6 @@
     <summary>Washington County · 2027-02-03 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:299e1ec9b7bd:new</id>
-    <title>New meeting: Park Commission Study Session (2027-02-03 18:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1551/overview"/>
-    <summary>City of Ashland · 2027-02-03 18:00 (PT) · 1175 E Main Street, Ashland</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6a52052967d5:new</id>
-    <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.cityofgearhart.com/Calendar.aspx?EID=484"/>
-    <summary>City of Gearhart · 2027-02-03 18:00 (PT) · Gearhart City Hall, 698 Pacific Way</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:06fcfd3d9c9a:new</id>
     <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
     <updated>2026-12-05T12:00:00Z</updated>
@@ -56,11 +42,25 @@
     <summary>City of Grants Pass · 2027-02-03 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:299e1ec9b7bd:new</id>
+    <title>New meeting: Park Commission Study Session (2027-02-03 18:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1551/overview"/>
+    <summary>City of Ashland · 2027-02-03 18:00 (PT) · 1175 E Main Street, Ashland</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:3c49781abe28:new</id>
     <title>New meeting: Citizenship Class (2027-02-03 18:00)</title>
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://cornelius-or.libcal.com/event/18052789"/>
     <summary>Cornelius Public Library · 2027-02-03 18:00 (PT) · Walters Community Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6a52052967d5:new</id>
+    <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.cityofgearhart.com/Calendar.aspx?EID=484"/>
+    <summary>City of Gearhart · 2027-02-03 18:00 (PT) · Gearhart City Hall, 698 Pacific Way</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:ac7500cacd8f:new</id>
@@ -126,20 +126,6 @@
     <summary>North Clackamas School District · 2026-12-10 17:30 (PT) · Boardroom/YouTube, 12400 SE Freeman Way</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:df930e268ceb:new</id>
-    <title>New meeting: Council meeting (2026-12-10 10:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3759&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-10 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Resolution No. 26-5659 For the Purpose of Authorizing Metro to Apply for a Land and Water Conservation Fund Grant from the Oregon Parks and…; Ordinance No. 26-1549 For the Purpose of Adopting the Distribution of Population and Employment Growth to Year 2050 to Local Governments in…; Ordinance No. 26-1550 For the Purpose of Adding a New Chapter 2.22 (Firearm Restrictions For Identified Metro buildings) to Metro Code…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:df930e268ceb:agenda</id>
-    <title>Agenda posted: Council meeting (2026-12-10 10:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3759_A_Council_meeting_26-12-10_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-10 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Resolution No. 26-5659 For the Purpose of Authorizing Metro to Apply for a Land and Water Conservation Fund Grant from the Oregon Parks and…; Ordinance No. 26-1549 For the Purpose of Adopting the Distribution of Population and Employment Growth to Year 2050 to Local Governments in…; Ordinance No. 26-1550 For the Purpose of Adding a New Chapter 2.22 (Firearm Restrictions For Identified Metro buildings) to Metro Code…</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:aa3d4bfdb3ca:new</id>
     <title>New meeting: Council work session (2026-12-10 10:00)</title>
     <updated>2026-12-05T12:00:00Z</updated>
@@ -152,6 +138,20 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3760_A_Council_work_session_26-12-10_Agenda.pdf"/>
     <summary>Metro (regional government) · 2026-12-10 10:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: 2028 Regional Transportation Plan: Regional Transportation Needs Assessment and Preparing for the Call for Projects</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:df930e268ceb:new</id>
+    <title>New meeting: Council meeting (2026-12-10 10:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3759&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
+    <summary>Metro (regional government) · 2026-12-10 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Resolution No. 26-5659 For the Purpose of Authorizing Metro to Apply for a Land and Water Conservation Fund Grant from the Oregon Parks and…; Ordinance No. 26-1549 For the Purpose of Adopting the Distribution of Population and Employment Growth to Year 2050 to Local Governments in…; Ordinance No. 26-1550 For the Purpose of Adding a New Chapter 2.22 (Firearm Restrictions For Identified Metro buildings) to Metro Code…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:df930e268ceb:agenda</id>
+    <title>Agenda posted: Council meeting (2026-12-10 10:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3759_A_Council_meeting_26-12-10_Agenda.pdf"/>
+    <summary>Metro (regional government) · 2026-12-10 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Resolution No. 26-5659 For the Purpose of Authorizing Metro to Apply for a Land and Water Conservation Fund Grant from the Oregon Parks and…; Ordinance No. 26-1549 For the Purpose of Adopting the Distribution of Population and Employment Growth to Year 2050 to Local Governments in…; Ordinance No. 26-1550 For the Purpose of Adding a New Chapter 2.22 (Firearm Restrictions For Identified Metro buildings) to Metro Code…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6c4e4fe0496a:new</id>
@@ -168,6 +168,13 @@
     <summary>Gresham-Barlow School District · 2026-12-09 18:00 (PT) · Council Chambers, Public Safety and Schools Building, 1331 NW Eastman Parkway</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:9356287cfb5b:agenda</id>
+    <title>Agenda posted: Warrenton Community Library Board (WCLB) Meeting (2026-12-09 17:30)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/2181/files/agenda/6446"/>
+    <summary>City of Warrenton · 2026-12-09 17:30 (PT) · 225 S Main Ave, Warrenton · On the agenda: Friends of Warrenton Community Library Update; Library Director's Report; 2027 Officer Nominations</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:f2897a23b535:new</id>
     <title>New meeting: Supportive Housing Services Regional Policy Oversight Committee (SHS RPOC) (2026-12-09 15:00)</title>
     <updated>2026-12-05T12:00:00Z</updated>
@@ -182,18 +189,18 @@
     <summary>Metro (regional government) · 2026-12-09 15:00 (PT) · Metro Regional Center, Council Chambers, Zoom Meeting ID: 992 8075 2363 Meeting password: 137066 Meeting phone: 971-247-1195 , 888-475-4499; https://zoom.us/j/99280752363 · On the agenda: Metro updates; Annual report subcommittee; Regional Investment Fund: FY28 Investment Strategies</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:897081e882bc:new</id>
-    <title>New meeting: Regular Meeting (2026-12-08 18:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1565?meeting=779620"/>
-    <summary>Lane Education Service District · 2026-12-08 18:00 (PT) · District Office, 1200 Highway 99 N · On the agenda: Information from Administrative Staff; Grant Proposal | Native Youth Wellness Suicide Prevention; Grant Proposal | Our Empowered Youth's Grow Your Own Initiative</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:52625f8c77a7:new</id>
     <title>New meeting: Work Session (2026-12-08 18:00)</title>
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Agenda/915?meeting=781593"/>
     <summary>Portland Public Schools · 2026-12-08 18:00 (PT) · Virtual</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:897081e882bc:new</id>
+    <title>New meeting: Regular Meeting (2026-12-08 18:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1565?meeting=779620"/>
+    <summary>Lane Education Service District · 2026-12-08 18:00 (PT) · District Office, 1200 Highway 99 N · On the agenda: Information from Administrative Staff; Grant Proposal | Native Youth Wellness Suicide Prevention; Grant Proposal | Our Empowered Youth's Grow Your Own Initiative</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:4e0460e44467:new</id>
@@ -1398,12 +1405,5 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc93bihmeglb881ofdqen5g%40group.calendar.google.com"/>
     <summary>McMinnville School District · 2027-01-25 18:30 (PT) · 800 NE Lafayette Avenue, McMinnville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:efe942193a08:new</id>
-    <title>New meeting: City Council Work Session (2027-01-25 18:30)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1213"/>
-    <summary>City of Veneta · 2027-01-25 18:30 (PT)</summary>
   </entry>
 </feed>

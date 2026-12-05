@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-05T11:15:00-08:00</updated>
+  <updated>2026-12-05T14:00:05-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:6a52052967d5:new</id>
@@ -26,6 +26,13 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://calendar.google.com/calendar/embed?src=seasidek12.org_5346hknh2p1rcccrkqijhmp3fg%40group.calendar.google.com"/>
     <summary>Seaside School District · 2026-12-15 17:00 (PT) · 2600 Spruce Drive, Suite 200 - Secondary School Library</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9356287cfb5b:agenda</id>
+    <title>Agenda posted: Warrenton Community Library Board (WCLB) Meeting (2026-12-09 17:30)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/2181/files/agenda/6446"/>
+    <summary>City of Warrenton · 2026-12-09 17:30 (PT) · 225 S Main Ave, Warrenton · On the agenda: Friends of Warrenton Community Library Update; Library Director's Report; 2027 Officer Nominations</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:3582b5c39cde:new</id>
@@ -277,7 +284,7 @@
     <title>New meeting: Warrenton Community Library Board (WCLB) Meeting (2026-12-09 17:30)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/2181/overview"/>
-    <summary>City of Warrenton · 2026-12-09 17:30 (PT) · 225 S Main Ave, Warrenton</summary>
+    <summary>City of Warrenton · 2026-12-09 17:30 (PT) · 225 S Main Ave, Warrenton · On the agenda: Friends of Warrenton Community Library Update; Library Director's Report; 2027 Officer Nominations</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:d512c3418d5c:new</id>
