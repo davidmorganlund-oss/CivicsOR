@@ -1267,6 +1267,11 @@
      "site": "https://www.lblesd.gov/"
     },
     {
+     "name": "Albany Public Library",
+     "kind": "library",
+     "site": "https://library.albanyoregon.gov/"
+    },
+    {
      "name": "Brownsville Community Library",
      "kind": "library",
      "site": "https://www.brownsvillecommunitylibrary.org/"
@@ -1948,7 +1953,7 @@
     {
      "name": "Enterprise City Library",
      "kind": "library",
-     "site": "https://www.enterpriseoregon.org/"
+     "site": "https://www.enterpriseoregon.gov/public-library/page/library-home"
     },
     {
      "name": "Joseph City Library",
