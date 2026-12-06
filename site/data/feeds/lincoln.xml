@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-05T14:00:05-08:00</updated>
+  <updated>2026-12-06T11:16:17-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:b1ad7968ccd3:new</id>
+    <title>New meeting: Planning Commission Work Session (2027-02-04 14:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/2289/overview"/>
+    <summary>City of Yachats · 2027-02-04 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:5ac2b01eb5fb:new</id>
     <title>New meeting: Board of Commissioners Meeting (2027-02-03 10:00)</title>
@@ -68,20 +75,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://yachatsor.portal.civicclerk.com/event/2298/overview"/>
     <summary>City of Yachats · 2026-12-07 10:00 (PT) · 441 Hwy 101 N., Yachats · On the agenda: Review the Estuary Walkway budget and value engineering</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ba3d2ab74915:new</id>
-    <title>New meeting: Notice of Possible Quorum - Hometown Holiday (2026-12-05 15:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/2722/overview"/>
-    <summary>City of Toledo · 2026-12-05 15:00 (PT) · 206 N Main Street, PO Box 220, Toledo · On the agenda: This is to inform the public of a possible quorum of the Toledo City Council at the City of Toledo Hometown Holiday Event meeting held at…; NO CITY BUSINESS WILL BE DISCUSSED</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ba3d2ab74915:agenda</id>
-    <title>Agenda posted: Notice of Possible Quorum - Hometown Holiday (2026-12-05 15:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/2722/files/agenda/6692"/>
-    <summary>City of Toledo · 2026-12-05 15:00 (PT) · 206 N Main Street, PO Box 220, Toledo · On the agenda: This is to inform the public of a possible quorum of the Toledo City Council at the City of Toledo Hometown Holiday Event meeting held at…; NO CITY BUSINESS WILL BE DISCUSSED</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:02dc2454451b:new</id>

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-05T14:00:05-08:00</updated>
+  <updated>2026-12-06T11:16:17-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:0111b59b7a2b:new</id>
+    <title>New meeting: Citizenship Class (2027-02-04 17:30)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a8f"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-04 17:30 (PT) · Hillsboro Public Library, Brookwood, 2850 NE Brookwood Pkwy, Hillsboro</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f2718561f456:new</id>
+    <title>New meeting: BCC Roundtable (2027-02-04 09:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13652"/>
+    <summary>Washington County · 2027-02-04 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:71abcc5ede1a:new</id>
     <title>New meeting: Planning Commission (2027-02-03 18:30)</title>
