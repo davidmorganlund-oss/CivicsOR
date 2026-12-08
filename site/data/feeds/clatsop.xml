@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:6e071f5b79dd:new</id>
+    <title>New meeting: City Commission Goal Setting 2027.02.06 (2027-02-06 09:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/4223/overview"/>
+    <summary>City of Warrenton · 2027-02-06 09:00 (PT) · City Hall, 225 S. Main, Warrenton</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:6a52052967d5:new</id>
     <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
@@ -47,13 +54,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/17/files/agenda/6389"/>
     <summary>City of Warrenton · 2026-12-08 18:00 (PT) · City Hall, 225 S. Main, Warrenton · On the agenda: RZ-2026-02 Myers Rezone - Ordinance Number 1307; RZ-2026-03 McGrath Rezone - Ordinance Number 1308; RZ-2026-04 Ben Thomas Holdings Rezone - Ordinance Number 1309</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fccabed76fde:agenda</id>
-    <title>Agenda posted: Marina Advisory Committee Meeting (2026-12-07 14:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/1167/files/agenda/6387"/>
-    <summary>City of Warrenton · 2026-12-07 14:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Officer Elections; Ordinance and Resolution Recommendations</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:bfa19524e4b9:cancelled</id>
@@ -313,12 +313,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=285"/>
     <summary>Clatsop County · 2026-12-08 10:00 (PT) · Judge Guy Boyington Building, 857 Commercial Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fccabed76fde:new</id>
-    <title>New meeting: Marina Advisory Committee Meeting (2026-12-07 14:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/1167/overview"/>
-    <summary>City of Warrenton · 2026-12-07 14:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Officer Elections; Ordinance and Resolution Recommendations</summary>
   </entry>
 </feed>

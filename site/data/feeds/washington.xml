@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:53692319146e:new</id>
+    <title>New meeting: Citizenship Class (SOAR) (2027-02-06 11:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f86"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-06 11:00 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3aa16a96f21d:new</id>
+    <title>New meeting: BCC Work Session (2026-12-08 13:50)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13235"/>
+    <summary>Washington County · 2026-12-08 13:50 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:0111b59b7a2b:new</id>
     <title>New meeting: Citizenship Class (2027-02-04 17:30)</title>
@@ -144,21 +158,14 @@
     <title>New meeting: Council work session (2026-12-08 11:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3758&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion; Future Vision Implementation</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6f056646b3a2:agenda</id>
     <title>Agenda posted: Council work session (2026-12-08 11:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3758_A_Council_work_session_26-12-08_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:51a39597cbaa:new</id>
-    <title>New meeting: Work Session and Regular Board Meeting (2026-12-07 17:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/4152?meeting=781226"/>
-    <summary>Tigard-Tualatin School District · 2026-12-07 17:00 (PT) · Tigard-Tualatin Training Center, 9550 SW Murdock St. · On the agenda: I.A. School Continuous Improvement Plans – Roundtable Discussions – Jessica Swindle, Director of Teaching &amp; Learning; X.A. 8:15 PM — RESOLUTION 2627-10 — Supplemental Budget — General Fund — Jessica Seay, Chief Financial Officer; X.B. 8:30 PM — Video Camera System — Jarvis Gomes, Administrator of Risk and Safety</summary>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion; Future Vision Implementation</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:497071a5e2ec:new</id>
@@ -434,13 +441,6 @@
     <summary>Washington County · 2026-12-10 18:00 (PT) · Virtual</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:2a085eba3d06:new</id>
-    <title>New meeting: BCC Work Session (2026-12-08 13:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13235"/>
-    <summary>Washington County · 2026-12-08 13:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:a2d92a5b68c5:new</id>
     <title>New meeting: Board of County Commissioners (BCC) (2026-12-08 11:00)</title>
     <updated>2026-11-25T12:00:00Z</updated>
@@ -460,13 +460,6 @@
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13463"/>
     <summary>Washington County · 2026-12-08 09:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d3babd1d8674:new</id>
-    <title>New meeting: Advisory Council on Racial Equity (ACRE) (2026-12-07 18:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13328"/>
-    <summary>Washington County · 2026-12-07 18:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room, Room 120D</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:fecbd0f8ac5e:new</id>

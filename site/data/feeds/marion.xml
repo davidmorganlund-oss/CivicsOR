@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:4bd0bae4d832:agenda</id>
+    <title>Agenda posted: Quorum Notice - City Council - Joint Rotary &amp; Keizer Chamber of Commerce Luncheon (2026-12-10 11:45)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3592/files/agenda/5957"/>
+    <summary>City of Keizer · 2026-12-10 11:45 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:4bd0bae4d832:new</id>
     <title>New meeting: Quorum Notice - City Council - Joint Rotary &amp; Keizer Chamber of Commerce Luncheon (2026-12-10 11:45)</title>
@@ -19,20 +26,6 @@
     <updated>2026-12-06T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3544/overview"/>
     <summary>City of Keizer · 2027-02-04 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fc2ae81c9037:new</id>
-    <title>New meeting: City Council Executive Session (2026-12-07 19:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3591/overview"/>
-    <summary>City of Keizer · 2026-12-07 19:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: ORS 192.660 (2) (e)To conduct deliberations with persons designated by the governing body to negotiate real property transactions</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fc2ae81c9037:agenda</id>
-    <title>Agenda posted: City Council Executive Session (2026-12-07 19:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3591/files/agenda/5952"/>
-    <summary>City of Keizer · 2026-12-07 19:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: ORS 192.660 (2) (e)To conduct deliberations with persons designated by the governing body to negotiate real property transactions</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:a83cfadd8593:new</id>
@@ -89,13 +82,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Agenda/1562?meeting=780467"/>
     <summary>Woodburn School District · 2026-12-08 17:45 (PT) · Woodburn School District Office, 1390 Meridian Dr. · On the agenda: )1. Woodburn High School and Success High School; )2.1. Woodburn High School and Success High School (6:32-6:52); )2.2. Interim Assessment Report (6:52-7:02)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1308d4f340bf:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-07 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3525/files/agenda/5945"/>
-    <summary>City of Keizer · 2026-12-07 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: RESOLUTION - Accepting the Canvass of Election Votes from the November 3, 2026, General Election for the Keizer City Council Positions…; Parks &amp; Recreation Advisory Board Recommended Strategy for the Parks Masterplan Revision; ORDINANCE - Relating to Street Naming and Addresses; Amending Keizer Code Chapter 36, Article III</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:f95d60feb5ea:agenda</id>
@@ -313,12 +299,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3566/overview"/>
     <summary>City of Keizer · 2026-12-08 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1308d4f340bf:new</id>
-    <title>New meeting: City Council Meeting (2026-12-07 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3525/overview"/>
-    <summary>City of Keizer · 2026-12-07 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: RESOLUTION - Accepting the Canvass of Election Votes from the November 3, 2026, General Election for the Keizer City Council Positions…; Parks &amp; Recreation Advisory Board Recommended Strategy for the Parks Masterplan Revision; ORDINANCE - Relating to Street Naming and Addresses; Amending Keizer Code Chapter 36, Article III</summary>
   </entry>
 </feed>

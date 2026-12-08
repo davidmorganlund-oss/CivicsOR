@@ -4,8 +4,85 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f8fef8484b57:new</id>
+    <title>New meeting: Planning Commission Meeting (4th Monday) (2026-12-28 19:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3607/overview"/>
+    <summary>City of Oregon City · 2026-12-28 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f8fef8484b57:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (4th Monday) (2026-12-28 19:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3607/files/agenda/9471"/>
+    <summary>City of Oregon City · 2026-12-28 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f8fef8484b57:cancelled</id>
+    <title>Cancelled: Planning Commission Meeting (4th Monday) (2026-12-28 19:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3607/overview"/>
+    <summary>City of Oregon City · 2026-12-28 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cb1a9df1e217:cancelled</id>
+    <title>Cancelled: Development Review Board B (2026-12-28 18:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3452/overview"/>
+    <summary>City of Wilsonville · 2026-12-28 18:30 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:887e2bb823ba:new</id>
+    <title>New meeting: Historic Review Board (2026-12-22 19:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3523/overview"/>
+    <summary>City of Oregon City · 2026-12-22 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:887e2bb823ba:agenda</id>
+    <title>Agenda posted: Historic Review Board (2026-12-22 19:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3523/files/agenda/9472"/>
+    <summary>City of Oregon City · 2026-12-22 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:887e2bb823ba:cancelled</id>
+    <title>Cancelled: Historic Review Board (2026-12-22 19:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3523/overview"/>
+    <summary>City of Oregon City · 2026-12-22 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f146f0ea09a1:agenda</id>
+    <title>Agenda posted: Arts Commission (2026-12-17 18:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3553/files/agenda/9473"/>
+    <summary>City of Oregon City · 2026-12-17 18:30 (PT) · 625 Center Street, Oregon City · On the agenda: Arts Commission Candidate Interviews and Selection; Railroad Ave. Mural Selection</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:662ff68c1506:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (Second Monday) (2026-12-14 19:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3619/files/agenda/9469"/>
+    <summary>City of Oregon City · 2026-12-14 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City · On the agenda: Oregon City Housing Capacity Analysis (HCA) and Contextualized Housing Need (CHN)- Project Update; GLUA-26-010 / MAS-26-03 - Serres Farm PUD Master Plan Adjustment for Fence Height along Holcomb Boulevard; GLUA-26-020 / VAR-26-005: Rear yard porch major variance at 16388 Cattle Drive</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:683ed569670b:agenda</id>
+    <title>Agenda posted: Natural Resources Committee (2026-12-09 18:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3599/files/agenda/9480"/>
+    <summary>City of Oregon City · 2026-12-09 18:30 (PT) · 695 Warner Parrott Rd, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:683ed569670b:cancelled</id>
+    <title>Cancelled: Natural Resources Committee (2026-12-09 18:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3599/overview"/>
+    <summary>City of Oregon City · 2026-12-09 18:30 (PT) · 695 Warner Parrott Rd, Oregon City</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:f90ecf160f00:agenda</id>
     <title>Agenda posted: Youth Advisory Commission (2026-12-14 19:15)</title>
@@ -129,7 +206,7 @@
     <id>tag:civicsor.org,2026:4e1ad609de6b:agenda</id>
     <title>Agenda posted: Diversity, Equity and Inclusion (DEI) Committee (2026-12-08 18:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3542/files/agenda/6272"/>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3542/files/agenda/6282"/>
     <summary>City of Wilsonville · 2026-12-08 18:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Las Posadas; Lunar New Year 2027; 2027 Priorities</summary>
   </entry>
   <entry>
@@ -144,42 +221,14 @@
     <title>New meeting: Council work session (2026-12-08 11:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3758&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion; Future Vision Implementation</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6f056646b3a2:agenda</id>
     <title>Agenda posted: Council work session (2026-12-08 11:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3758_A_Council_work_session_26-12-08_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5b2f0a6a525e:agenda</id>
-    <title>Agenda posted: City Council (2026-12-07 19:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3467/files/agenda/6277"/>
-    <summary>City of Wilsonville · 2026-12-07 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Election Integrity, Civil Discourse, and Civic Participation (Mayor); 2027 Legislative Agenda (Wild) [30 min]; General Fund Strategic Assessment Meeting #1 (Rymer) [60 min]</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b4a22d236e05:new</id>
-    <title>New meeting: Urban Renewal Agency (2026-12-07 19:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3605/overview"/>
-    <summary>City of Wilsonville · 2026-12-07 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Motion to approve the following order of the agenda</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b4a22d236e05:agenda</id>
-    <title>Agenda posted: Urban Renewal Agency (2026-12-07 19:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3605/files/agenda/6260"/>
-    <summary>City of Wilsonville · 2026-12-07 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Motion to approve the following order of the agenda</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ec5f45da5b74:new</id>
-    <title>New meeting: Regular Meeting (2026-12-07 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1543?meeting=779008"/>
-    <summary>West Linn-Wilsonville School District · 2026-12-07 18:00 (PT) · Administration Building, 22210 SW Stafford Road · On the agenda: Riverside High School - Appollonia Munoz; West Linn High School - Bianca Perry; Wilsonville High School - Avery Novitsky</summary>
+    <summary>Metro (regional government) · 2026-12-08 11:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: State &amp; Metro Region Policy Discussion; Future Vision Implementation</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:bb50e16ee9d2:new</id>
@@ -194,13 +243,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://oregoncityor.portal.civicclerk.com/event/3654/files/agenda/9452"/>
     <summary>City of Oregon City · 2026-12-10 18:00 (PT) · 625 Center Street, Oregon City · On the agenda: PRAC Application Interviews</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f837db52e279:agenda</id>
-    <title>Agenda posted: Citizen Involvement Committee (2026-12-07 19:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://oregoncityor.portal.civicclerk.com/event/3653/files/agenda/9448"/>
-    <summary>City of Oregon City · 2026-12-07 19:00 (PT) · 625 Center Street, Oregon City · On the agenda: Clackamas County Disaster Management; December Staff Report; CIC Budget Update</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:eb1469cba982:new</id>
@@ -348,12 +390,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://wilsonvilleor.portal.civicclerk.com/event/3542/overview"/>
     <summary>City of Wilsonville · 2026-12-08 18:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Las Posadas; Lunar New Year 2027; 2027 Priorities</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5b2f0a6a525e:new</id>
-    <title>New meeting: City Council (2026-12-07 19:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3467/overview"/>
-    <summary>City of Wilsonville · 2026-12-07 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Election Integrity, Civil Discourse, and Civic Participation (Mayor); 2027 Legislative Agenda (Wild) [30 min]; General Fund Strategic Assessment Meeting #1 (Rymer) [60 min]</summary>
   </entry>
 </feed>

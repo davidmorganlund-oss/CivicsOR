@@ -1,481 +1,6 @@
 {
- "generated": "2026-12-07T16:31:21-08:00",
+ "generated": "2026-12-08T14:24:16-08:00",
  "events": [
-  {
-   "id": "35fa252dc715",
-   "title": "City Council meeting",
-   "host": "City of Newberg",
-   "source": "newberg",
-   "area": "Newberg",
-   "county": "Yamhill",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T00:00:00-08:00",
-   "end": null,
-   "all_day": true,
-   "location": "",
-   "url": "https://www.newbergoregon.gov/government/city_council/city_council_meetings.php",
-   "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. The time and place are on the agenda, posted about a week ahead.",
-   "cancelled": false,
-   "regular": true
-  },
-  {
-   "id": "9804668704c6",
-   "title": "Legislative Breakfast",
-   "host": "Eugene School District 4J",
-   "source": "eugene-4j",
-   "area": "Eugene",
-   "county": "Lane",
-   "tz": "PT",
-   "category": "school",
-   "start": "2026-12-07T07:30:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "District Office, 200 North Monroe Street",
-   "url": "https://meetings.boardbook.org/Public/Agenda/1549?meeting=778706",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "I.1. Welcome and Introductions Presenter: Ericka Thessen, Board Chair",
-    "I.2. Overview of 4J's Budget and Funding Impacts. Presenter: Miriam Mickelson, Superintendent",
-    "I.3. 4J School Board's Priorities for the Legislative Session Presenters: Ericka Thessen, Judy Newman, Rick Hamilton"
-   ],
-   "highlights_more": 3,
-   "agenda_text": "I.1. Welcome and Introductions Presenter: Ericka Thessen, Board Chair \u00b7 I.2. Overview of 4J's Budget and Funding Impacts. Presenter: Miriam Mickelson, Superintendent \u00b7 I.3. 4J School Board's Priorities for the Legislative Session Presenters: Ericka Thessen, Judy Newman, Rick Hamilton \u00b7 I.4. Student Board Representatives' Comments and Perspective Presenters: Student Board Representatives' \u00b7 I.5. Each Legislator shares about the upcoming 2027 Legislative Session: Their priorities for this Legislative Session Their hoped and\u2026 \u00b7 I.6. Closing and Gratitude. Presenter: Ericka Thessen, Board Chair"
-  },
-  {
-   "id": "66190d4055bb",
-   "title": "City Council Special Meeting",
-   "host": "City of Yachats",
-   "source": "yachats",
-   "area": "Yachats",
-   "county": "Lincoln",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T10:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "441 Hwy 101 N., Yachats",
-   "url": "https://yachatsor.portal.civicclerk.com/event/2298/overview",
-   "agenda_url": "https://yachatsor.portal.civicclerk.com/event/2298/files/agenda/11193",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Review the Estuary Walkway budget and value engineering"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "9dd0ef9b1f34",
-   "title": "Regular Meeting",
-   "host": "Crook County",
-   "source": "crook-county",
-   "area": "countywide",
-   "county": "Crook",
-   "tz": "PT",
-   "category": "other",
-   "start": "2026-12-07T11:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "375 NW Beaver Street, Suite 100, Prineville",
-   "url": "https://crookcoor.portal.civicclerk.com/event/5566/overview",
-   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5566/files/agenda/9989",
-   "note": "Crook County Community Health Advisory Council will hold its scheduled CHAC Regular Meeting on Monday, December 7, 2026, beginning at 11:00 AM, at the HEDCO Conference Room, located at 375 NW Beaver Street Suite 100, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Review applicants for appointment; Workplan updates on Social Drivers, Access to Care, and Prevention & Recovery. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website https://crookcountyor.gov. For information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Health Department at 541-447-5165 or Eric Blaine at Eric.Blaine@crookcountyor.gov or 541-416-3919. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Members of the public and media are welcome to attend in person or via Zoom: Meeting ID: 912 0199 6778 0; Passcode: 982409 https://crookcountyor.zoom.us/j/91201996778pwd=wQyOrWezXgmK0BaM6Zae0fibleBbTa.1",
-   "cancelled": false,
-   "highlights": [
-    "Member Announcements",
-    "Staff Announcements",
-    "Best Care Updates"
-   ],
-   "highlights_more": 3,
-   "agenda_text": "Member Announcements \u00b7 Staff Announcements \u00b7 Best Care Updates \u00b7 Review & discussion of new member appointment applications \u00b7 Workplan review and progress updates \u00b7 Next Meeting"
-  },
-  {
-   "id": "465346cac68d",
-   "title": "Board Workforce Negotiations Ad Hoc Committee",
-   "host": "Eugene School District 4J",
-   "source": "eugene-4j",
-   "area": "Eugene",
-   "county": "Lane",
-   "tz": "PT",
-   "category": "school",
-   "start": "2026-12-07T12:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Hybrid Meeting (virtual and in-person), 200 North Monroe Street",
-   "url": "https://meetings.boardbook.org/Public/Agenda/1549?meeting=781598",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "II.1. Continued Review and Discussion Recommendations to the Board"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "fccabed76fde",
-   "title": "Marina Advisory Committee Meeting",
-   "host": "City of Warrenton",
-   "source": "warrenton",
-   "area": "Warrenton",
-   "county": "Clatsop",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T14:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "225 S Main Ave, Warrenton",
-   "url": "https://warrentonor.portal.civicclerk.com/event/1167/overview",
-   "agenda_url": "https://warrentonor.portal.civicclerk.com/event/1167/files/agenda/6387",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Officer Elections",
-    "Ordinance and Resolution Recommendations"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "fc9a1da840d7",
-   "title": "Talent Public Arts Committee Meeting",
-   "host": "City of Talent",
-   "source": "talent",
-   "area": "Talent",
-   "county": "Jackson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T17:00:00-08:00",
-   "end": "2026-12-07T18:30:00-08:00",
-   "all_day": false,
-   "location": "Community Center - Conference Room D (and Zoom), 104 East Main Street",
-   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1220",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "51a39597cbaa",
-   "title": "Work Session and Regular Board Meeting",
-   "host": "Tigard-Tualatin School District",
-   "source": "tigard-tualatin-sd",
-   "area": "Tigard",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "school",
-   "start": "2026-12-07T17:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Tigard-Tualatin Training Center, 9550 SW Murdock St.",
-   "url": "https://meetings.boardbook.org/Public/Agenda/4152?meeting=781226",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "I.A. School Continuous Improvement Plans \u2013 Roundtable Discussions \u2013 Jessica Swindle, Director of Teaching & Learning",
-    "X.A. 8:15 PM \u2014 RESOLUTION 2627-10 \u2014 Supplemental Budget \u2014 General Fund \u2014 Jessica Seay, Chief Financial Officer",
-    "X.B. 8:30 PM \u2014 Video Camera System \u2014 Jarvis Gomes, Administrator of Risk and Safety"
-   ],
-   "highlights_more": 2,
-   "agenda_text": "I.A. School Continuous Improvement Plans \u2013 Roundtable Discussions \u2013 Jessica Swindle, Director of Teaching & Learning \u00b7 X.A. 8:15 PM \u2014 RESOLUTION 2627-10 \u2014 Supplemental Budget \u2014 General Fund \u2014 Jessica Seay, Chief Financial Officer \u00b7 X.B. 8:30 PM \u2014 Video Camera System \u2014 Jarvis Gomes, Administrator of Risk and Safety \u00b7 X.C. 8:45 PM \u2014 Soil stabilization early work amendment \u2014 Kevin Montague, Chief Operations Officer \u00b7 X.D. 9:00 PM \u2014 Readopted IPM Plan \u2014 Kevin Montague, Chief Operations Officer"
-  },
-  {
-   "id": "53fd32b1172e",
-   "title": "City Council meeting",
-   "host": "City of Corvallis",
-   "source": "corvallis",
-   "area": "Corvallis",
-   "county": "Benton",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T18:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Downtown Fire Station, 400 NW Harrison Blvd. (and online)",
-   "url": "https://www.corvallisoregon.gov/meetings",
-   "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. When the Monday is a holiday, the council meets Tuesday.",
-   "cancelled": false,
-   "regular": true
-  },
-  {
-   "id": "1308d4f340bf",
-   "title": "City Council Meeting",
-   "host": "City of Keizer",
-   "source": "keizer",
-   "area": "Keizer",
-   "county": "Marion",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T18:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "930 Chemawa Road NE, Keizer",
-   "url": "https://keizeror.portal.civicclerk.com/event/3525/overview",
-   "agenda_url": "https://keizeror.portal.civicclerk.com/event/3525/files/agenda/5945",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "RESOLUTION - Accepting the Canvass of Election Votes from the November 3, 2026, General Election for the Keizer City Council Positions\u2026",
-    "Parks & Recreation Advisory Board Recommended Strategy for the Parks Masterplan Revision",
-    "ORDINANCE - Relating to Street Naming and Addresses; Amending Keizer Code Chapter 36, Article III"
-   ],
-   "highlights_more": 2,
-   "agenda_text": "RESOLUTION - Accepting the Canvass of Election Votes from the November 3, 2026, General Election for the Keizer City Council Positions\u2026 \u00b7 Parks & Recreation Advisory Board Recommended Strategy for the Parks Masterplan Revision \u00b7 ORDINANCE - Relating to Street Naming and Addresses; Amending Keizer Code Chapter 36, Article III \u00b7 City Manager and City Attorney Performance Evaluation Process \u00b7 RESOLUTION - Amending the City of Keizer Police Services Fee: Amending Resolution R2026-3670 and R2026-3693"
-  },
-  {
-   "id": "d3babd1d8674",
-   "title": "Advisory Council on Racial Equity (ACRE)",
-   "host": "Washington County",
-   "source": "washington-county",
-   "area": "countywide",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T18:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Charles D. Cameron Public Services Building, Work Session Room, Room 120D",
-   "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13328",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "ec5f45da5b74",
-   "title": "Regular Meeting",
-   "host": "West Linn-Wilsonville School District",
-   "source": "west-linn-wilsonville-sd",
-   "area": "West Linn",
-   "county": "Clackamas",
-   "tz": "PT",
-   "category": "school",
-   "start": "2026-12-07T18:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Administration Building, 22210 SW Stafford Road",
-   "url": "https://meetings.boardbook.org/Public/Agenda/1543?meeting=779008",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Riverside High School - Appollonia Munoz",
-    "West Linn High School - Bianca Perry",
-    "Wilsonville High School - Avery Novitsky"
-   ],
-   "highlights_more": 6,
-   "agenda_text": "Riverside High School - Appollonia Munoz \u00b7 West Linn High School - Bianca Perry \u00b7 Wilsonville High School - Avery Novitsky \u00b7 Financial Report (Expected Outcome: Board receives report, no action required.) \u00b7 Declaration of Open Position for the Budget Committee - BOARD ACTION - (Expected Outcome: Board reviews opening, takes action.) \u00b7 Proposed Update to the District Integrated Pest Management Plan - Mr. Jeremy Nichols, Safety & Transportation Supervisor - BOARD ACTION -\u2026 \u00b7 Proposed Resolution #2026-06 - Qualification Based Selection (QBS) Process for Contractors - Mr. Remo Douglas, Capital Construction Project\u2026 \u00b7 2025 Quarterly Bond Report - Mr. Remo Douglas, Capital Construction Project Manager (Expected Outcome: Board receives report, no action\u2026 \u00b7 Proposed Resolution #2026-07 - Protecting Youth From Flavored Tobacco Products - BOARD ACTION - (Expected Outcome: Board reviews\u2026"
-  },
-  {
-   "id": "26e011ecaa55",
-   "title": "City Council Meeting",
-   "host": "City of Coquille",
-   "source": "coquille",
-   "area": "Coquille",
-   "county": "Coos",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T18:30:00-08:00",
-   "end": "2026-12-07T21:00:00-08:00",
-   "all_day": false,
-   "location": "851 N Central Blvd",
-   "url": "https://www.cityofcoquille.org/Calendar.aspx?EID=1063",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "54e4018d6261",
-   "title": "CITY COUNCIL MEETING AND EXECUTIVE SESSION",
-   "host": "City of Bandon",
-   "source": "bandon",
-   "area": "Bandon",
-   "county": "Coos",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": "2026-12-07T21:00:00-08:00",
-   "all_day": false,
-   "location": "CITY COUNCIL CHAMBERS, 555 HIGHWAY 101",
-   "url": "https://www.bandon-or.gov/Calendar.aspx?EID=382",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "ae72a73c23bb",
-   "title": "City Council meeting",
-   "host": "City of Dallas",
-   "source": "dallas",
-   "area": "Dallas",
-   "county": "Polk",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Dallas City Hall, 187 SE Court St.",
-   "url": "https://www.dallasor.gov/",
-   "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false,
-   "regular": true
-  },
-  {
-   "id": "1a1196cc7532",
-   "title": "Planning Commission Meeting",
-   "host": "City of Independence",
-   "source": "independence",
-   "area": "Independence",
-   "county": "Polk",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "City Hall - Council Chambers",
-   "url": "https://independenceor.portal.civicclerk.com/event/2224/overview",
-   "agenda_url": "https://independenceor.portal.civicclerk.com/event/2224/files/agenda/10795",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Discussion: Administrative Code Update",
-    "Recommendation: South Airport Road Street Name Change",
-    "Discussion: Upcoming Projects"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "fc2ae81c9037",
-   "title": "City Council Executive Session",
-   "host": "City of Keizer",
-   "source": "keizer",
-   "area": "Keizer",
-   "county": "Marion",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "930 Chemawa Road NE, Keizer",
-   "url": "https://keizeror.portal.civicclerk.com/event/3591/overview",
-   "agenda_url": "https://keizeror.portal.civicclerk.com/event/3591/files/agenda/5952",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "ORS 192.660 (2) (e)To conduct deliberations with persons designated by the governing body to negotiate real property transactions"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "f1308d643ecd",
-   "title": "City Council Meeting",
-   "host": "City of Klamath Falls",
-   "source": "klamath-falls",
-   "area": "Klamath Falls",
-   "county": "Klamath",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": "2026-12-07T21:00:00-08:00",
-   "all_day": false,
-   "location": "500 Klamath Ave.",
-   "url": "https://www.klamathfalls.city/Calendar.aspx?EID=840",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": true
-  },
-  {
-   "id": "f837db52e279",
-   "title": "Citizen Involvement Committee",
-   "host": "City of Oregon City",
-   "source": "oregon-city",
-   "area": "Oregon City",
-   "county": "Clackamas",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "625 Center Street, Oregon City",
-   "url": "https://oregoncityor.portal.civicclerk.com/event/3653/overview",
-   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3653/files/agenda/9448",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Clackamas County Disaster Management",
-    "December Staff Report",
-    "CIC Budget Update"
-   ],
-   "highlights_more": 0
-  },
-  {
-   "id": "24f4a8bcd708",
-   "title": "City Council regular session",
-   "host": "City of Springfield",
-   "source": "springfield",
-   "area": "Springfield",
-   "county": "Lane",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Springfield City Hall, Council Chambers, 225 Fifth St.",
-   "url": "https://www.springfield-or.gov/city/city-council-meetings/",
-   "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false,
-   "regular": true
-  },
-  {
-   "id": "5b2f0a6a525e",
-   "title": "City Council",
-   "host": "City of Wilsonville",
-   "source": "wilsonville",
-   "area": "Wilsonville",
-   "county": "Clackamas",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "City Hall, 29799 SW Town Center Loop E, Wilsonville",
-   "url": "https://wilsonvilleor.portal.civicclerk.com/event/3467/overview",
-   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/3467/files/agenda/6277",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Election Integrity, Civil Discourse, and Civic Participation (Mayor)",
-    "2027 Legislative Agenda (Wild) [30 min]",
-    "General Fund Strategic Assessment Meeting #1 (Rymer) [60 min]"
-   ],
-   "highlights_more": 5,
-   "agenda_text": "Election Integrity, Civil Discourse, and Civic Participation (Mayor) \u00b7 2027 Legislative Agenda (Wild) [30 min] \u00b7 General Fund Strategic Assessment Meeting #1 (Rymer) [60 min] \u00b7 ORS 192.660(2)(h) Legal Counsel/Litigation \u00b7 Motion to approve the following order of the agenda \u00b7 Upcoming Meetings (Link to City Calendar: https://www.wilsonvilleoregon.gov/calendar ) \u00b7 Boards/Commissions Appointments and Reappointments \u00b7 Ordinance No. 907 2nd Reading (Legislative Land Use Hearing)"
-  },
-  {
-   "id": "b4a22d236e05",
-   "title": "Urban Renewal Agency",
-   "host": "City of Wilsonville",
-   "source": "wilsonville",
-   "area": "Wilsonville",
-   "county": "Clackamas",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "City Hall, 29799 SW Town Center Loop E, Wilsonville",
-   "url": "https://wilsonvilleor.portal.civicclerk.com/event/3605/overview",
-   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/3605/files/agenda/6260",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Motion to approve the following order of the agenda"
-   ],
-   "highlights_more": 0
-  },
   {
    "id": "89353a3d0ac8",
    "title": "Work Session",
@@ -594,7 +119,8 @@
    "note": "",
    "cancelled": false,
    "highlights": [
-    "State & Metro Region Policy Discussion"
+    "State & Metro Region Policy Discussion",
+    "Future Vision Implementation"
    ],
    "highlights_more": 0
   },
@@ -618,7 +144,7 @@
   },
   {
    "id": "31c963a36419",
-   "title": "Bikeways and Walkways Committee",
+   "title": "Bikeways and Walkways Committee - Meeting Cancelled",
    "host": "City of Grants Pass",
    "source": "grants-pass",
    "area": "Grants Pass",
@@ -632,7 +158,7 @@
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=4414",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "4087803267c2",
@@ -650,7 +176,7 @@
    "url": "https://www.jacksonvilleor.us/Calendar.aspx?EID=3322",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "a091e5b720ad",
@@ -678,7 +204,7 @@
    "agenda_text": "Finance Committee Update \u00b7 Overview of Five-Year Revenue and Expenditure Assumptions, including Implications for Property Tax Revenues \u00b7 Mid-Year Updates & Summaries of Goals and Progress \u200b \u00b7 Discussion"
   },
   {
-   "id": "2a085eba3d06",
+   "id": "3aa16a96f21d",
    "title": "BCC Work Session",
    "host": "Washington County",
    "source": "washington-county",
@@ -686,7 +212,7 @@
    "county": "Washington",
    "tz": "PT",
    "category": "council",
-   "start": "2026-12-08T13:00:00-08:00",
+   "start": "2026-12-08T13:50:00-08:00",
    "end": null,
    "all_day": false,
    "location": "Charles D. Cameron Public Services Building, Work Session Room",
@@ -1396,7 +922,7 @@
    "all_day": false,
    "location": "City Hall, 29799 SW Town Center Loop E, Wilsonville",
    "url": "https://wilsonvilleor.portal.civicclerk.com/event/3542/overview",
-   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/3542/files/agenda/6272",
+   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/3542/files/agenda/6282",
    "note": "Amended Agenda",
    "cancelled": false,
    "highlights": [
@@ -1589,7 +1115,7 @@
    "all_day": false,
    "location": "1175 E. Main St, Ashland",
    "url": "https://ashlandor.portal.civicclerk.com/event/1244/overview",
-   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1244/files/agenda/3819",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1244/files/agenda/3830",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -2241,7 +1767,7 @@
     "Site Council Minutes"
    ],
    "highlights_more": 12,
-   "agenda_text": "Centennial Education Association (CEA) \u00b7 Oregon School Employee Association (OSEA) \u00b7 Site Council Minutes \u00b7 Consider Nomination of Metropolitan Policy Advisory Committee (MPAC) Members \u00b7 Financial Statements \u00b7 Class Size Analysis \u00b7 Student Count \u00b7 Human Resources \u00b7 Business/Operations \u00b7 Policy CBA - Qualifications and Duties of the Superintendent \u00b7 Policy CBG - Evaluation of the Superintendent \u00b7 Policy CEA - Educational Equity Advisory Committee \u00b7 Student Services \u00b7 OASC Conference Field Trip \u00b7 Approve Purchase of HVAC Equipment for Oliver Middle School and Parklane Elementary Projects- Paul Southerton, CFO & Director of Operations"
+   "agenda_text": "Centennial Education Association (CEA) \u00b7 Oregon School Employee Association (OSEA) \u00b7 Site Council Minutes \u00b7 Consider Nomination of Metropolitan Policy Advisory Committee (MPAC) Members \u00b7 Financial Statements \u00b7 Class Size Analysis \u00b7 Student Count \u00b7 Approve Employment of Licensed Staff Member (Added 12.8.26) \u00b7 Business/Operations \u00b7 Policy CBA - Qualifications and Duties of the Superintendent \u00b7 Policy CBG - Evaluation of the Superintendent \u00b7 Policy CEA - Educational Equity Advisory Committee \u00b7 Student Services \u00b7 OASC Conference Field Trip \u00b7 Approve Purchase of HVAC Equipment for Oliver Middle School and Parklane Elementary Projects- Paul Southerton, CFO & Director of Operations"
   },
   {
    "id": "683ed569670b",
@@ -2257,9 +1783,9 @@
    "all_day": false,
    "location": "695 Warner Parrott Rd, Oregon City",
    "url": "https://oregoncityor.portal.civicclerk.com/event/3599/overview",
-   "agenda_url": "",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3599/files/agenda/9480",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "102be800c29d",
@@ -2442,9 +1968,11 @@
    "all_day": false,
    "location": "930 Chemawa Road NE, Keizer",
    "url": "https://keizeror.portal.civicclerk.com/event/3592/overview",
-   "agenda_url": "",
+   "agenda_url": "https://keizeror.portal.civicclerk.com/event/3592/files/agenda/5957",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://keizeror.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5957,plainText=false)"
   },
   {
    "id": "a17d6cbb8ae0",
@@ -2500,9 +2028,16 @@
    "all_day": false,
    "location": "CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats",
    "url": "https://yachatsor.portal.civicclerk.com/event/1160/overview",
-   "agenda_url": "",
+   "agenda_url": "https://yachatsor.portal.civicclerk.com/event/1160/files/agenda/11198",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "URD conversation and scope of contract review",
+    "URD committee - confirm membership",
+    "Transient Lodging Tax (TLT) and Food & Beverage (F&B) collection review"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "URD conversation and scope of contract review \u00b7 URD committee - confirm membership \u00b7 Transient Lodging Tax (TLT) and Food & Beverage (F&B) collection review \u00b7 From Committee \u00b7 From Staff"
   },
   {
    "id": "7e27fe416a7a",
@@ -2536,9 +2071,17 @@
    "all_day": false,
    "location": "260 NW 2nd Street, Suite 120, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5567/overview",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5567/files/agenda/10029",
+   "note": "Crook County Local Public Safety Coordinating Council (LPSCC) will hold its regularly scheduled meeting, 10th day, December, 2026, beginning at 3:30 PM, Crook County Justice Center 260 NW 2nd Street, Crook County Sherriff\u2019s Office General Conference Room, Prineville, Oregon 97754. The principal subject(s) anticipated to be discussed are: Approve Minutes; HB3069 Public Safety Plan process update; Report out of community partner updates. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website https://crookcountyor.gov. For information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact Eric Blaine at Eric.Blaine@crookcountyor.gov or 541-416-3919. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Zoom: https://crookcountyor.zoom.us/j/91501593388?pwd=zuog53rAmL4NmYbYuDSQkhu5uy9I19.1&jst=1 Meeting ID: 915 0159 3388 Passcode: 862534",
+   "cancelled": false,
+   "highlights": [
+    "Call meeting to order, welcome Call meeting to order, welcome",
+    "HB3069 Public Safety Plan \u2013 process update",
+    "Community partner updates"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://crookcoor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10029,plainText=false)"
   },
   {
    "id": "b0b7e99e3b0f",
@@ -2584,7 +2127,7 @@
    "cancelled": true
   },
   {
-   "id": "f4d94796a2c5",
+   "id": "bf8e45e00ce4",
    "title": "Climate and Environment Policy Advisory Committee (CEPAC) Meeting",
    "host": "City of Ashland",
    "source": "ashland",
@@ -2596,10 +2139,17 @@
    "end": null,
    "all_day": false,
    "location": "51 Winburn Way, Ashland",
-   "url": "https://ashlandor.portal.civicclerk.com/event/1532/overview",
-   "agenda_url": "",
+   "url": "https://ashlandor.portal.civicclerk.com/event/1594/overview",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1594/files/agenda/3834",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "City Council Liaison, Staff Liaison, CEPAC Chair and Members",
+    "Recognition of Gary Shaff for his service to CEPAC and the original Climate Policy Commission",
+    "December 1 Council Meeting Report. Report on the annual CEAP update and the CEPAC presentation on gas powered lawn and garden equipment.\u2026"
+   ],
+   "highlights_more": 4,
+   "agenda_text": "City Council Liaison, Staff Liaison, CEPAC Chair and Members \u00b7 Recognition of Gary Shaff for his service to CEPAC and the original Climate Policy Commission \u00b7 December 1 Council Meeting Report. Report on the annual CEAP update and the CEPAC presentation on gas powered lawn and garden equipment.\u2026 \u00b7 Election of Chair and Vice Chair. Carried over from November 12. Staff to confirm eligibility and term rules before the vote \u00b7 2027 Annual Work Plan. Finalize the 2027 priorities and timelines drafted at the November 12 work planning session, including the gas\u2026 \u00b7 Housing Density Recommendation. Discussion of a possible recommendation to Council to allow triplexes and fourplexes in single family zones \u00b7 Committee Housekeeping. Work study session scheduling and use of the committee\u2019s annual budget"
   },
   {
    "id": "41d5cbff1ed8",
@@ -2993,6 +2543,24 @@
    ]
   },
   {
+   "id": "a47e0f57d065",
+   "title": "Board Workforce Negotiations Ad Hoc Committee",
+   "host": "Eugene School District 4J",
+   "source": "eugene-4j",
+   "area": "Eugene",
+   "county": "Lane",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-11T15:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Office, 200 North Monroe Street",
+   "url": "https://meetings.boardbook.org/Public/Organization/1549",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "f68712b7c3a0",
    "title": "Notice of Possible Quorum - Adult Holiday Party",
    "host": "City of Toledo",
@@ -3090,7 +2658,7 @@
   },
   {
    "id": "92fec9677433",
-   "title": "City Council Workshop",
+   "title": "City Council Workshop and Special Meeting in Executive Session",
    "host": "City of Grants Pass",
    "source": "grants-pass",
    "area": "Grants Pass",
@@ -3326,6 +2894,31 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. The council usually doesn't meet in August or on holidays.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "bc9ad43b1b18",
+   "title": "Regular Meeting with Executive Session",
+   "host": "Neah-Kah-Nie School District",
+   "source": "neah-kah-nie-sd",
+   "area": "Rockaway Beach",
+   "county": "Tillamook",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-14T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Neah-Kah-Nie District Office Board Room, 504 N. Third Ave.",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1560?meeting=781309",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "IV.A. Elizabeth Rocca, nominated by Garibaldi Grade School",
+    "V.C.1.a. Angela Lehr as National Honor Society advisor",
+    "V.C.2.a.1. Tracy Nuzum as Garibaldi Grade School Special Education Assistant"
+   ],
+   "highlights_more": 25,
+   "agenda_text": "IV.A. Elizabeth Rocca, nominated by Garibaldi Grade School \u00b7 V.C.1.a. Angela Lehr as National Honor Society advisor \u00b7 V.C.2.a.1. Tracy Nuzum as Garibaldi Grade School Special Education Assistant \u00b7 V.C.2.a.2. Nancy Maclise as Garibaldi Grade School General Education Assistant \u00b7 V.C.2.a.3. Chelsey Cole as Nehalem Elementary School Special Education Assistant \u00b7 V.C.2.a.4. Ann Calhoun as Neah-Kah-Nie Middle School Special Education Assistant \u00b7 VI.A.1. Public Input \u00b7 VI.A.2.a. Garibaldi Grade School Student Update, Ms. Nugent \u00b7 VI.B.1. November 2026 Enrollment Report \u00b7 VI.B.2. Neah-Kah-Nie Middle School November 2026 newsletter \u00b7 VI.B.3. Garibaldi Grade School December 2026 newsletter \u00b7 VI.B.4. Nehalem Elementary School December 2026 newsletter \u00b7 VI.B.5. Pirate Press 11-5-2026 \u00b7 VI.B.6. Pirate Press 11-13-2026 \u00b7 VI.B.7. Pirate Press 11-20-2026 \u00b7 VI.B.8. Pirate Press 11-24-2026 \u00b7 VII.A.1. CBG \u2013 Evaluation of the Superintendent \u00b7 VII.A.2. EBB \u2013 Integrated Pest Management \u00b7 VII.A.3. GBA \u2013 Equa"
   },
   {
    "id": "bb37a8c78e11",
@@ -3582,9 +3175,15 @@
    "all_day": false,
    "location": "Hanlon Commission Chambers, 1234 Linn Ave, Oregon City",
    "url": "https://oregoncityor.portal.civicclerk.com/event/3619/overview",
-   "agenda_url": "",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3619/files/agenda/9469",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Oregon City Housing Capacity Analysis (HCA) and Contextualized Housing Need (CHN)- Project Update",
+    "GLUA-26-010 / MAS-26-03 - Serres Farm PUD Master Plan Adjustment for Fence Height along Holcomb Boulevard",
+    "GLUA-26-020 / VAR-26-005: Rear yard porch major variance at 16388 Cattle Drive"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "d21202bdbd4f",
@@ -5309,9 +4908,14 @@
    "all_day": false,
    "location": "625 Center Street, Oregon City",
    "url": "https://oregoncityor.portal.civicclerk.com/event/3553/overview",
-   "agenda_url": "",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3553/files/agenda/9473",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Arts Commission Candidate Interviews and Selection",
+    "Railroad Ave. Mural Selection"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "97d80b44df41",
@@ -5780,6 +5384,24 @@
    "regular": true
   },
   {
+   "id": "887e2bb823ba",
+   "title": "Historic Review Board",
+   "host": "City of Oregon City",
+   "source": "oregon-city",
+   "area": "Oregon City",
+   "county": "Clackamas",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-22T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Hanlon Commission Chambers, 1234 Linn Ave, Oregon City",
+   "url": "https://oregoncityor.portal.civicclerk.com/event/3523/overview",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3523/files/agenda/9472",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "6b0f61c4c994",
    "title": "Board of Commissioners Work Session",
    "host": "Crook County",
@@ -6128,6 +5750,24 @@
    "cancelled": false
   },
   {
+   "id": "e8dbf1ddb74d",
+   "title": "CITY COUNCIL SPECIAL MEETING",
+   "host": "City of Bandon",
+   "source": "bandon",
+   "area": "Bandon",
+   "county": "Coos",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-28T15:00:00-08:00",
+   "end": "2026-12-28T17:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.bandon-or.gov/Calendar.aspx?EID=442",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "98ab5c76555d",
    "title": "City Council work session",
    "host": "City of Albany",
@@ -6347,7 +5987,7 @@
    "url": "https://wilsonvilleor.portal.civicclerk.com/event/3452/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "8569172e6cc5",
@@ -6386,6 +6026,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Work sessions, when scheduled, start at 6 p.m.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "f8fef8484b57",
+   "title": "Planning Commission Meeting (4th Monday)",
+   "host": "City of Oregon City",
+   "source": "oregon-city",
+   "area": "Oregon City",
+   "county": "Clackamas",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-28T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Hanlon Commission Chambers, 1234 Linn Ave, Oregon City",
+   "url": "https://oregoncityor.portal.civicclerk.com/event/3607/overview",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3607/files/agenda/9471",
+   "note": "",
+   "cancelled": true
   },
   {
    "id": "ad50414e252c",
@@ -6631,24 +6289,6 @@
    "cancelled": false
   },
   {
-   "id": "6b10d8b61a8b",
-   "title": "Talent Public Arts Committee Meeting",
-   "host": "City of Talent",
-   "source": "talent",
-   "area": "Talent",
-   "county": "Jackson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-04T17:00:00-08:00",
-   "end": "2027-01-04T18:30:00-08:00",
-   "all_day": false,
-   "location": "Community Center - Conference Room D (and Zoom), 104 East Main Street",
-   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1221",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "64500617565f",
    "title": "City Council Study Session - No Meeting Winter Break",
    "host": "City of Ashland",
@@ -6662,6 +6302,24 @@
    "all_day": false,
    "location": "Council Chambers, 1175 E Main Street",
    "url": "https://ashlandor.portal.civicclerk.com/event/1504/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "8bd1e6426abb",
+   "title": "Talent Public Arts Committee Meeting",
+   "host": "City of Talent",
+   "source": "talent",
+   "area": "Talent",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-04T17:30:00-08:00",
+   "end": "2027-01-04T19:00:00-08:00",
+   "all_day": false,
+   "location": "Community Center - Conference Room D (and Zoom), 104 East Main Street",
+   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1221",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -12986,24 +12644,6 @@
    "cancelled": false
   },
   {
-   "id": "5cc708118468",
-   "title": "Talent Public Arts Committee Meeting",
-   "host": "City of Talent",
-   "source": "talent",
-   "area": "Talent",
-   "county": "Jackson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-02-01T17:00:00-08:00",
-   "end": "2027-02-01T18:30:00-08:00",
-   "all_day": false,
-   "location": "Community Center - Conference Room D (and Zoom), 104 East Main Street",
-   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1222",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "0f7ce96530cf",
    "title": "City Council Study Session",
    "host": "City of Ashland",
@@ -13017,6 +12657,24 @@
    "all_day": false,
    "location": "Council Chambers, 1175 E Main Street",
    "url": "https://ashlandor.portal.civicclerk.com/event/1505/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "f92eea293ae6",
+   "title": "Talent Public Arts Committee Meeting",
+   "host": "City of Talent",
+   "source": "talent",
+   "area": "Talent",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-01T17:30:00-08:00",
+   "end": "2027-02-01T19:00:00-08:00",
+   "all_day": false,
+   "location": "Community Center - Conference Room D (and Zoom), 104 East Main Street",
+   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1222",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -14304,6 +13962,42 @@
    "all_day": false,
    "location": "930 Chemawa Road NE, City Council Chambers, Keizer",
    "url": "https://keizeror.portal.civicclerk.com/event/3544/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "6e071f5b79dd",
+   "title": "City Commission Goal Setting 2027.02.06",
+   "host": "City of Warrenton",
+   "source": "warrenton",
+   "area": "Warrenton",
+   "county": "Clatsop",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-06T09:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall, 225 S. Main, Warrenton",
+   "url": "https://warrentonor.portal.civicclerk.com/event/4223/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "53692319146e",
+   "title": "Citizenship Class (SOAR)",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-02-06T11:00:00-08:00",
+   "end": "2027-02-06T13:00:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f86",
    "agenda_url": "",
    "note": "",
    "cancelled": false

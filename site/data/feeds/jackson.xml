@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f92eea293ae6:new</id>
+    <title>New meeting: Talent Public Arts Committee Meeting (2027-02-01 17:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1222"/>
+    <summary>City of Talent · 2027-02-01 17:30 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8bd1e6426abb:new</id>
+    <title>New meeting: Talent Public Arts Committee Meeting (2027-01-04 17:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1221"/>
+    <summary>City of Talent · 2027-01-04 17:30 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bf8e45e00ce4:agenda</id>
+    <title>Agenda posted: Climate and Environment Policy Advisory Committee (CEPAC) Meeting (2026-12-10 17:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1594/files/agenda/3834"/>
+    <summary>City of Ashland · 2026-12-10 17:00 (PT) · 51 Winburn Way, Ashland · On the agenda: City Council Liaison, Staff Liaison, CEPAC Chair and Members; Recognition of Gary Shaff for his service to CEPAC and the original Climate Policy Commission; December 1 Council Meeting Report. Report on the annual CEAP update and the CEPAC presentation on gas powered lawn and garden equipment.…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4087803267c2:cancelled</id>
+    <title>Cancelled: Parks Committee Meeting (2026-12-08 13:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3322"/>
+    <summary>City of Jacksonville · 2026-12-08 13:00 (PT) · City Hall - Assembly Room, 206 N Fifth St</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:8c20ed6b8013:new</id>
     <title>New meeting: Trails Advisory Committee (2027-01-20 17:00)</title>
@@ -84,13 +112,6 @@
     <summary>City of Ashland · 2027-02-01 17:30 (PT) · Council Chambers, 1175 E Main Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:5cc708118468:new</id>
-    <title>New meeting: Talent Public Arts Committee Meeting (2027-02-01 17:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1222"/>
-    <summary>City of Talent · 2027-02-01 17:00 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:b0b7e99e3b0f:new</id>
     <title>New meeting: Housing &amp; Human Services Advisory Committee (2026-12-10 16:30)</title>
     <updated>2026-12-03T12:00:00Z</updated>
@@ -115,7 +136,7 @@
     <id>tag:civicsor.org,2026:1ba6e1df8ae9:agenda</id>
     <title>Agenda posted: Planning Commission Meeting (2026-12-08 19:00)</title>
     <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1244/files/agenda/3819"/>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1244/files/agenda/3830"/>
     <summary>City of Ashland · 2026-12-08 19:00 (PT) · 1175 E. Main St, Ashland · On the agenda: , Civic Center Council Chambers, 1175 E. Main Street; 1. Staff Announcements 2. Advisory Committee Liaison Reports; Note: To speak to an agenda item in person you must fill out a speaker request form at the meeting and will then be recognized by the Chair…</summary>
   </entry>
   <entry>
@@ -350,13 +371,6 @@
     <summary>City of Ashland · 2027-01-04 17:30 (PT) · Council Chambers, 1175 E Main Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:6b10d8b61a8b:new</id>
-    <title>New meeting: Talent Public Arts Committee Meeting (2027-01-04 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1221"/>
-    <summary>City of Talent · 2027-01-04 17:00 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:43f9f24a0765:new</id>
     <title>New meeting: Council Study Session (2026-12-21 18:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -413,11 +427,11 @@
     <summary>City of Central Point · 2026-12-10 18:00 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:f4d94796a2c5:new</id>
+    <id>tag:civicsor.org,2026:bf8e45e00ce4:new</id>
     <title>New meeting: Climate and Environment Policy Advisory Committee (CEPAC) Meeting (2026-12-10 17:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1532/overview"/>
-    <summary>City of Ashland · 2026-12-10 17:00 (PT) · 51 Winburn Way, Ashland</summary>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1594/overview"/>
+    <summary>City of Ashland · 2026-12-10 17:00 (PT) · 51 Winburn Way, Ashland · On the agenda: City Council Liaison, Staff Liaison, CEPAC Chair and Members; Recognition of Gary Shaff for his service to CEPAC and the original Climate Policy Commission; December 1 Council Meeting Report. Report on the annual CEAP update and the CEPAC presentation on gas powered lawn and garden equipment.…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1ba6e1df8ae9:new</id>
@@ -432,12 +446,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3210"/>
     <summary>City of Jacksonville · 2026-12-08 14:00 (PT) · City Hall - Assembly Room, 206 N Fifth St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fc9a1da840d7:new</id>
-    <title>New meeting: Talent Public Arts Committee Meeting (2026-12-07 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1220"/>
-    <summary>City of Talent · 2026-12-07 17:00 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
   </entry>
 </feed>

@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:302c2bd8c877:agenda</id>
+    <title>Agenda posted: Local Public Safety Coordinating Council (2026-12-10 15:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5567/files/agenda/10029"/>
+    <summary>Crook County · 2026-12-10 15:30 (PT) · 260 NW 2nd Street, Suite 120, Prineville · On the agenda: Call meeting to order, welcome Call meeting to order, welcome; HB3069 Public Safety Plan – process update; Community partner updates</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:1c1475e63e55:new</id>
     <title>New meeting: December 2026 Fair Board Meeting (2026-12-21 17:30)</title>
@@ -88,21 +95,7 @@
     <title>New meeting: Local Public Safety Coordinating Council (2026-12-10 15:30)</title>
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5567/overview"/>
-    <summary>Crook County · 2026-12-10 15:30 (PT) · 260 NW 2nd Street, Suite 120, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9dd0ef9b1f34:new</id>
-    <title>New meeting: Regular Meeting (2026-12-07 11:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5566/overview"/>
-    <summary>Crook County · 2026-12-07 11:00 (PT) · 375 NW Beaver Street, Suite 100, Prineville · On the agenda: Member Announcements; Staff Announcements; Best Care Updates</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9dd0ef9b1f34:agenda</id>
-    <title>Agenda posted: Regular Meeting (2026-12-07 11:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5566/files/agenda/9989"/>
-    <summary>Crook County · 2026-12-07 11:00 (PT) · 375 NW Beaver Street, Suite 100, Prineville · On the agenda: Member Announcements; Staff Announcements; Best Care Updates</summary>
+    <summary>Crook County · 2026-12-10 15:30 (PT) · 260 NW 2nd Street, Suite 120, Prineville · On the agenda: Call meeting to order, welcome Call meeting to order, welcome; HB3069 Public Safety Plan – process update; Community partner updates</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:7da4460cc6d0:new</id>

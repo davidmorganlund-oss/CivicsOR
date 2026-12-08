@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:31c963a36419:cancelled</id>
+    <title>Cancelled: Bikeways and Walkways Committee - Meeting Cancelled (2026-12-08 12:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4414"/>
+    <summary>City of Grants Pass · 2026-12-08 12:00 (PT) · Ridge Conference Room, 101 NW A Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:06fcfd3d9c9a:new</id>
     <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
@@ -176,7 +183,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:92fec9677433:new</id>
-    <title>New meeting: City Council Workshop (2026-12-14 11:45)</title>
+    <title>New meeting: City Council Workshop and Special Meeting in Executive Session (2026-12-14 11:45)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4996"/>
     <summary>City of Grants Pass · 2026-12-14 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
@@ -225,7 +232,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:31c963a36419:new</id>
-    <title>New meeting: Bikeways and Walkways Committee (2026-12-08 12:00)</title>
+    <title>New meeting: Bikeways and Walkways Committee - Meeting Cancelled (2026-12-08 12:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4414"/>
     <summary>City of Grants Pass · 2026-12-08 12:00 (PT) · Ridge Conference Room, 101 NW A Street</summary>

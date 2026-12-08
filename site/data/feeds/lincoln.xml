@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-07T16:31:21-08:00</updated>
+  <updated>2026-12-08T14:24:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:1aedd2502ec4:agenda</id>
+    <title>Agenda posted: Finance Committee Meeting (2026-12-10 14:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/1160/files/agenda/11198"/>
+    <summary>City of Yachats · 2026-12-10 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: URD conversation and scope of contract review; URD committee - confirm membership; Transient Lodging Tax (TLT) and Food &amp; Beverage (F&amp;B) collection review</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:f79f78b3ad42:new</id>
     <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
@@ -42,13 +49,6 @@
     <summary>City of Yachats · 2026-12-08 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: Attendance; Water Rate Study; Discussion re: November input from Hoteliers</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:66190d4055bb:agenda</id>
-    <title>Agenda posted: City Council Special Meeting (2026-12-07 10:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/2298/files/agenda/11193"/>
-    <summary>City of Yachats · 2026-12-07 10:00 (PT) · 441 Hwy 101 N., Yachats · On the agenda: Review the Estuary Walkway budget and value engineering</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:578cc9d33781:agenda</id>
     <title>Agenda posted: Planning Commission Meeting (2026-12-09 18:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
@@ -75,13 +75,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://toledoor.portal.civicclerk.com/event/1721/overview"/>
     <summary>City of Toledo · 2026-12-09 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo · On the agenda: Conditional Use Permit for a food production ​operation in the Commercial Zone (File #CU-1-26), for property located at 496 NE Hwy 20…; City Project Updates; Updates and Reports</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:66190d4055bb:new</id>
-    <title>New meeting: City Council Special Meeting (2026-12-07 10:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/2298/overview"/>
-    <summary>City of Yachats · 2026-12-07 10:00 (PT) · 441 Hwy 101 N., Yachats · On the agenda: Review the Estuary Walkway budget and value engineering</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c4bb34ecba36:agenda</id>
@@ -214,7 +207,7 @@
     <title>New meeting: Finance Committee Meeting (2026-12-10 14:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://yachatsor.portal.civicclerk.com/event/1160/overview"/>
-    <summary>City of Yachats · 2026-12-10 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats</summary>
+    <summary>City of Yachats · 2026-12-10 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: URD conversation and scope of contract review; URD committee - confirm membership; Transient Lodging Tax (TLT) and Food &amp; Beverage (F&amp;B) collection review</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1514ad50b386:new</id>
