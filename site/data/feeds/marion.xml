@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-06T11:16:17-08:00</updated>
+  <updated>2026-12-07T16:31:21-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:4bd0bae4d832:new</id>
+    <title>New meeting: Quorum Notice - City Council - Joint Rotary &amp; Keizer Chamber of Commerce Luncheon (2026-12-10 11:45)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3592/overview"/>
+    <summary>City of Keizer · 2026-12-10 11:45 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a8b4f22a370f:new</id>
     <title>New meeting: Community Diversity Engagement Committee Meeting (2027-02-04 18:00)</title>

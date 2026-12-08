@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:16:17-08:00",
+ "generated": "2026-12-07T16:31:21-08:00",
  "events": [
   {
    "id": "35fa252dc715",
@@ -646,7 +646,7 @@
    "start": "2026-12-08T13:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "City Hall - Confernece Room, 206 N Fifth St",
+   "location": "City Hall - Assembly Room, 206 N Fifth St",
    "url": "https://www.jacksonvilleor.us/Calendar.aspx?EID=3322",
    "agenda_url": "",
    "note": "",
@@ -707,7 +707,7 @@
    "start": "2026-12-08T14:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "City Hall - Conference Room, 206 N Fifth St",
+   "location": "City Hall - Assembly Room, 206 N Fifth St",
    "url": "https://www.jacksonvilleor.us/Calendar.aspx?EID=3210",
    "agenda_url": "",
    "note": "",
@@ -1117,6 +1117,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "125df65f3805",
+   "title": "December 8, 2026 Town Council Regular Agenda",
+   "host": "Town of Lakeview",
+   "source": "lakeview",
+   "area": "Lakeview",
+   "county": "Lake",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-08T17:30:00-08:00",
+   "end": "2026-12-08T21:00:00-08:00",
+   "all_day": false,
+   "location": "Town Hall, 525 N 1st Street",
+   "url": "https://townoflakeview.org/event/december-8-2026-town-council-regular-agenda/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "b0597f7c2c3f",
@@ -2411,6 +2429,64 @@
    "cancelled": false
   },
   {
+   "id": "4bd0bae4d832",
+   "title": "Quorum Notice - City Council - Joint Rotary & Keizer Chamber of Commerce Luncheon",
+   "host": "City of Keizer",
+   "source": "keizer",
+   "area": "Keizer",
+   "county": "Marion",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-10T11:45:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "930 Chemawa Road NE, Keizer",
+   "url": "https://keizeror.portal.civicclerk.com/event/3592/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "a17d6cbb8ae0",
+   "title": "Board Policy Committee",
+   "host": "Multnomah Education Service District",
+   "source": "multnomah-esd",
+   "area": "countywide",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-10T12:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Virtual Via Zoom",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1538?meeting=778955",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "DED-District Foundation This policy was established to authorize the creation and operation of the Multnomah Education Service District\u2026"
+   ],
+   "highlights_more": 0
+  },
+  {
+   "id": "cb4c74a53dd4",
+   "title": "Board Finance Committee",
+   "host": "Multnomah Education Service District",
+   "source": "multnomah-esd",
+   "area": "countywide",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-10T13:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Virtual Via Zoom",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1538?meeting=779021",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "1aedd2502ec4",
    "title": "Finance Committee Meeting",
    "host": "City of Yachats",
@@ -2852,6 +2928,24 @@
    "cancelled": false
   },
   {
+   "id": "935dd86f74a1",
+   "title": "Board Policy Review Committee",
+   "host": "Gresham-Barlow School District",
+   "source": "gresham-barlow-sd",
+   "area": "Gresham",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-11T08:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Large Conference Room, Public Safety and Schools Building, 1331 NW Eastman Parkway",
+   "url": "https://meetings.boardbook.org/Public/Agenda/3214?meeting=779262",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "e446112d28a2",
    "title": "Council Community Connection",
    "host": "City of Grants Pass",
@@ -3142,7 +3236,7 @@
   },
   {
    "id": "5ccb49935739",
-   "title": "City Council Workshop Immediately Following City Council Meeting",
+   "title": "Urban Renewal Agency Meeting Immediately Following City Council Meeting",
    "host": "City of Brookings",
    "source": "brookings",
    "area": "Brookings",
@@ -3191,9 +3285,9 @@
    "all_day": false,
    "location": "City Hall - Council Chambers",
    "url": "https://independenceor.portal.civicclerk.com/event/2250/overview",
-   "agenda_url": "",
+   "agenda_url": "https://independenceor.portal.civicclerk.com/event/2250/files/agenda/10806",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "9af97b115110",
@@ -3286,6 +3380,28 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "490ae2e1bff9",
+   "title": "December 14, 2026 Youth Advisory Commission Tour - Oregon City Municipal Elevator",
+   "host": "City of Oregon City",
+   "source": "oregon-city",
+   "area": "Oregon City",
+   "county": "Clackamas",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-14T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "300 7th Street, Oregon City",
+   "url": "https://oregoncityor.portal.civicclerk.com/event/3655/overview",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3655/files/agenda/9468",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Oregon City Municipal Elevator \u2014 Jayson Thornberg, Assistant Public Works Director"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "df7b746aa705",
@@ -3540,9 +3656,16 @@
    "all_day": false,
    "location": "625 Center Street, Oregon City",
    "url": "https://oregoncityor.portal.civicclerk.com/event/3647/overview",
-   "agenda_url": "",
+   "agenda_url": "https://oregoncityor.portal.civicclerk.com/event/3647/files/agenda/9465",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Oregon City Housing Study-Christina Robertson-Gardiner, Senior Planner",
+    "Youth Opening on the Enhancement Grant Committee \u2014 Kori Spaulding, Executive Assistant to the City Manager",
+    "2027 City Day at the Capitol"
+   ],
+   "highlights_more": 6,
+   "agenda_text": "Oregon City Housing Study-Christina Robertson-Gardiner, Senior Planner \u00b7 Youth Opening on the Enhancement Grant Committee \u2014 Kori Spaulding, Executive Assistant to the City Manager \u00b7 2027 City Day at the Capitol \u00b7 2027 YAC Special Meeting & Pre-Legislative Training Availability \u00b7 Environment Work Group \u00b7 Civic Leadership and Engagement Work Group \u00b7 Youth Wellness Work Group \u00b7 December Staff Report \u00b7 \u200bCommunications from Mayor McGriff"
   },
   {
    "id": "784473a92c7d",
@@ -4465,24 +4588,6 @@
    "cancelled": false
   },
   {
-   "id": "fb435596893b",
-   "title": "Urban Renewal Agency Meeting",
-   "host": "City of Toledo",
-   "source": "toledo",
-   "area": "Toledo",
-   "county": "Lincoln",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-16T17:45:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "206 N Main Street, PO Box 220, Toledo",
-   "url": "https://toledoor.portal.civicclerk.com/event/2720/overview",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "a6f1f423ac2d",
    "title": "City Council business meeting",
    "host": "City of Bend",
@@ -4683,7 +4788,7 @@
    "url": "https://www.madras.gov/Calendar.aspx?EID=836",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "c08c0f1f484d",
@@ -5000,7 +5105,7 @@
    "url": "https://www.madras.gov/Calendar.aspx?EID=650",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "ed83d78ac12d",
@@ -5227,6 +5332,24 @@
    "cancelled": true
   },
   {
+   "id": "8a58c94338ee",
+   "title": "Urban Forestry Committee Meeting",
+   "host": "City of Talent",
+   "source": "talent",
+   "area": "Talent",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-17T18:30:00-08:00",
+   "end": "2026-12-17T19:30:00-08:00",
+   "all_day": false,
+   "location": "Community Center - Conference Room D and Zoom, 104 East Main Street",
+   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1480",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "f97bf3e4583d",
    "title": "Citizenship Class",
    "host": "Washington County Cooperative Library Services",
@@ -5280,6 +5403,30 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "1c1475e63e55",
+   "title": "December 2026 Fair Board Meeting",
+   "host": "Crook County",
+   "source": "crook-county",
+   "area": "countywide",
+   "county": "Crook",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-21T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "1280 S. Main St., Prineville",
+   "url": "https://crookcoor.portal.civicclerk.com/event/5576/overview",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5576/files/agenda/10027",
+   "note": "Public Notice Crook County Fair Board Regular Meeting Crook County Fair Board will hold its scheduled Regular Meeting on Monday, December 21, 2026, beginning at 5:30 PM, at the Fairgrounds Board Room, located at 1280 S. Main St., Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Consent Agenda: Approve Minutes from November 16, 2026 Meeting. Discussion Items: Fair Parking Discussion, Fairgrounds Leadership Transition, State of Oregon Horse Racing Grant Update. Scheduled Appearances: Will Van Vactor- County Manager. Executive Session: None scheduled. Additional items may be discussed that arise too late to be included as part of this notice. For the complete agenda and scheduled times, please see the website https://www.crookcountyfairgrounds.com. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Fairgrounds Office at 541-447-6575, or Eric Blaine, County Counsel at Eric.Blaine@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Zoom: https://crookcountyor.zoom.us/j/96445546585?pwd=YasskpV8ADpGbuuzSJJoqsO7xCzyHY.1 Meeting ID: 964 4554 6585 Passcode: 025224",
+   "cancelled": false,
+   "highlights": [
+    "Fair Parking Discussion",
+    "Fairgrounds Leadership Transition- Will Van Vector",
+    "State of Oregon Horse Racing Grant Update- Larry Blanton"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "43f9f24a0765",
@@ -5815,24 +5962,6 @@
    "agenda_url": "https://toledoor.portal.civicclerk.com/event/133/files/agenda/4667",
    "note": "",
    "cancelled": true
-  },
-  {
-   "id": "ca555a20d271",
-   "title": "Urban Forestry Committee Meeting",
-   "host": "City of Talent",
-   "source": "talent",
-   "area": "Talent",
-   "county": "Jackson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-23T18:30:00-08:00",
-   "end": "2026-12-23T19:30:00-08:00",
-   "all_day": false,
-   "location": "Community Center - Conference Room D and Zoom, 104 East Main Street",
-   "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1480",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "cf165ca68d9e",
@@ -7690,7 +7819,7 @@
    "url": "https://www.madras.gov/Calendar.aspx?EID=738",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "85ffabfce00f",
@@ -10779,6 +10908,24 @@
    "cancelled": false
   },
   {
+   "id": "8c20ed6b8013",
+   "title": "Trails Advisory Committee",
+   "host": "City of Ashland",
+   "source": "ashland",
+   "area": "Ashland",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-20T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "1195 E Main Street, Ashland",
+   "url": "https://ashlandor.portal.civicclerk.com/event/1587/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "8dae3d269524",
    "title": "Arts, Culture, and Heritage Commission",
    "host": "City of Wilsonville",
@@ -12436,8 +12583,8 @@
    "cancelled": false
   },
   {
-   "id": "02dc2454451b",
-   "title": "City Council Work Session",
+   "id": "6567206aaddc",
+   "title": "Urban Renewal Agency Meeting",
    "host": "City of Toledo",
    "source": "toledo",
    "area": "Toledo",
@@ -12447,8 +12594,8 @@
    "start": "2027-01-27T18:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "City Council Chambers, 206 N Main Street, Toledo",
-   "url": "https://toledoor.portal.civicclerk.com/event/134/overview",
+   "location": "206 N Main Street, PO Box 220, Toledo",
+   "url": "https://toledoor.portal.civicclerk.com/event/2720/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -13831,6 +13978,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "f79f78b3ad42",
+   "title": "City Council Meeting",
+   "host": "City of Toledo",
+   "source": "toledo",
+   "area": "Toledo",
+   "county": "Lincoln",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-03T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Council Chambers, 206 N Main Street, Toledo",
+   "url": "https://toledoor.portal.civicclerk.com/event/22/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "3c49781abe28",

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-06T11:16:17-08:00</updated>
+  <updated>2026-12-07T16:31:21-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f79f78b3ad42:new</id>
+    <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/22/overview"/>
+    <summary>City of Toledo · 2027-02-03 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6567206aaddc:new</id>
+    <title>New meeting: Urban Renewal Agency Meeting (2027-01-27 18:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/2720/overview"/>
+    <summary>City of Toledo · 2027-01-27 18:00 (PT) · 206 N Main Street, PO Box 220, Toledo</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:b1ad7968ccd3:new</id>
     <title>New meeting: Planning Commission Work Session (2027-02-04 14:00)</title>
@@ -42,13 +56,6 @@
     <summary>City of Toledo · 2026-12-09 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo · On the agenda: Conditional Use Permit for a food production ​operation in the Commercial Zone (File #CU-1-26), for property located at 496 NE Hwy 20…; City Project Updates; Updates and Reports</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:fb435596893b:new</id>
-    <title>New meeting: Urban Renewal Agency Meeting (2026-12-16 17:45)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/2720/overview"/>
-    <summary>City of Toledo · 2026-12-16 17:45 (PT) · 206 N Main Street, PO Box 220, Toledo</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:f68712b7c3a0:new</id>
     <title>New meeting: Notice of Possible Quorum - Adult Holiday Party (2026-12-11 18:00)</title>
     <updated>2026-12-01T12:00:00Z</updated>
@@ -75,13 +82,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://yachatsor.portal.civicclerk.com/event/2298/overview"/>
     <summary>City of Yachats · 2026-12-07 10:00 (PT) · 441 Hwy 101 N., Yachats · On the agenda: Review the Estuary Walkway budget and value engineering</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:02dc2454451b:new</id>
-    <title>New meeting: City Council Work Session (2027-01-27 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/134/overview"/>
-    <summary>City of Toledo · 2027-01-27 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c4bb34ecba36:agenda</id>

@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-06T11:16:17-08:00</updated>
+  <updated>2026-12-07T16:31:21-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f90ecf160f00:agenda</id>
+    <title>Agenda posted: Youth Advisory Commission (2026-12-14 19:15)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3647/files/agenda/9465"/>
+    <summary>City of Oregon City · 2026-12-14 19:15 (PT) · 625 Center Street, Oregon City · On the agenda: Oregon City Housing Study-Christina Robertson-Gardiner, Senior Planner; Youth Opening on the Enhancement Grant Committee — Kori Spaulding, Executive Assistant to the City Manager; 2027 City Day at the Capitol</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:490ae2e1bff9:new</id>
+    <title>New meeting: December 14, 2026 Youth Advisory Commission Tour - Oregon City Municipal Elevator (2026-12-14 18:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3655/overview"/>
+    <summary>City of Oregon City · 2026-12-14 18:00 (PT) · 300 7th Street, Oregon City · On the agenda: Oregon City Municipal Elevator — Jayson Thornberg, Assistant Public Works Director</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:490ae2e1bff9:agenda</id>
+    <title>Agenda posted: December 14, 2026 Youth Advisory Commission Tour - Oregon City Municipal Elevator (2026-12-14 18:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3655/files/agenda/9468"/>
+    <summary>City of Oregon City · 2026-12-14 18:00 (PT) · 300 7th Street, Oregon City · On the agenda: Oregon City Municipal Elevator — Jayson Thornberg, Assistant Public Works Director</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:0315f17bc5d0:new</id>
     <title>New meeting: City Commission Regular Meeting (first Wednesdays) (2027-02-03 19:00)</title>

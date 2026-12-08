@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-06T11:16:17-08:00</updated>
+  <updated>2026-12-07T16:31:21-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:8c20ed6b8013:new</id>
+    <title>New meeting: Trails Advisory Committee (2027-01-20 17:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1587/overview"/>
+    <summary>City of Ashland · 2027-01-20 17:00 (PT) · 1195 E Main Street, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8a58c94338ee:new</id>
+    <title>New meeting: Urban Forestry Committee Meeting (2026-12-17 18:30)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1480"/>
+    <summary>City of Talent · 2026-12-17 18:30 (PT) · Community Center - Conference Room D and Zoom, 104 East Main Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:3f70410adb13:new</id>
     <title>New meeting: Social Equity and Racial Justice Advisory Committee Meeting (2027-02-04 16:30)</title>
@@ -116,7 +130,7 @@
     <title>New meeting: Parks Committee Meeting (2026-12-08 13:00)</title>
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3322"/>
-    <summary>City of Jacksonville · 2026-12-08 13:00 (PT) · City Hall - Confernece Room, 206 N Fifth St</summary>
+    <summary>City of Jacksonville · 2026-12-08 13:00 (PT) · City Hall - Assembly Room, 206 N Fifth St</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:aa9d22d5bdec:new</id>
@@ -343,13 +357,6 @@
     <summary>City of Talent · 2027-01-04 17:00 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:ca555a20d271:new</id>
-    <title>New meeting: Urban Forestry Committee Meeting (2026-12-23 18:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1480"/>
-    <summary>City of Talent · 2026-12-23 18:30 (PT) · Community Center - Conference Room D and Zoom, 104 East Main Street</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:43f9f24a0765:new</id>
     <title>New meeting: Council Study Session (2026-12-21 18:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -424,7 +431,7 @@
     <title>New meeting: Cemetery Committee Meeting (2026-12-08 14:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3210"/>
-    <summary>City of Jacksonville · 2026-12-08 14:00 (PT) · City Hall - Conference Room, 206 N Fifth St</summary>
+    <summary>City of Jacksonville · 2026-12-08 14:00 (PT) · City Hall - Assembly Room, 206 N Fifth St</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:fc9a1da840d7:new</id>
