@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-08T14:24:16-08:00</updated>
+  <updated>2026-12-09T17:30:47-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:42e5f88148a1:new</id>
@@ -12,13 +12,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=442"/>
     <summary>City of Millersburg · 2027-02-02 18:00 (PT) · 4222 NE Old Salem Road</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4b786db1c443:new</id>
-    <title>New meeting: City Council Executive Session Meeting (2026-12-08 17:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=1294"/>
-    <summary>City of Millersburg · 2026-12-08 17:00 (PT) · City Hall, 4222 NE Old Salem Road</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:75d0b75fdf46:new</id>
@@ -40,27 +33,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://sweethomeor.portal.civicclerk.com/event/2373/overview"/>
     <summary>City of Sweet Home · 2026-12-15 16:00 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2d549f0d2c2c:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-08 18:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/40/files/agenda/5389"/>
-    <summary>City of Sweet Home · 2026-12-08 18:30 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:503da0ea8d99:new</id>
-    <title>New meeting: City Council Swearing-in (2026-12-08 17:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/2423/overview"/>
-    <summary>City of Sweet Home · 2026-12-08 17:30 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:503da0ea8d99:agenda</id>
-    <title>Agenda posted: City Council Swearing-in (2026-12-08 17:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/2423/files/agenda/5388"/>
-    <summary>City of Sweet Home · 2026-12-08 17:30 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:64b21e4e469f:new</id>
@@ -173,19 +145,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://sweethomeor.portal.civicclerk.com/event/1223/overview"/>
     <summary>City of Sweet Home · 2026-12-10 16:30 (PT) · 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2d549f0d2c2c:new</id>
-    <title>New meeting: City Council Meeting (2026-12-08 18:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/40/overview"/>
-    <summary>City of Sweet Home · 2026-12-08 18:30 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:870df1f611f4:new</id>
-    <title>New meeting: City Council Public Hearing &amp; Regular Meeting (2026-12-08 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=341"/>
-    <summary>City of Millersburg · 2026-12-08 18:00 (PT) · City Hall, 4222 NE Old Salem Road</summary>
   </entry>
 </feed>

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-08T14:24:16-08:00</updated>
+  <updated>2026-12-09T17:30:47-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:8031b269aacf:new</id>
+    <title>New meeting: City Council Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://www.cityofprineville.com/Calendar.aspx?EID=431"/>
+    <summary>City of Prineville · 2027-01-04 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9ab414a754e2:cancelled</id>
+    <title>Cancelled: City Council Meeting (2026-12-22 18:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://www.cityofprineville.com/Calendar.aspx?EID=382"/>
+    <summary>City of Prineville · 2026-12-22 18:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:302c2bd8c877:agenda</id>
     <title>Agenda posted: Local Public Safety Coordinating Council (2026-12-10 15:30)</title>
@@ -18,14 +32,14 @@
     <title>New meeting: December 2026 Fair Board Meeting (2026-12-21 17:30)</title>
     <updated>2026-12-07T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5576/overview"/>
-    <summary>Crook County · 2026-12-21 17:30 (PT) · 1280 S. Main St., Prineville · On the agenda: Fair Parking Discussion; Fairgrounds Leadership Transition- Will Van Vector; State of Oregon Horse Racing Grant Update- Larry Blanton</summary>
+    <summary>Crook County · 2026-12-21 17:30 (PT) · 1280 S. Main St., Prineville · On the agenda: Fair Applicant Discussion; Fairgrounds Leadership Transition- Will Van Vector; State of Oregon Horse Racing Grant Update- Larry Blanton</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1c1475e63e55:agenda</id>
     <title>Agenda posted: December 2026 Fair Board Meeting (2026-12-21 17:30)</title>
     <updated>2026-12-07T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5576/files/agenda/10027"/>
-    <summary>Crook County · 2026-12-21 17:30 (PT) · 1280 S. Main St., Prineville · On the agenda: Fair Parking Discussion; Fairgrounds Leadership Transition- Will Van Vector; State of Oregon Horse Racing Grant Update- Larry Blanton</summary>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5576/files/agenda/10035"/>
+    <summary>Crook County · 2026-12-21 17:30 (PT) · 1280 S. Main St., Prineville · On the agenda: Fair Applicant Discussion; Fairgrounds Leadership Transition- Will Van Vector; State of Oregon Horse Racing Grant Update- Larry Blanton</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:242d175a5a23:new</id>
@@ -124,13 +138,6 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5559/files/agenda/9965"/>
     <summary>Crook County · 2026-12-09 13:00 (PT) · 510 SE Lynn Blvd, COCC Crook County Open Campus Building, Prineville · On the agenda: Agency updates (FS, BLM, OSP, ODFW) 45 min Wildfire, grazing, admin, recreation, timber harvest activity, etc; Discussion and possible recommendations to County Commission for Filling Committee member vacancies with terms to start Jan. 1, 2027 45 min</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a091e5b720ad:agenda</id>
-    <title>Agenda posted: Board of Commissioners Special Meeting (2026-12-08 13:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5549/files/agenda/9969"/>
-    <summary>Crook County · 2026-12-08 13:00 (PT) · 260 NW 2nd Street, Room 120, Prineville · On the agenda: Finance Committee Update; Overview of Five-Year Revenue and Expenditure Assumptions, including Implications for Property Tax Revenues; Mid-Year Updates &amp; Summaries of Goals and Progress ​</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:ed0e1080d6c1:new</id>
@@ -236,19 +243,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/4502/overview"/>
     <summary>Crook County · 2026-12-09 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Crook County Foundation – General Operating Support Request; Treasurer's Report November 2026; Public Records Request Module – Implementation Update</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7721dc143077:new</id>
-    <title>New meeting: City Council Meeting (2026-12-08 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityofprineville.com/Calendar.aspx?EID=376"/>
-    <summary>City of Prineville · 2026-12-08 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a091e5b720ad:new</id>
-    <title>New meeting: Board of Commissioners Special Meeting (2026-12-08 13:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5549/overview"/>
-    <summary>Crook County · 2026-12-08 13:00 (PT) · 260 NW 2nd Street, Room 120, Prineville · On the agenda: Finance Committee Update; Overview of Five-Year Revenue and Expenditure Assumptions, including Implications for Property Tax Revenues; Mid-Year Updates &amp; Summaries of Goals and Progress ​</summary>
   </entry>
 </feed>

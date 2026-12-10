@@ -3,26 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Crook County
 BEGIN:VEVENT
-UID:a091e5b720ad@civicsor
-DTSTAMP:20261208T222416Z
-DTSTART:20261208T210000Z
-DTEND:20261208T220000Z
-SUMMARY:Board of Commissioners Special Meeting (Crook County)
-LOCATION:260 NW 2nd Street\, Room 120\, Prineville
-URL:https://crookcoor.portal.civicclerk.com/event/5549/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:7721dc143077@civicsor
-DTSTAMP:20261208T222416Z
-DTSTART:20261209T020000Z
-DTEND:20261209T040000Z
-SUMMARY:City Council Meeting (City of Prineville)
-LOCATION:
-URL:https://www.cityofprineville.com/Calendar.aspx?EID=376
-END:VEVENT
-BEGIN:VEVENT
 UID:64a79496e1b5@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261209T170000Z
 DTEND:20261209T180000Z
 SUMMARY:Board of Commissioners Work Session (Crook County)
@@ -31,7 +13,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/4502/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:43cc909595c8@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261209T210000Z
 DTEND:20261209T220000Z
 SUMMARY:Natural Resources Advisory Committee Meeting (Crook County)
@@ -41,7 +23,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5559/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9f50a46a0ce4@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261210T000000Z
 DTEND:20261210T010000Z
 SUMMARY:Planning Commission Regular Meeting (Crook County)
@@ -50,7 +32,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5516/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:302c2bd8c877@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261210T233000Z
 DTEND:20261211T003000Z
 SUMMARY:Local Public Safety Coordinating Council (Crook County)
@@ -59,7 +41,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5567/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:daec7f4eb7c6@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261215T180000Z
 DTEND:20261215T190000Z
 SUMMARY:Public Advisory Committee - Preserving Our Community Character (Cro
@@ -69,7 +51,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5562/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ed0e1080d6c1@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261215T210000Z
 DTEND:20261215T220000Z
 SUMMARY:Board of Commissioners Special Meeting (Crook County)
@@ -78,7 +60,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5565/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:950974cf95b6@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
 SUMMARY:Board of Commissioners Regular Session Meeting (Crook County)
@@ -87,7 +69,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/4499/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fc0e4711b7e9@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261216T210000Z
 DTEND:20261216T220000Z
 SUMMARY:Public Advisory Committee - Protecting Our Natural Heritage (Crook 
@@ -97,7 +79,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5560/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6b8ac7d81756@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261217T210000Z
 DTEND:20261217T220000Z
 SUMMARY:Public Advisory Committee - Balancing Working Lands and Energy (Cro
@@ -107,7 +89,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5561/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1c1475e63e55@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261222T013000Z
 DTEND:20261222T023000Z
 SUMMARY:December 2026 Fair Board Meeting (Crook County)
@@ -116,16 +98,17 @@ URL:https://crookcoor.portal.civicclerk.com/event/5576/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab414a754e2@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261223T020000Z
 DTEND:20261223T040000Z
-SUMMARY:City Council Meeting (City of Prineville)
+SUMMARY:CANCELLED: City Council Meeting (City of Prineville)
 LOCATION:
 URL:https://www.cityofprineville.com/Calendar.aspx?EID=382
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:6b0f61c4c994@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261223T170000Z
 DTEND:20261223T180000Z
 SUMMARY:Board of Commissioners Work Session (Crook County)
@@ -134,7 +117,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/4503/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fe6c3a6c7f0d@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261224T000000Z
 DTEND:20261224T010000Z
 SUMMARY:CANCELLED: Planning Commission Regular Meeting (Crook County)
@@ -143,8 +126,17 @@ URL:https://crookcoor.portal.civicclerk.com/event/5517/overview
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:8031b269aacf@civicsor
+DTSTAMP:20261210T013047Z
+DTSTART:20270105T020000Z
+DTEND:20270105T021500Z
+SUMMARY:City Council Meeting (City of Prineville)
+LOCATION:
+URL:https://www.cityofprineville.com/Calendar.aspx?EID=431
+END:VEVENT
+BEGIN:VEVENT
 UID:93c9fc9bac23@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270106T170000Z
 DTEND:20270106T180000Z
 SUMMARY:Board of Commissioners Regular Session Meeting (Crook County)
@@ -153,7 +145,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5555/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8ee7874222d8@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270107T180000Z
 DTEND:20270107T190000Z
 SUMMARY:Board of Commissioners Special Meeting (Crook County)
@@ -162,7 +154,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5568/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4edd4786a252@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270112T220000Z
 DTEND:20270112T230000Z
 SUMMARY:Board of Commissioners Special Meeting (Crook County)
@@ -171,7 +163,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5569/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0d88d19361dd@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270113T170000Z
 DTEND:20270113T180000Z
 SUMMARY:Board of Commissioners Work Session (Crook County)
@@ -180,7 +172,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5557/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1122d427704a@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270114T220000Z
 DTEND:20270114T230000Z
 SUMMARY:Board of Commissioners Special Meeting (Crook County)
@@ -189,7 +181,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5570/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:129dea94af83@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270119T230000Z
 DTEND:20270120T000000Z
 SUMMARY:Board of Commissioners Special Meeting (Crook County)
@@ -198,7 +190,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5571/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b1f1b624cf30@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270120T170000Z
 DTEND:20270120T180000Z
 SUMMARY:Board of Commissioners Regular Session Meeting (Crook County)
@@ -207,7 +199,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5556/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:7da4460cc6d0@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270127T170000Z
 DTEND:20270127T180000Z
 SUMMARY:Board of Commissioners Work Session (Crook County)
@@ -216,7 +208,7 @@ URL:https://crookcoor.portal.civicclerk.com/event/5558/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:242d175a5a23@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270202T220000Z
 DTEND:20270202T230000Z
 SUMMARY:Board of Commissioners Special Meeting (Crook County)

@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-08T14:24:16-08:00</updated>
+  <updated>2026-12-09T17:30:47-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:1aedd2502ec4:agenda</id>
@@ -40,13 +40,6 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=927"/>
     <summary>Lincoln County · 2027-02-03 10:00 (PT) · In the Board of Commissioners' chambers on the first floor of the Lincoln County Courthouse., Lincoln County Courthouse, 225 W Olive Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1514ad50b386:agenda</id>
-    <title>Agenda posted: Public Works and Streets Committee Meeting (2026-12-08 14:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/1220/files/agenda/11191"/>
-    <summary>City of Yachats · 2026-12-08 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: Attendance; Water Rate Study; Discussion re: November input from Hoteliers</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:578cc9d33781:agenda</id>
@@ -208,12 +201,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://yachatsor.portal.civicclerk.com/event/1160/overview"/>
     <summary>City of Yachats · 2026-12-10 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: URD conversation and scope of contract review; URD committee - confirm membership; Transient Lodging Tax (TLT) and Food &amp; Beverage (F&amp;B) collection review</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1514ad50b386:new</id>
-    <title>New meeting: Public Works and Streets Committee Meeting (2026-12-08 14:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/1220/overview"/>
-    <summary>City of Yachats · 2026-12-08 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats · On the agenda: Attendance; Water Rate Study; Discussion re: November input from Hoteliers</summary>
   </entry>
 </feed>

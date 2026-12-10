@@ -2,14 +2,4 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Lake County
-BEGIN:VEVENT
-UID:125df65f3805@civicsor
-DTSTAMP:20261208T222416Z
-DTSTART:20261209T013000Z
-DTEND:20261209T050000Z
-SUMMARY:December 8\, 2026 Town Council Regular Agenda (Town of Lakeview)
-LOCATION:Town Hall\, 525 N 1st Street
-URL:https://townoflakeview.org/event/december-8-2026-town-council-regular-a
- genda/
-END:VEVENT
 END:VCALENDAR

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-08T14:24:16-08:00</updated>
+  <updated>2026-12-09T17:30:47-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:1d84892b274e:agenda</id>
+    <title>Agenda posted: Parks Advisory Board Meeting (2026-12-14 16:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/1162/files/agenda/6448"/>
+    <summary>City of Warrenton · 2026-12-14 16:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Carruther's Sand Volleyball Court; Election of Parks Advisory Board Chairperson; Quincy &amp; Bessie Robinson Community Park Sign Update</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1a59f65fb48d:new</id>
+    <title>New meeting: City Commission 2026.12.14 (2026-12-14 10:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/6228/overview"/>
+    <summary>City of Warrenton · 2026-12-14 10:00 (PT) · 225 S. Main, Warrenton</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:6e071f5b79dd:new</id>
     <title>New meeting: City Commission Goal Setting 2027.02.06 (2027-02-06 09:00)</title>
@@ -47,13 +61,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=478"/>
     <summary>Clatsop County · 2027-02-02 17:00 (PT) · Fairgrounds &amp; Expo Center</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d63b42378560:agenda</id>
-    <title>Agenda posted: City Commission Meeting (2026-12-08 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/17/files/agenda/6389"/>
-    <summary>City of Warrenton · 2026-12-08 18:00 (PT) · City Hall, 225 S. Main, Warrenton · On the agenda: RZ-2026-02 Myers Rezone - Ordinance Number 1307; RZ-2026-03 McGrath Rezone - Ordinance Number 1308; RZ-2026-04 Ben Thomas Holdings Rezone - Ordinance Number 1309</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:bfa19524e4b9:cancelled</id>
@@ -256,7 +263,7 @@
     <title>New meeting: Parks Advisory Board Meeting (2026-12-14 16:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/1162/overview"/>
-    <summary>City of Warrenton · 2026-12-14 16:00 (PT) · 225 S Main Ave, Warrenton</summary>
+    <summary>City of Warrenton · 2026-12-14 16:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Carruther's Sand Volleyball Court; Election of Parks Advisory Board Chairperson; Quincy &amp; Bessie Robinson Community Park Sign Update</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:bfa19524e4b9:new</id>
@@ -299,19 +306,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1279"/>
     <summary>City of Seaside · 2026-12-09 10:00 (PT) · Ocean Cafe at Best Western Plus Ocean View, 414 North Prom</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d63b42378560:new</id>
-    <title>New meeting: City Commission Meeting (2026-12-08 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/17/overview"/>
-    <summary>City of Warrenton · 2026-12-08 18:00 (PT) · City Hall, 225 S. Main, Warrenton · On the agenda: RZ-2026-02 Myers Rezone - Ordinance Number 1307; RZ-2026-03 McGrath Rezone - Ordinance Number 1308; RZ-2026-04 Ben Thomas Holdings Rezone - Ordinance Number 1309</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b2e0ea790f77:new</id>
-    <title>New meeting: Planning Commission Meeting (2026-12-08 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=285"/>
-    <summary>Clatsop County · 2026-12-08 10:00 (PT) · Judge Guy Boyington Building, 857 Commercial Street</summary>
   </entry>
 </feed>

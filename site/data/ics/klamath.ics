@@ -3,27 +3,18 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Klamath County
 BEGIN:VEVENT
-UID:2880f7541ff6@civicsor
-DTSTAMP:20261208T222416Z
-DTSTART:20261209T013000Z
-DTEND:20261209T023000Z
-SUMMARY:Special Meeting-Work Session of the KFCS Board of Education (Klamat
- h Falls City Schools)
+UID:3e3da31f6dd3@civicsor
+DTSTAMP:20261210T013047Z
+DTSTART:20261215T020000Z
+DTEND:20261215T030000Z
+SUMMARY:Regular Monthly Meeting of the KFCS Board of Education (Klamath Fal
+ ls City Schools)
 LOCATION:Lucile O'Neill Education Center Boardroom\, 1336 Avalon Street
-URL:https://meetings.boardbook.org/Public/Agenda/1567?meeting=779909
-END:VEVENT
-BEGIN:VEVENT
-UID:7e896a7d77bb@civicsor
-DTSTAMP:20261208T222416Z
-DTSTART:20261209T020000Z
-DTEND:20261209T033000Z
-SUMMARY:Planning Commission Work Session (City of Klamath Falls)
-LOCATION:County Government Building\, 305 Main St.
-URL:https://www.klamathfalls.city/Calendar.aspx?EID=888
+URL:https://meetings.boardbook.org/Public/Agenda/1567?meeting=751294
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcccfcd56c1@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20261222T030000Z
 DTEND:20261222T050000Z
 SUMMARY:City Council Meeting (City of Klamath Falls)
@@ -32,7 +23,7 @@ URL:https://www.klamathfalls.city/Calendar.aspx?EID=864
 END:VEVENT
 BEGIN:VEVENT
 UID:e895671cb0d6@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270105T030000Z
 DTEND:20270105T050000Z
 SUMMARY:City Council Meeting (City of Klamath Falls)
@@ -41,7 +32,7 @@ URL:https://www.klamathfalls.city/Calendar.aspx?EID=841
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea62696f6dd@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270120T030000Z
 DTEND:20270120T050000Z
 SUMMARY:City Council Meeting (City of Klamath Falls)
@@ -50,7 +41,7 @@ URL:https://www.klamathfalls.city/Calendar.aspx?EID=865
 END:VEVENT
 BEGIN:VEVENT
 UID:1c788a820874@civicsor
-DTSTAMP:20261208T222416Z
+DTSTAMP:20261210T013047Z
 DTSTART:20270202T030000Z
 DTEND:20270202T050000Z
 SUMMARY:City Council Meeting (City of Klamath Falls)
