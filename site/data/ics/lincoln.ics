@@ -3,17 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Lincoln County
 BEGIN:VEVENT
-UID:578cc9d33781@civicsor
-DTSTAMP:20261210T013047Z
-DTSTART:20261210T020000Z
-DTEND:20261210T030000Z
-SUMMARY:Planning Commission Meeting (City of Toledo)
-LOCATION:City Hall Council Chambers\, 206 N Main Street\, Toledo
-URL:https://toledoor.portal.civicclerk.com/event/1721/overview
-END:VEVENT
-BEGIN:VEVENT
 UID:1aedd2502ec4@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261210T220000Z
 DTEND:20261210T230000Z
 SUMMARY:Finance Committee Meeting (City of Yachats)
@@ -22,7 +13,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1160/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f68712b7c3a0@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261212T020000Z
 DTEND:20261212T030000Z
 SUMMARY:Notice of Possible Quorum - Adult Holiday Party (City of Toledo)
@@ -31,7 +22,7 @@ URL:https://toledoor.portal.civicclerk.com/event/2723/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:02df3ac33ace@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261215T220000Z
 DTEND:20261215T230000Z
 SUMMARY:Planning Commission Regular Meeting (City of Yachats)
@@ -40,7 +31,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1207/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:87253f97027e@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Board of Commissioners Meeting (Lincoln County)
 LOCATION:The Board of Commissioners Chambers in the Lincoln County Courthou
@@ -49,7 +40,7 @@ URL:https://www.co.lincoln.or.us/Calendar.aspx?EID=977
 END:VEVENT
 BEGIN:VEVENT
 UID:6fb63d04dbf5@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261216T210000Z
 DTEND:20261216T220000Z
 SUMMARY:City Council Meeting (City of Yachats)
@@ -58,7 +49,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1022/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e63178869a76@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:City Council Meeting (City of Toledo)
@@ -66,8 +57,17 @@ LOCATION:City Council Chambers\, 206 N Main Street\, Toledo
 URL:https://toledoor.portal.civicclerk.com/event/107/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:70569a62d044@civicsor
+DTSTAMP:20261211T042436Z
+DTSTART:20261217T040000Z
+DTEND:20261217T050000Z
+SUMMARY:City Council Executive Session (City of Toledo)
+LOCATION:206 N Main Street\, PO Box 220\, Toledo
+URL:https://toledoor.portal.civicclerk.com/event/2724/overview
+END:VEVENT
+BEGIN:VEVENT
 UID:d84a80a15d14@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261217T230000Z
 DTEND:20261218T000000Z
 SUMMARY:Lincoln County Citizen Corps Coordinating Council (Lincoln County)
@@ -76,7 +76,7 @@ URL:https://www.co.lincoln.or.us/Calendar.aspx?EID=2729
 END:VEVENT
 BEGIN:VEVENT
 UID:c4bb34ecba36@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261224T020000Z
 DTEND:20261224T030000Z
 SUMMARY:CANCELLED: City Council Work Session - *CANCELLED* (City of Toledo)
@@ -86,7 +86,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:2193b9d5bb09@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270105T220000Z
 DTEND:20270105T230000Z
 SUMMARY:Community Spaces Committee Meeting (City of Yachats)
@@ -95,7 +95,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1195/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:87d89107274f@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270106T180000Z
 DTEND:20270106T200000Z
 SUMMARY:Board of Commissioners Meeting (Lincoln County)
@@ -106,7 +106,7 @@ URL:https://www.co.lincoln.or.us/Calendar.aspx?EID=926
 END:VEVENT
 BEGIN:VEVENT
 UID:551b74057c5e@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:City Council Meeting (City of Toledo)
@@ -115,7 +115,7 @@ URL:https://toledoor.portal.civicclerk.com/event/95/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6a03844b3244@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270107T220000Z
 DTEND:20270107T230000Z
 SUMMARY:Planning Commission Work Session (City of Yachats)
@@ -124,7 +124,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/2288/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5d13d1f2f021@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270112T220000Z
 DTEND:20270112T230000Z
 SUMMARY:Public Works and Streets Commission Meeting (City of Yachats)
@@ -133,7 +133,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1221/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:061f19754a67@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270114T220000Z
 DTEND:20270114T230000Z
 SUMMARY:Finance Committee Meeting (City of Yachats)
@@ -142,7 +142,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1161/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0f71ee4b9659@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270119T220000Z
 DTEND:20270119T230000Z
 SUMMARY:Planning Commission Regular Meeting (City of Yachats)
@@ -151,7 +151,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1208/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1b4e9900edf9@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Board of Commissioners Meeting (Lincoln County)
 LOCATION:The Board of Commissioners Chambers in the Lincoln County Courthou
@@ -160,7 +160,7 @@ URL:https://www.co.lincoln.or.us/Calendar.aspx?EID=978
 END:VEVENT
 BEGIN:VEVENT
 UID:2b4a60befd17@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270120T210000Z
 DTEND:20270120T220000Z
 SUMMARY:City Council Meeting (City of Yachats)
@@ -169,7 +169,7 @@ URL:https://yachatsor.portal.civicclerk.com/event/1023/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:7dd56c103286@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:City Council Meeting (City of Toledo)
@@ -178,7 +178,7 @@ URL:https://toledoor.portal.civicclerk.com/event/122/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6567206aaddc@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:Urban Renewal Agency Meeting (City of Toledo)
@@ -187,7 +187,7 @@ URL:https://toledoor.portal.civicclerk.com/event/2720/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5ac2b01eb5fb@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270203T180000Z
 DTEND:20270203T200000Z
 SUMMARY:Board of Commissioners Meeting (Lincoln County)
@@ -198,7 +198,7 @@ URL:https://www.co.lincoln.or.us/Calendar.aspx?EID=927
 END:VEVENT
 BEGIN:VEVENT
 UID:f79f78b3ad42@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270204T020000Z
 DTEND:20270204T030000Z
 SUMMARY:City Council Meeting (City of Toledo)
@@ -207,7 +207,7 @@ URL:https://toledoor.portal.civicclerk.com/event/22/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b1ad7968ccd3@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270204T220000Z
 DTEND:20270204T230000Z
 SUMMARY:Planning Commission Work Session (City of Yachats)

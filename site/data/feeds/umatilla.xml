@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-09T17:30:47-08:00</updated>
+  <updated>2026-12-10T20:24:36-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:40719dd16820:new</id>
+    <title>New meeting: Work Session - All Comms (2027-02-08 09:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.umatillacounty.gov/"/>
+    <summary>Umatilla County · 2027-02-08 09:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ac12eb255d90:new</id>
+    <title>New meeting: Regular Meeting (2026-12-14 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1544?meeting=766682"/>
+    <summary>Hermiston School District · 2026-12-14 18:00 (PT) · Hermiston School District Offices Boardroom, 305 S.W. 11th Street. · On the agenda: Student Board Representative; Oregon School Employees Association; Hermiston Association of Teachers</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:babb5957f802:new</id>
     <title>New meeting: Board of Commissioners Meeting - Public Meeting (2027-02-03 09:00)</title>

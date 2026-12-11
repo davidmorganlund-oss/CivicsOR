@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-09T17:30:47-08:00</updated>
+  <updated>2026-12-10T20:24:36-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f0b37c9c2894:new</id>
+    <title>New meeting: City Council Special Meeting (2026-12-15 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=1300"/>
+    <summary>City of Millersburg · 2026-12-15 18:00 (PT) · City Hall, 4222 NE Old Salem Road</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:42e5f88148a1:new</id>
     <title>New meeting: Planning Commission Public Hearing &amp; Regular Meeting (2027-02-02 18:00)</title>

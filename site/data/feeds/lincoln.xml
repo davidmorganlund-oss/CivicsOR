@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-09T17:30:47-08:00</updated>
+  <updated>2026-12-10T20:24:36-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:70569a62d044:new</id>
+    <title>New meeting: City Council Executive Session (2026-12-16 20:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/2724/overview"/>
+    <summary>City of Toledo · 2026-12-16 20:00 (PT) · 206 N Main Street, PO Box 220, Toledo</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:1aedd2502ec4:agenda</id>
     <title>Agenda posted: Finance Committee Meeting (2026-12-10 14:00)</title>
@@ -42,13 +49,6 @@
     <summary>Lincoln County · 2027-02-03 10:00 (PT) · In the Board of Commissioners' chambers on the first floor of the Lincoln County Courthouse., Lincoln County Courthouse, 225 W Olive Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:578cc9d33781:agenda</id>
-    <title>Agenda posted: Planning Commission Meeting (2026-12-09 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/1721/files/agenda/6701"/>
-    <summary>City of Toledo · 2026-12-09 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo · On the agenda: Conditional Use Permit for a food production ​operation in the Commercial Zone (File #CU-1-26), for property located at 496 NE Hwy 20…; City Project Updates; Updates and Reports</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:f68712b7c3a0:new</id>
     <title>New meeting: Notice of Possible Quorum - Adult Holiday Party (2026-12-11 18:00)</title>
     <updated>2026-12-01T12:00:00Z</updated>
@@ -61,13 +61,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://toledoor.portal.civicclerk.com/event/2723/files/agenda/6694"/>
     <summary>City of Toledo · 2026-12-11 18:00 (PT) · 173 NW 7th Street, Toledo · On the agenda: This is to inform the public of a possible quorum at the Adult Holiday Party held at the Toledo Public Library, 173 NW 7th, Toledo, OR…; NO CITY BUSINESS WILL BE DISCUSSED</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:578cc9d33781:new</id>
-    <title>New meeting: Planning Commission Meeting (2026-12-09 18:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/1721/overview"/>
-    <summary>City of Toledo · 2026-12-09 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo · On the agenda: Conditional Use Permit for a food production ​operation in the Commercial Zone (File #CU-1-26), for property located at 496 NE Hwy 20…; City Project Updates; Updates and Reports</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c4bb34ecba36:agenda</id>

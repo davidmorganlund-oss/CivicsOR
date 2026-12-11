@@ -3,26 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Lane County
 BEGIN:VEVENT
-UID:9cab6c116bd5@civicsor
-DTSTAMP:20261210T013047Z
-DTSTART:20261209T200000Z
-DTEND:20261209T210000Z
-SUMMARY:City Council work session (online) (City of Eugene)
-LOCATION:Online
-URL:https://www.eugene-or.gov/
-END:VEVENT
-BEGIN:VEVENT
-UID:22bc810d2888@civicsor
-DTSTAMP:20261210T013047Z
-DTSTART:20261210T030000Z
-DTEND:20261210T040000Z
-SUMMARY:Library Board of Directors meeting (Fern Ridge Library District)
-LOCATION:Fern Ridge Library\, 88026 Territorial Rd.\, Veneta (and Zoom)
-URL:https://frpld.specialdistrict.org/public-notices
-END:VEVENT
-BEGIN:VEVENT
 UID:24c3165b6526@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261210T163000Z
 DTEND:20261210T193000Z
 SUMMARY:CANCELLED: City Council Work Session (City of Florence)
@@ -31,8 +13,24 @@ URL:https://www.ci.florence.or.us/Calendar.aspx?EID=677
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:6c097529207c@civicsor
+DTSTAMP:20261211T042436Z
+DTSTART:20261210T190000Z
+DTEND:20261210T203000Z
+SUMMARY:Notice of Potential Quorum of City Council - Robbie's Windowbox Caf
+ e\, Veneta (City of Veneta)
+LOCATION:a { text-decoration: none\; color: #464feb\; }tr th\, tr td { bord
+ er: 1px solid #e6e6e6\; }tr th { background-color: #f5f5f5\; } a { text-de
+ coration: none\; color: #464feb\; }tr th\, tr td { border: 1px solid #e6e6
+ e6\; }tr th { background-color: #f5f5f5\; } Notice of Potential Quorum of 
+ City Council A quorum of the Veneta City Council may be present at a dance
+  practice in preparation for the City's Light Parade. No City business wil
+ l be discussed\, and no decisions will be made by the Council.
+URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1276
+END:VEVENT
+BEGIN:VEVENT
 UID:836f381eb448@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261211T230000Z
 DTEND:20261212T000000Z
 SUMMARY:Board Workforce Negotiations Ad Hoc Committee (Eugene School Distri
@@ -42,7 +40,7 @@ URL:https://meetings.boardbook.org/Public/Agenda/1549?meeting=781966
 END:VEVENT
 BEGIN:VEVENT
 UID:aa62d4062f0a@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:School Board regular meeting (Springfield Public Schools)
 LOCATION:
@@ -50,7 +48,7 @@ URL:https://www.springfield.k12.or.us/about/board/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:9d4214d99064@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:City Council work session (City of Eugene)
@@ -59,7 +57,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:9af97b115110@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:City Council work session (City of Springfield)
@@ -68,7 +66,7 @@ URL:https://www.springfield-or.gov/city/city-council-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:a39eef0c32c8@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261215T020000Z
 DTEND:20261215T043000Z
 SUMMARY:City Council Meeting (City of Florence)
@@ -77,7 +75,7 @@ URL:https://www.ci.florence.or.us/Calendar.aspx?EID=675
 END:VEVENT
 BEGIN:VEVENT
 UID:b9095eeb0424@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261215T020000Z
 DTEND:20261215T043000Z
 SUMMARY:City Council Meeting (City of Veneta)
@@ -86,7 +84,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1142
 END:VEVENT
 BEGIN:VEVENT
 UID:97046232a8f1@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261215T033000Z
 DTEND:20261215T043000Z
 SUMMARY:City Council meeting (City of Eugene)
@@ -95,7 +93,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:fc9936cbb2ad@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261216T200000Z
 DTEND:20261216T210000Z
 SUMMARY:City Council work session (online) (City of Eugene)
@@ -104,7 +102,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:4fbd6b1d9007@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261216T220000Z
 DTEND:20261217T000000Z
 SUMMARY:Siuslaw Public Library Board of Directors Meeting (Siuslaw Public L
@@ -116,7 +114,7 @@ URL:https://www.rivercal.org/event/siuslaw-public-library-board-of-director
 END:VEVENT
 BEGIN:VEVENT
 UID:6e3938b69764@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261216T233000Z
 DTEND:20261217T010000Z
 SUMMARY:Economic Development Committee (City of Veneta)
@@ -125,7 +123,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1130
 END:VEVENT
 BEGIN:VEVENT
 UID:3f8ca9360e19@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261217T013000Z
 DTEND:20261217T030000Z
 SUMMARY:December Board Meeting (Lane Transit District)
@@ -135,7 +133,7 @@ URL:https://www.ltd.org/event/december-board-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:b89539cb3767@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:Board Work Session (Eugene School District 4J)
@@ -144,7 +142,7 @@ URL:https://meetings.boardbook.org/Public/Organization/1549
 END:VEVENT
 BEGIN:VEVENT
 UID:1156032335c9@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261222T030000Z
 DTEND:20261222T040000Z
 SUMMARY:City Council regular session (City of Springfield)
@@ -153,7 +151,7 @@ URL:https://www.springfield-or.gov/city/city-council-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:491f49e09fed@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261223T010000Z
 DTEND:20261223T020000Z
 SUMMARY:Library District Board meeting (Lane Library District (Creswell))
@@ -162,7 +160,7 @@ URL:https://creswell-library.specialdistrict.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:eacba415fe94@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261223T200000Z
 DTEND:20261223T210000Z
 SUMMARY:City Council work session (online) (City of Eugene)
@@ -171,16 +169,17 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:b0c05ff9c8f7@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261225T170000Z
 DTEND:20261225T190000Z
-SUMMARY:Business Assistance Committee Meeting (City of Veneta)
+SUMMARY:CANCELLED: Business Assistance Committee Meeting (City of Veneta)
 LOCATION:
 URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1190
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:6984cbed9840@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
 SUMMARY:City Council work session (City of Eugene)
@@ -189,7 +188,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:11badef896a4@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
 SUMMARY:City Council work session (City of Springfield)
@@ -198,7 +197,7 @@ URL:https://www.springfield-or.gov/city/city-council-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c3d8e6003b@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261229T023000Z
 DTEND:20261229T043000Z
 SUMMARY:City Council Work Session (City of Veneta)
@@ -207,7 +206,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1154
 END:VEVENT
 BEGIN:VEVENT
 UID:fd77c994e123@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261229T033000Z
 DTEND:20261229T043000Z
 SUMMARY:City Council meeting (City of Eugene)
@@ -216,7 +215,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:48d0c09f217e@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20261230T200000Z
 DTEND:20261230T210000Z
 SUMMARY:City Council work session (online) (City of Eugene)
@@ -225,7 +224,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:4557e7c7e252@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270105T030000Z
 DTEND:20270105T040000Z
 SUMMARY:City Council regular session (City of Springfield)
@@ -234,7 +233,7 @@ URL:https://www.springfield-or.gov/city/city-council-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:54d6563ca586@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270106T001500Z
 DTEND:20270106T013000Z
 SUMMARY:Park Board Meeting (City of Veneta)
@@ -243,7 +242,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1252
 END:VEVENT
 BEGIN:VEVENT
 UID:e6124a518c15@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270106T013000Z
 DTEND:20270106T033000Z
 SUMMARY:Strategic Planning Committee (Lane Transit District)
@@ -253,7 +252,7 @@ URL:https://www.ltd.org/event/strategic-planning-committee-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:d5e77e169a0d@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270106T013000Z
 DTEND:20270106T023000Z
 SUMMARY:Library Advisory Board meeting (Springfield Library Advisory Board)
@@ -262,7 +261,7 @@ URL:https://springfield-or.gov/library-advisory-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:db9ff2247e60@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270106T023000Z
 DTEND:20270106T043000Z
 SUMMARY:Planning Commission Meeting (City of Veneta)
@@ -271,7 +270,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1225
 END:VEVENT
 BEGIN:VEVENT
 UID:e9fc9fece846@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:Board Meeting (Eugene School District 4J)
@@ -280,7 +279,7 @@ URL:https://meetings.boardbook.org/Public/Organization/1549
 END:VEVENT
 BEGIN:VEVENT
 UID:376f20aa6327@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:School Board regular meeting (Springfield Public Schools)
 LOCATION:
@@ -288,7 +287,7 @@ URL:https://www.springfield.k12.or.us/about/board/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:b15022039429@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
 SUMMARY:City Council work session (City of Eugene)
@@ -297,7 +296,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:3378a4a53e2b@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
 SUMMARY:City Council work session (City of Springfield)
@@ -306,7 +305,7 @@ URL:https://www.springfield-or.gov/city/city-council-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ed21d48b772@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270112T023000Z
 DTEND:20270112T043000Z
 SUMMARY:City Council Meeting (City of Veneta)
@@ -315,7 +314,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1201
 END:VEVENT
 BEGIN:VEVENT
 UID:a985819e3510@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270112T033000Z
 DTEND:20270112T043000Z
 SUMMARY:City Council meeting (City of Eugene)
@@ -324,7 +323,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:557fa311aad1@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270113T200000Z
 DTEND:20270113T210000Z
 SUMMARY:City Council work session (online) (City of Eugene)
@@ -333,7 +332,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:52b423ee63ab@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270114T013000Z
 DTEND:20270114T023000Z
 SUMMARY:Board Retreat (Eugene School District 4J)
@@ -342,7 +341,7 @@ URL:https://meetings.boardbook.org/Public/Organization/1549
 END:VEVENT
 BEGIN:VEVENT
 UID:f3be21549520@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270114T030000Z
 DTEND:20270114T040000Z
 SUMMARY:Library Board of Directors meeting (Fern Ridge Library District)
@@ -351,7 +350,7 @@ URL:https://frpld.specialdistrict.org/public-notices
 END:VEVENT
 BEGIN:VEVENT
 UID:ea3247762da7@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270120T200000Z
 DTEND:20270120T210000Z
 SUMMARY:City Council work session (online) (City of Eugene)
@@ -360,7 +359,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:0127dad94da5@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270120T233000Z
 DTEND:20270121T010000Z
 SUMMARY:Economic Development Committee Meeting (City of Veneta)
@@ -369,7 +368,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1240
 END:VEVENT
 BEGIN:VEVENT
 UID:27906005e19a@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270121T013000Z
 DTEND:20270121T030000Z
 SUMMARY:January Board Meeting (Lane Transit District)
@@ -379,7 +378,7 @@ URL:https://www.ltd.org/event/january-board-meeting-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:024af040b40b@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:Regular Board Meeting (Eugene School District 4J)
@@ -388,7 +387,7 @@ URL:https://meetings.boardbook.org/Public/Organization/1549
 END:VEVENT
 BEGIN:VEVENT
 UID:aae6198b9840@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:School Board work session (Springfield Public Schools)
 LOCATION:
@@ -396,7 +395,7 @@ URL:https://www.springfield.k12.or.us/about/board/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:b721cbfa9830@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:City Council work session (City of Eugene)
@@ -405,7 +404,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:ed07a0bd7ee0@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:City Council work session (City of Springfield)
@@ -414,7 +413,7 @@ URL:https://www.springfield-or.gov/city/city-council-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:44b4e7656055@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270126T020000Z
 DTEND:20270126T040000Z
 SUMMARY:School Board Meeting (Junction City School District)
@@ -424,7 +423,7 @@ URL:https://calendar.google.com/calendar/embed?src=jcsdweb%40junctioncity.k
 END:VEVENT
 BEGIN:VEVENT
 UID:efe942193a08@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270126T023000Z
 DTEND:20270126T043000Z
 SUMMARY:City Council Work Session (City of Veneta)
@@ -433,7 +432,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1213
 END:VEVENT
 BEGIN:VEVENT
 UID:75b0705757d2@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270126T033000Z
 DTEND:20270126T043000Z
 SUMMARY:City Council meeting (City of Eugene)
@@ -442,7 +441,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:5600039f9c88@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270127T010000Z
 DTEND:20270127T020000Z
 SUMMARY:Library District Board meeting (Lane Library District (Creswell))
@@ -451,7 +450,7 @@ URL:https://creswell-library.specialdistrict.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b29bbb89501@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270127T200000Z
 DTEND:20270127T210000Z
 SUMMARY:City Council work session (online) (City of Eugene)
@@ -460,7 +459,7 @@ URL:https://www.eugene-or.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:35fb4c2370b5@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270128T013000Z
 DTEND:20270128T030000Z
 SUMMARY:Florence Urban Renewal Agency (FURA) Meeting (City of Florence)
@@ -469,7 +468,7 @@ URL:https://www.ci.florence.or.us/Calendar.aspx?EID=802
 END:VEVENT
 BEGIN:VEVENT
 UID:3d4edbfdd9e2@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270129T170000Z
 DTEND:20270129T190000Z
 SUMMARY:Business Assistance Committee Meeting (City of Veneta)
@@ -478,7 +477,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1264
 END:VEVENT
 BEGIN:VEVENT
 UID:9e78faea8dd5@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270202T030000Z
 DTEND:20270202T040000Z
 SUMMARY:City Council regular session (City of Springfield)
@@ -487,7 +486,7 @@ URL:https://www.springfield-or.gov/city/city-council-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:66d6f9a63c48@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270203T001500Z
 DTEND:20270203T013000Z
 SUMMARY:Park Board Meeting (City of Veneta)
@@ -496,7 +495,7 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1253
 END:VEVENT
 BEGIN:VEVENT
 UID:49f687191d3f@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270203T013000Z
 DTEND:20270203T023000Z
 SUMMARY:Library Advisory Board meeting (Springfield Library Advisory Board)
@@ -505,7 +504,7 @@ URL:https://springfield-or.gov/library-advisory-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:56fbaa4e2af2@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270203T023000Z
 DTEND:20270203T043000Z
 SUMMARY:Planning Commission Meeting (City of Veneta)
@@ -514,11 +513,55 @@ URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1226
 END:VEVENT
 BEGIN:VEVENT
 UID:ac7500cacd8f@civicsor
-DTSTAMP:20261210T013047Z
+DTSTAMP:20261211T042436Z
 DTSTART:20270204T020000Z
 DTEND:20270204T030000Z
 SUMMARY:Regular Board Meeting (Eugene School District 4J)
 LOCATION:Hybrid Meeting (virtual and in-person)\, 200 North Monroe Street
 URL:https://meetings.boardbook.org/Public/Organization/1549
+END:VEVENT
+BEGIN:VEVENT
+UID:3af7b04e6ff3@civicsor
+DTSTAMP:20261211T042436Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:School Board regular meeting (Springfield Public Schools)
+LOCATION:
+URL:https://www.springfield.k12.or.us/about/board/agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:a258aabddef5@civicsor
+DTSTAMP:20261211T042436Z
+DTSTART:20270209T013000Z
+DTEND:20270209T023000Z
+SUMMARY:City Council work session (City of Eugene)
+LOCATION:Eugene City Hall\, 500 E. 4th Ave. (and online)
+URL:https://www.eugene-or.gov/
+END:VEVENT
+BEGIN:VEVENT
+UID:51643f3e1508@civicsor
+DTSTAMP:20261211T042436Z
+DTSTART:20270209T013000Z
+DTEND:20270209T023000Z
+SUMMARY:City Council work session (City of Springfield)
+LOCATION:Springfield City Hall\, 225 Fifth St.
+URL:https://www.springfield-or.gov/city/city-council-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:66d55deebe0a@civicsor
+DTSTAMP:20261211T042436Z
+DTSTART:20270209T023000Z
+DTEND:20270209T043000Z
+SUMMARY:City Council Meeting (City of Veneta)
+LOCATION:
+URL:https://www.venetaoregon.gov/Calendar.aspx?EID=1202
+END:VEVENT
+BEGIN:VEVENT
+UID:f4a53704aa91@civicsor
+DTSTAMP:20261211T042436Z
+DTSTART:20270209T033000Z
+DTEND:20270209T043000Z
+SUMMARY:City Council meeting (City of Eugene)
+LOCATION:Eugene City Hall\, 500 E. 4th Ave. (and online)
+URL:https://www.eugene-or.gov/
 END:VEVENT
 END:VCALENDAR

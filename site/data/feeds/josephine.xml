@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-09T17:30:47-08:00</updated>
+  <updated>2026-12-10T20:24:36-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:0bde4b4375cd:new</id>
+    <title>New meeting: Urban Tree Advisory Committee (2027-02-08 18:30)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4619"/>
+    <summary>City of Grants Pass · 2027-02-08 18:30 (PT) · Ridge Conference Room, 101 NW A Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:06fcfd3d9c9a:new</id>
     <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
@@ -208,12 +215,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5032"/>
     <summary>City of Grants Pass · 2026-12-10 15:30 (PT) · Ridge Conference Room, 101 NW A Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0cef34490513:new</id>
-    <title>New meeting: Urban Area Planning Commission (2026-12-09 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4459"/>
-    <summary>City of Grants Pass · 2026-12-09 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
 </feed>

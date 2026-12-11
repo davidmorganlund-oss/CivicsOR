@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-09T17:30:47-08:00</updated>
+  <updated>2026-12-10T20:24:36-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:66d55deebe0a:new</id>
+    <title>New meeting: City Council Meeting (2027-02-08 18:30)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1202"/>
+    <summary>City of Veneta · 2027-02-08 18:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b0c05ff9c8f7:cancelled</id>
+    <title>Cancelled: Business Assistance Committee Meeting (2026-12-25 09:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1190"/>
+    <summary>City of Veneta · 2026-12-25 09:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6c097529207c:new</id>
+    <title>New meeting: Notice of Potential Quorum of City Council - Robbie's Windowbox Cafe, Veneta (2026-12-10 11:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1276"/>
+    <summary>City of Veneta · 2026-12-10 11:00 (PT) · a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; } a { text-decoration: none; color: #464feb; }tr th, tr td { border: 1px solid #e6e6e6; }tr th { background-color: #f5f5f5; } Notice of Potential Quorum of City Council A quorum of the Veneta City Council may be present at a dance practice in preparation for the City's Light Parade. No City business will be discussed, and no decisions will be made by the Council.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:836f381eb448:new</id>
     <title>New meeting: Board Workforce Negotiations Ad Hoc Committee (2026-12-11 15:00)</title>

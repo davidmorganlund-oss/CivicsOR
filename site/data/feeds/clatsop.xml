@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-09T17:30:47-08:00</updated>
+  <updated>2026-12-10T20:24:36-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:b41a8456a0b7:new</id>
+    <title>New meeting: City Council Meeting (2027-02-08 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1181"/>
+    <summary>City of Seaside · 2027-02-08 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:22fe8943e58a:new</id>
+    <title>New meeting: City Council Work Session (2027-02-08 17:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1201"/>
+    <summary>City of Seaside · 2027-02-08 17:00 (PT) · 989 Broadway</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:93978a7f9b78:new</id>
+    <title>New meeting: One Time Event (2027-02-08 16:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/4195/overview"/>
+    <summary>City of Warrenton · 2027-02-08 16:00 (PT) · 225 S Main Ave, Warrenton</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1a59f65fb48d:agenda</id>
+    <title>Agenda posted: City Commission Special Meeting 2026.12.14 (2026-12-14 10:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/6228/files/agenda/6457"/>
+    <summary>City of Warrenton · 2026-12-14 10:00 (PT) · 225 S. Main, Warrenton · On the agenda: Under the authority of ORS 192.660(2)(h); to consult with counsel concerning the legal rights and duties of a public body with regard to…</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:1d84892b274e:agenda</id>
     <title>Agenda posted: Parks Advisory Board Meeting (2026-12-14 16:00)</title>
@@ -15,10 +43,10 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1a59f65fb48d:new</id>
-    <title>New meeting: City Commission 2026.12.14 (2026-12-14 10:00)</title>
+    <title>New meeting: City Commission Special Meeting 2026.12.14 (2026-12-14 10:00)</title>
     <updated>2026-12-09T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/6228/overview"/>
-    <summary>City of Warrenton · 2026-12-14 10:00 (PT) · 225 S. Main, Warrenton</summary>
+    <summary>City of Warrenton · 2026-12-14 10:00 (PT) · 225 S. Main, Warrenton · On the agenda: Under the authority of ORS 192.660(2)(h); to consult with counsel concerning the legal rights and duties of a public body with regard to…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6e071f5b79dd:new</id>
@@ -47,13 +75,6 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://calendar.google.com/calendar/embed?src=seasidek12.org_5346hknh2p1rcccrkqijhmp3fg%40group.calendar.google.com"/>
     <summary>Seaside School District · 2026-12-15 17:00 (PT) · 2600 Spruce Drive, Suite 200 - Secondary School Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9356287cfb5b:agenda</id>
-    <title>Agenda posted: Warrenton Community Library Board (WCLB) Meeting (2026-12-09 17:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/2181/files/agenda/6446"/>
-    <summary>City of Warrenton · 2026-12-09 17:30 (PT) · 225 S Main Ave, Warrenton · On the agenda: Friends of Warrenton Community Library Update; Library Director's Report; 2027 Officer Nominations</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:3582b5c39cde:new</id>
@@ -285,26 +306,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/5228/overview"/>
     <summary>City of Warrenton · 2026-12-10 18:00 (PT) · City Hall, 225 S. Main, Warrenton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9356287cfb5b:new</id>
-    <title>New meeting: Warrenton Community Library Board (WCLB) Meeting (2026-12-09 17:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/2181/overview"/>
-    <summary>City of Warrenton · 2026-12-09 17:30 (PT) · 225 S Main Ave, Warrenton · On the agenda: Friends of Warrenton Community Library Update; Library Director's Report; 2027 Officer Nominations</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d512c3418d5c:new</id>
-    <title>New meeting: BCC Work Session &amp; Regular Meeting (2026-12-09 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=370"/>
-    <summary>Clatsop County · 2026-12-09 17:00 (PT) · Judge Guy Boyington Building, 857 Commercial Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:354fd9d50e48:new</id>
-    <title>New meeting: Coffee with Councilor Tita Montero (2026-12-09 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1279"/>
-    <summary>City of Seaside · 2026-12-09 10:00 (PT) · Ocean Cafe at Best Western Plus Ocean View, 414 North Prom</summary>
   </entry>
 </feed>

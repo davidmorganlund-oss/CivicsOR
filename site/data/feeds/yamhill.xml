@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-09T17:30:47-08:00</updated>
+  <updated>2026-12-10T20:24:36-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:72df04790f03:new</id>
+    <title>New meeting: School Board Business Meeting (2027-02-08 18:30)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc93bihmeglb881ofdqen5g%40group.calendar.google.com"/>
+    <summary>McMinnville School District · 2027-02-08 18:30 (PT) · 800 NE Lafayette Avenue, McMinnville</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:3d9b3bab6df6:new</id>
     <title>New meeting: Board of Commissioners Formal Session (2027-02-04 10:00)</title>
