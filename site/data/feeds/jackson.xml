@@ -4,8 +4,64 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-10T20:24:36-08:00</updated>
+  <updated>2026-12-11T20:11:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f11a52ebe56d:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-09 19:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1246/overview"/>
+    <summary>City of Ashland · 2027-02-09 19:00 (PT) · 1175 E. Main St, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:179fe20ece53:new</id>
+    <title>New meeting: Trails Advisory Committee Meeting (2027-01-20 17:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1636/overview"/>
+    <summary>City of Ashland · 2027-01-20 17:00 (PT) · 1195 E Main Street, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0950fe0eee30:new</id>
+    <title>New meeting: Regular Meeting (2026-12-17 17:45)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1545?meeting=781058"/>
+    <summary>Medford School District · 2026-12-17 17:45 (PT) · Oakdale Middle School Room 230, 815 S. Oakdale Ave. · On the agenda: Due to the anticipated volume of citizen comments, the citizen comment period will be limited to one hour. This will allow the Board to…; Oregon School Employees Association (OSEA) Report; District Priority: Preserve Financial Stability — Presentation of Scenarios</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:659fce5aea88:agenda</id>
+    <title>Agenda posted: Transportation Advisory Committee and Planning Commission Joint Meeting (2026-12-17 16:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1554/files/agenda/3838"/>
+    <summary>City of Ashland · 2026-12-17 16:00 (PT) · On the agenda: In Person; Transportation System Plan Consultant Presentation – Joint Meeting with Planning Commission (4:20-5:45, action required, receive…; TAC email/See Click Fix Review and Responses (if time allows, action required, discuss as necessary)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8db0e38fd643:agenda</id>
+    <title>Agenda posted: Planning Commission/TAC Joint Study Session (2026-12-17 16:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1265/files/agenda/3847"/>
+    <summary>City of Ashland · 2026-12-17 16:00 (PT) · 1175 E. Main St, Ashland · On the agenda: Chair requests to add Ashland School District (ASD) discussion to Informational Items; TAC welcoming member applications; Prospective TAC member Daniel in attendance; Sign up for City e-News, Stay in the Know without Lifting a Finger! C ON SENT A GEN DA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fcf869126528:new</id>
+    <title>New meeting: City Council Study Session (2026-12-16 18:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1907"/>
+    <summary>City of Talent · 2026-12-16 18:00 (PT) · Community Center - Dining Room and Zoom, 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:2885f9483011:new</id>
+    <title>New meeting: City Council Work Session Meeting (2026-12-15 12:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3328"/>
+    <summary>City of Jacksonville · 2026-12-15 12:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:2885f9483011:cancelled</id>
+    <title>Cancelled: City Council Work Session Meeting (2026-12-15 12:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3328"/>
+    <summary>City of Jacksonville · 2026-12-15 12:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:c8fbbecf38c7:new</id>
     <title>New meeting: State of the City (2027-01-20 17:30)</title>
@@ -56,13 +112,6 @@
     <summary>City of Ashland · 2027-01-06 18:00 (PT) · 1175 E Main Street, Ashland</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:2c378579b67a:new</id>
-    <title>New meeting: City Council Executive Session (2026-12-10 17:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1904"/>
-    <summary>City of Talent · 2026-12-10 17:00 (PT) · Talent Community Center - Dining Room and Zoom, 104 East Main Street</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:f92eea293ae6:new</id>
     <title>New meeting: Talent Public Arts Committee Meeting (2027-02-01 17:30)</title>
     <updated>2026-12-08T12:00:00Z</updated>
@@ -75,13 +124,6 @@
     <updated>2026-12-08T12:00:00Z</updated>
     <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1221"/>
     <summary>City of Talent · 2027-01-04 17:30 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:bf8e45e00ce4:agenda</id>
-    <title>Agenda posted: Climate and Environment Policy Advisory Committee (CEPAC) Meeting (2026-12-10 17:00)</title>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1594/files/agenda/3834"/>
-    <summary>City of Ashland · 2026-12-10 17:00 (PT) · 51 Winburn Way, Ashland · On the agenda: City Council Liaison, Staff Liaison, CEPAC Chair and Members; Recognition of Gary Shaff for his service to CEPAC and the original Climate Policy Commission; December 1 Council Meeting Report. Report on the annual CEAP update and the CEPAC presentation on gas powered lawn and garden equipment.…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:8a58c94338ee:new</id>
@@ -131,20 +173,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1321"/>
     <summary>City of Talent · 2027-02-02 17:00 (PT) · 104 E Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b0b7e99e3b0f:new</id>
-    <title>New meeting: Housing &amp; Human Services Advisory Committee (2026-12-10 16:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1556/overview"/>
-    <summary>City of Ashland · 2026-12-10 16:30 (PT) · 51 Winburn Way, Ashland · On the agenda: 2200 Ashland Street RFP; Work Plan Review and Approval; Strategic Goal Review and Refine</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b0b7e99e3b0f:agenda</id>
-    <title>Agenda posted: Housing &amp; Human Services Advisory Committee (2026-12-10 16:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1556/files/agenda/3823"/>
-    <summary>City of Ashland · 2026-12-10 16:30 (PT) · 51 Winburn Way, Ashland · On the agenda: 2200 Ashland Street RFP; Work Plan Review and Approval; Strategic Goal Review and Refine</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:573a988e0fa7:new</id>
@@ -214,7 +242,7 @@
     <title>New meeting: Transportation Advisory Committee and Planning Commission Joint Meeting (2026-12-17 16:00)</title>
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1554/overview"/>
-    <summary>City of Ashland · 2026-12-17 16:00 (PT)</summary>
+    <summary>City of Ashland · 2026-12-17 16:00 (PT) · On the agenda: In Person; Transportation System Plan Consultant Presentation – Joint Meeting with Planning Commission (4:20-5:45, action required, receive…; TAC email/See Click Fix Review and Responses (if time allows, action required, discuss as necessary)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:d5f6f44aacac:new</id>
@@ -347,7 +375,7 @@
     <title>New meeting: Planning Commission/TAC Joint Study Session (2026-12-17 16:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1265/overview"/>
-    <summary>City of Ashland · 2026-12-17 16:00 (PT) · 1175 E. Main St, Ashland</summary>
+    <summary>City of Ashland · 2026-12-17 16:00 (PT) · 1175 E. Main St, Ashland · On the agenda: Chair requests to add Ashland School District (ASD) discussion to Informational Items; TAC welcoming member applications; Prospective TAC member Daniel in attendance; Sign up for City e-News, Stay in the Know without Lifting a Finger! C ON SENT A GEN DA</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:ce7b0303f290:new</id>
@@ -376,19 +404,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1048/overview"/>
     <summary>City of Ashland · 2026-12-14 17:30 (PT) · Council Chambers · On the agenda: Audit Presentation by Baker Tilly; Budget Discussion: Tourism Fund + Economic Development</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:341ffa6ceb83:new</id>
-    <title>New meeting: City Council Meeting (2026-12-10 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=843"/>
-    <summary>City of Central Point · 2026-12-10 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:bf8e45e00ce4:new</id>
-    <title>New meeting: Climate and Environment Policy Advisory Committee (CEPAC) Meeting (2026-12-10 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1594/overview"/>
-    <summary>City of Ashland · 2026-12-10 17:00 (PT) · 51 Winburn Way, Ashland · On the agenda: City Council Liaison, Staff Liaison, CEPAC Chair and Members; Recognition of Gary Shaff for his service to CEPAC and the original Climate Policy Commission; December 1 Council Meeting Report. Report on the annual CEAP update and the CEPAC presentation on gas powered lawn and garden equipment.…</summary>
   </entry>
 </feed>

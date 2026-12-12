@@ -4,9 +4,19 @@ PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Baker County
 BEGIN:VEVENT
 UID:0d145077e0d2@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
+SUMMARY:Library Board meeting (Baker County Library District)
+LOCATION:Riverside Meeting Room\, Baker County Public Library\, 2400 Resort
+  St.\, Baker City (and Zoom)
+URL:https://www.bakerlib.org/meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ac90f750c1@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20270210T010000Z
+DTEND:20270210T020000Z
 SUMMARY:Library Board meeting (Baker County Library District)
 LOCATION:Riverside Meeting Room\, Baker County Public Library\, 2400 Resort
   St.\, Baker City (and Zoom)

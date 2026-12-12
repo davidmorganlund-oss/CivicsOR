@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-10T20:24:36-08:00</updated>
+  <updated>2026-12-11T20:11:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:d8ded033f0ca:new</id>
+    <title>New meeting: City Council Meeting (2027-02-09 17:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.madras.gov/Calendar.aspx?EID=377"/>
+    <summary>City of Madras · 2027-02-09 17:30 (PT) · City Hall, 125 SW E Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:9c4fd9d5d4a4:new</id>
     <title>New meeting: Homeless Advisory Committee Meeting (2027-02-08 14:00)</title>

@@ -3,46 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Jackson County
 BEGIN:VEVENT
-UID:b0b7e99e3b0f@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261211T003000Z
-DTEND:20261211T013000Z
-SUMMARY:Housing & Human Services Advisory Committee (City of Ashland)
-LOCATION:51 Winburn Way\, Ashland
-URL:https://ashlandor.portal.civicclerk.com/event/1556/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:bf8e45e00ce4@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261211T010000Z
-DTEND:20261211T020000Z
-SUMMARY:Climate and Environment Policy Advisory Committee (CEPAC) Meeting (
- City of Ashland)
-LOCATION:51 Winburn Way\, Ashland
-URL:https://ashlandor.portal.civicclerk.com/event/1594/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:2c378579b67a@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261211T010000Z
-DTEND:20261211T020000Z
-SUMMARY:City Council Executive Session (City of Talent)
-LOCATION:Talent Community Center - Dining Room and Zoom\, 104 East Main Str
- eet
-URL:https://www.cityoftalent.org/Calendar.aspx?EID=1904
-END:VEVENT
-BEGIN:VEVENT
-UID:341ffa6ceb83@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261211T020000Z
-DTEND:20261211T030000Z
-SUMMARY:City Council Meeting (City of Central Point)
-LOCATION:
-URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=843
-END:VEVENT
-BEGIN:VEVENT
 UID:a4b7be0ed2f7@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:City Council Study Session (City of Ashland)
@@ -50,8 +12,18 @@ LOCATION:Council Chambers
 URL:https://ashlandor.portal.civicclerk.com/event/1048/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:2885f9483011@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20261215T200000Z
+DTEND:20261215T210000Z
+SUMMARY:CANCELLED: City Council Work Session Meeting (City of Jacksonville)
+LOCATION:
+URL:https://www.jacksonvilleor.us/Calendar.aspx?EID=3328
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:069d7fd8f41c@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:City Council Business Meeting (City of Ashland)
@@ -60,7 +32,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1074/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a7cb34128ac3@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:Jackson County Library District Board Meeting (Jackson County Libra
@@ -70,7 +42,7 @@ URL:https://jcls.libcal.com/event/17461411
 END:VEVENT
 BEGIN:VEVENT
 UID:123672319ee4@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:City Council meeting (City of Medford)
@@ -78,8 +50,17 @@ LOCATION:Medford City Hall\, Council Chambers\, 411 W. 8th St.
 URL:https://www.medfordoregon.gov/Government/Mayor-City-Council
 END:VEVENT
 BEGIN:VEVENT
+UID:fcf869126528@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20261217T020000Z
+DTEND:20261217T024500Z
+SUMMARY:City Council Study Session (City of Talent)
+LOCATION:Community Center - Dining Room and Zoom\, 104 East Main Street
+URL:https://www.cityoftalent.org/Calendar.aspx?EID=1907
+END:VEVENT
+BEGIN:VEVENT
 UID:ce7b0303f290@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T024500Z
 DTEND:20261217T053000Z
 SUMMARY:City Council Regular Meeting (City of Talent)
@@ -88,7 +69,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1775
 END:VEVENT
 BEGIN:VEVENT
 UID:8db0e38fd643@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261218T000000Z
 DTEND:20261218T010000Z
 SUMMARY:Planning Commission/TAC Joint Study Session (City of Ashland)
@@ -97,7 +78,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1265/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:659fce5aea88@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261218T000000Z
 DTEND:20261218T010000Z
 SUMMARY:Transportation Advisory Committee and Planning Commission Joint Mee
@@ -107,7 +88,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1554/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ed83d78ac12d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261218T003000Z
 DTEND:20261218T013000Z
 SUMMARY:Public Arts Advisory Committee (City of Ashland)
@@ -115,18 +96,17 @@ LOCATION:Siskiyou Room - 51 Winburn Way\, ASHLAND
 URL:https://ashlandor.portal.civicclerk.com/event/1408/overview
 END:VEVENT
 BEGIN:VEVENT
-UID:aead72b21286@civicsor
-DTSTAMP:20261211T042436Z
+UID:0950fe0eee30@civicsor
+DTSTAMP:20261212T041134Z
 DTSTART:20261218T014500Z
 DTEND:20261218T024500Z
-SUMMARY:School Board regular session (Medford School District)
-LOCATION:Oakdale Middle School\, Room 230\, 815 S. Oakdale Avenue\, Medford
-URL:https://www.medford.k12.or.us/our-district1/school-board/about-the-medf
- ord-school-board
+SUMMARY:Regular Meeting (Medford School District)
+LOCATION:Oakdale Middle School Room 230\, 815 S. Oakdale Ave.
+URL:https://meetings.boardbook.org/Public/Agenda/1545?meeting=781058
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e1a8895229@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261218T023000Z
 DTEND:20261218T033000Z
 SUMMARY:School Board Regular Session (Ashland School District)
@@ -135,7 +115,7 @@ URL:https://meetings.boardbook.org/Public/Organization/1537
 END:VEVENT
 BEGIN:VEVENT
 UID:8a58c94338ee@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261218T023000Z
 DTEND:20261218T033000Z
 SUMMARY:Urban Forestry Committee Meeting (City of Talent)
@@ -145,7 +125,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1480
 END:VEVENT
 BEGIN:VEVENT
 UID:43f9f24a0765@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261222T020000Z
 DTEND:20261222T030000Z
 SUMMARY:Council Study Session (City of Central Point)
@@ -154,7 +134,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=838
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd1e6426abb@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270105T013000Z
 DTEND:20270105T030000Z
 SUMMARY:Talent Public Arts Committee Meeting (City of Talent)
@@ -164,7 +144,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1221
 END:VEVENT
 BEGIN:VEVENT
 UID:38215c93150d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270106T010000Z
 DTEND:20270106T020000Z
 SUMMARY:Together for Talent Committee Meeting (City of Talent)
@@ -173,7 +153,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1320
 END:VEVENT
 BEGIN:VEVENT
 UID:c4698fed9f25@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:Planning Commission (City of Central Point)
@@ -182,7 +162,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=893
 END:VEVENT
 BEGIN:VEVENT
 UID:a7d227cafe7a@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council Meeting (City of Jacksonville)
@@ -191,7 +171,7 @@ URL:https://www.jacksonvilleor.us/Calendar.aspx?EID=1732
 END:VEVENT
 BEGIN:VEVENT
 UID:b37126a4b193@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270107T000000Z
 DTEND:20270107T010000Z
 SUMMARY:Historic Preservation Advisory Commission Meeting (City of Ashland)
@@ -200,7 +180,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1242/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b9cf94a235f8@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:2027-01-06 Park Commission Study Session (City of Ashland)
@@ -209,7 +189,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1608/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ca41ef633400@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:City Council meeting (City of Medford)
@@ -218,7 +198,7 @@ URL:https://www.medfordoregon.gov/Government/Mayor-City-Council
 END:VEVENT
 BEGIN:VEVENT
 UID:b232ac81ea21@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270107T024500Z
 DTEND:20270107T053000Z
 SUMMARY:City Council Regular Meeting (City of Talent)
@@ -227,7 +207,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1677
 END:VEVENT
 BEGIN:VEVENT
 UID:eb74380774e1@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270108T003000Z
 DTEND:20270108T013000Z
 SUMMARY:Social Equity and Racial Justice Advisory Committee Meeting (City o
@@ -237,7 +217,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1440/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d7a018b4e803@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270111T233000Z
 DTEND:20270112T003000Z
 SUMMARY:Ashland Senior Advisory Committee (City of Ashland)
@@ -246,7 +226,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1545/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fce68aa3f5e8@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Citizens Advisory Committee (City of Central Point)
@@ -255,7 +235,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=936
 END:VEVENT
 BEGIN:VEVENT
 UID:df4b691aa6d5@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:Planning Commission Meeting (City of Ashland)
@@ -264,7 +244,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1245/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:558d553ec62d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:2027-01-13 Park Commission Business Meeting (City of Ashland)
@@ -273,7 +253,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1609/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:92cbe46f73fd@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Planning Commission Meeting (City of Jacksonville)
@@ -282,7 +262,7 @@ URL:https://www.jacksonvilleor.us/Calendar.aspx?EID=3315
 END:VEVENT
 BEGIN:VEVENT
 UID:b2259bd6d26e@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:City Council study session (City of Medford)
@@ -291,7 +271,7 @@ URL:https://www.medfordoregon.gov/Government/Mayor-City-Council
 END:VEVENT
 BEGIN:VEVENT
 UID:48c6bc617b39@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270115T010000Z
 DTEND:20270115T020000Z
 SUMMARY:Climate and Environment Policy Advisory Committee (CEPAC) Meeting (
@@ -301,7 +281,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1533/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:170bb04a6b06@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270115T014500Z
 DTEND:20270115T024500Z
 SUMMARY:School Board regular session (Medford School District)
@@ -311,7 +291,7 @@ URL:https://www.medford.k12.or.us/our-district1/school-board/about-the-medf
 END:VEVENT
 BEGIN:VEVENT
 UID:944ff99b0e5b@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:City Council Meeting (City of Central Point)
@@ -320,7 +300,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=844
 END:VEVENT
 BEGIN:VEVENT
 UID:9180c0889f1d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270115T023000Z
 DTEND:20270115T033000Z
 SUMMARY:School Board Regular Session (Ashland School District)
@@ -329,7 +309,7 @@ URL:https://meetings.boardbook.org/Public/Organization/1537
 END:VEVENT
 BEGIN:VEVENT
 UID:a0d0338833c3@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270119T020000Z
 DTEND:20270119T030000Z
 SUMMARY:Council Study Session (City of Central Point)
@@ -338,7 +318,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=839
 END:VEVENT
 BEGIN:VEVENT
 UID:1a04132c1623@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270119T200000Z
 DTEND:20270119T210000Z
 SUMMARY:City Council Work Session Meeting (City of Jacksonville)
@@ -347,7 +327,7 @@ URL:https://www.jacksonvilleor.us/Calendar.aspx?EID=3303
 END:VEVENT
 BEGIN:VEVENT
 UID:009d7cb19e72@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T003000Z
 DTEND:20270121T013000Z
 SUMMARY:Ashland Advisory Committee Open House (City of Ashland)
@@ -355,8 +335,17 @@ LOCATION:Pioneer Hall \, 73 Winburn Way
 URL:https://ashlandor.portal.civicclerk.com/event/1635/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:179fe20ece53@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20270121T010000Z
+DTEND:20270121T020000Z
+SUMMARY:Trails Advisory Committee Meeting (City of Ashland)
+LOCATION:1195 E Main Street\, Ashland
+URL:https://ashlandor.portal.civicclerk.com/event/1636/overview
+END:VEVENT
+BEGIN:VEVENT
 UID:c8fbbecf38c7@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T013000Z
 DTEND:20270121T023000Z
 SUMMARY:State of the City (City of Ashland)
@@ -365,7 +354,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1634/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c08536c29512@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:City Council meeting (City of Medford)
@@ -374,7 +363,7 @@ URL:https://www.medfordoregon.gov/Government/Mayor-City-Council
 END:VEVENT
 BEGIN:VEVENT
 UID:9eba65b0601e@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T024500Z
 DTEND:20270121T053000Z
 SUMMARY:City Council Regular Meeting (City of Talent)
@@ -383,7 +372,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1776
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f6f44aacac@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270122T003000Z
 DTEND:20270122T013000Z
 SUMMARY:Public Arts Advisory Committee (City of Ashland)
@@ -392,7 +381,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1221/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:541d45178269@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:Council Study Session (City of Central Point)
@@ -401,7 +390,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=982
 END:VEVENT
 BEGIN:VEVENT
 UID:573a988e0fa7@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270127T023000Z
 DTEND:20270127T033000Z
 SUMMARY:Planning Commission Meeting (City of Talent)
@@ -410,7 +399,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1382
 END:VEVENT
 BEGIN:VEVENT
 UID:c84e705f228c@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270127T030000Z
 DTEND:20270127T040000Z
 SUMMARY:Planning Commission Study Session (City of Ashland)
@@ -419,7 +408,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1266/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:bfce003e7ca2@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270128T023000Z
 DTEND:20270128T033000Z
 SUMMARY:Urban Forestry Committee Meeting (City of Talent)
@@ -429,7 +418,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1481
 END:VEVENT
 BEGIN:VEVENT
 UID:153b5ecd4e93@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270129T000000Z
 DTEND:20270129T010000Z
 SUMMARY:Housing & Human Services Advisory Committee (City of Ashland)
@@ -438,7 +427,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1521/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:08a5d38bb472@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:City Council Meeting (City of Central Point)
@@ -447,7 +436,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=855
 END:VEVENT
 BEGIN:VEVENT
 UID:aa9d22d5bdec@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270129T023000Z
 DTEND:20270129T033000Z
 SUMMARY:School Board Work Session (Ashland School District)
@@ -456,7 +445,7 @@ URL:https://meetings.boardbook.org/Public/Organization/1537
 END:VEVENT
 BEGIN:VEVENT
 UID:f92eea293ae6@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270202T013000Z
 DTEND:20270202T030000Z
 SUMMARY:Talent Public Arts Committee Meeting (City of Talent)
@@ -466,7 +455,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1222
 END:VEVENT
 BEGIN:VEVENT
 UID:154ff96e311f@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270203T010000Z
 DTEND:20270203T020000Z
 SUMMARY:Together for Talent Committee Meeting (City of Talent)
@@ -475,7 +464,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1321
 END:VEVENT
 BEGIN:VEVENT
 UID:cdc959439a5d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:Planning Commission (City of Central Point)
@@ -484,7 +473,7 @@ URL:https://www.centralpointoregon.gov/Calendar.aspx?EID=894
 END:VEVENT
 BEGIN:VEVENT
 UID:e90501b49ff2@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council Meeting (City of Jacksonville)
@@ -493,7 +482,7 @@ URL:https://www.jacksonvilleor.us/Calendar.aspx?EID=1733
 END:VEVENT
 BEGIN:VEVENT
 UID:479a4f6dc41c@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270204T000000Z
 DTEND:20270204T010000Z
 SUMMARY:Historic Preservation Advisory Commission Meeting (City of Ashland)
@@ -502,7 +491,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1427/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d410f3c34a04@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270204T020000Z
 DTEND:20270204T030000Z
 SUMMARY:2027-02-03 Park Commission Study Session (City of Ashland)
@@ -511,7 +500,7 @@ URL:https://ashlandor.portal.civicclerk.com/event/1610/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3e533b6376e0@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270204T020000Z
 DTEND:20270204T030000Z
 SUMMARY:City Council meeting (City of Medford)
@@ -520,7 +509,7 @@ URL:https://www.medfordoregon.gov/Government/Mayor-City-Council
 END:VEVENT
 BEGIN:VEVENT
 UID:7adab14a9b41@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270204T024500Z
 DTEND:20270204T053000Z
 SUMMARY:City Council Regular Meeting (City of Talent)
@@ -529,7 +518,7 @@ URL:https://www.cityoftalent.org/Calendar.aspx?EID=1678
 END:VEVENT
 BEGIN:VEVENT
 UID:3f70410adb13@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270205T003000Z
 DTEND:20270205T013000Z
 SUMMARY:Social Equity and Racial Justice Advisory Committee Meeting (City o
@@ -539,12 +528,21 @@ URL:https://ashlandor.portal.civicclerk.com/event/1441/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1df23f19f98d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270205T014500Z
 DTEND:20270205T024500Z
 SUMMARY:School Board work session (Medford School District)
 LOCATION:Oakdale Middle School\, Room 230\, 815 S. Oakdale Avenue\, Medford
 URL:https://www.medford.k12.or.us/our-district1/school-board/about-the-medf
  ord-school-board
+END:VEVENT
+BEGIN:VEVENT
+UID:f11a52ebe56d@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20270210T030000Z
+DTEND:20270210T040000Z
+SUMMARY:Planning Commission Meeting (City of Ashland)
+LOCATION:1175 E. Main St\, Ashland
+URL:https://ashlandor.portal.civicclerk.com/event/1246/overview
 END:VEVENT
 END:VCALENDAR

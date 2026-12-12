@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-10T20:24:36-08:00</updated>
+  <updated>2026-12-11T20:11:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:1cd7edcd16d7:new</id>
+    <title>New meeting: City Council Meeting (2027-02-09 18:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/3304/overview"/>
+    <summary>City of Independence · 2027-02-09 18:30 (PT) · City Hall - Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c20abd6d370b:new</id>
+    <title>New meeting: Special City Council Meeting (2027-02-09 18:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/4328/overview"/>
+    <summary>City of Independence · 2027-02-09 18:30 (PT) · City Hall - Council Chambers</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:5c9679ab170b:new</id>
     <title>New meeting: Historic Preservation Commission Meeting (2027-02-08 17:30)</title>

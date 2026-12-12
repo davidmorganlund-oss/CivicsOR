@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-10T20:24:36-08:00</updated>
+  <updated>2026-12-11T20:11:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:ec81ad8d4440:new</id>
+    <title>New meeting: Keizer Parks &amp; Recreation Advisory Board Meeting (2027-02-09 18:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3568/overview"/>
+    <summary>City of Keizer · 2027-02-09 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e4fcc4ae5c33:new</id>
+    <title>New meeting: Board Meeting (Business Session) - 02/09/27 (2027-02-09 18:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=193"/>
+    <summary>Salem-Keizer Public Schools · 2027-02-09 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ac4db8ce12fc:new</id>
+    <title>New meeting: Public Arts Commission Meeting (2027-01-26 18:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/513/overview"/>
+    <summary>City of Keizer · 2027-01-26 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:2c0e6f667d44:new</id>
+    <title>New meeting: NSSD Board of Directors Regular Session (2026-12-17 18:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1548?meeting=781972"/>
+    <summary>North Santiam School District · 2026-12-17 18:00 (PT) · NSSD District Office/Santiam Room, 1155 N 3rd Ave · On the agenda: Field Trip Report; Student Enrollment; Future Agenda Items</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:c872c7373879:new</id>
     <title>New meeting: Long Range Planning Task Force (2027-02-08 18:00)</title>
@@ -47,27 +75,6 @@
     <updated>2026-12-09T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3300/files/agenda/5967"/>
     <summary>City of Keizer · 2026-12-15 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer · On the agenda: Implementation Plan and Two Locations Selected for 2027; Exhibit Schedule: See P ages 13 &amp; 14 of the packet; Budget &amp; Expenses ~ Discussion on Each Line Item: See Pages 15 &amp; 16 of the Packet</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4bd0bae4d832:agenda</id>
-    <title>Agenda posted: Quorum Notice - City Council - Joint Rotary &amp; Keizer Chamber of Commerce Luncheon (2026-12-10 11:45)</title>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3592/files/agenda/5957"/>
-    <summary>City of Keizer · 2026-12-10 11:45 (PT) · 930 Chemawa Road NE, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4bd0bae4d832:new</id>
-    <title>New meeting: Quorum Notice - City Council - Joint Rotary &amp; Keizer Chamber of Commerce Luncheon (2026-12-10 11:45)</title>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3592/overview"/>
-    <summary>City of Keizer · 2026-12-10 11:45 (PT) · 930 Chemawa Road NE, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a8b4f22a370f:new</id>
-    <title>New meeting: Community Diversity Engagement Committee Meeting (2027-02-04 18:00)</title>
-    <updated>2026-12-06T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3544/overview"/>
-    <summary>City of Keizer · 2027-02-04 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:a83cfadd8593:new</id>
@@ -154,13 +161,6 @@
     <summary>City of Keizer · 2027-01-21 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:6f943c01eab7:new</id>
-    <title>New meeting: Public Arts Commission Meeting (2027-01-19 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/513/overview"/>
-    <summary>City of Keizer · 2027-01-19 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:ffb8c1ef3387:new</id>
     <title>New meeting: City Council Meeting (2027-01-19 18:00)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -210,13 +210,6 @@
     <summary>City of Woodburn · 2027-01-11 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:9fd9089d2db5:new</id>
-    <title>New meeting: Community Diversity Engagement Committee Meeting (2027-01-07 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3543/overview"/>
-    <summary>City of Keizer · 2027-01-07 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:865fd7496297:new</id>
     <title>New meeting: Woodburn City Council Meeting (2026-12-28)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -264,26 +257,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3392/overview"/>
     <summary>City of Keizer · 2026-12-14 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer · On the agenda: Short and Long-Term Goal Progress</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c8c0de02fc9c:new</id>
-    <title>New meeting: Planning Commission Meeting (2026-12-10 18:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.woodburn-or.gov/Calendar.aspx?EID=558"/>
-    <summary>City of Woodburn · 2026-12-10 18:30 (PT) · City Hall, 270 Montgomery St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d93d4209f688:new</id>
-    <title>New meeting: Volunteer Coordinating Committee Meeting ~ CANCELLED (2026-12-10 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3554/overview"/>
-    <summary>City of Keizer · 2026-12-10 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d93d4209f688:cancelled</id>
-    <title>Cancelled: Volunteer Coordinating Committee Meeting ~ CANCELLED (2026-12-10 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3554/overview"/>
-    <summary>City of Keizer · 2026-12-10 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
 </feed>

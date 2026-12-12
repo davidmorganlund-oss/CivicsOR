@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-10T20:24:36-08:00</updated>
+  <updated>2026-12-11T20:11:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:61283bfbd6dd:new</id>
+    <title>New meeting: City Council Public Hearing &amp; Regular Meeting (2027-02-09 18:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=343"/>
+    <summary>City of Millersburg · 2027-02-09 18:00 (PT) · City Hall, 4222 NE Old Salem Road</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:f0b37c9c2894:new</id>
     <title>New meeting: City Council Special Meeting (2026-12-15 18:00)</title>
@@ -131,26 +138,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://sweethomeor.portal.civicclerk.com/event/2373/overview"/>
     <summary>City of Sweet Home · 2026-12-15 16:00 (PT) · City Hall,, 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c7e2da10cb38:new</id>
-    <title>New meeting: Library Board Meeting (2026-12-10 19:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityoflyons.org/events/library-board-meeting-2026-12-10/"/>
-    <summary>City of Lyons · 2026-12-10 19:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:91992b703db2:new</id>
-    <title>New meeting: Library Board Meeting (2026-12-10 16:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/1223/overview"/>
-    <summary>City of Sweet Home · 2026-12-10 16:30 (PT) · 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:91992b703db2:cancelled</id>
-    <title>Cancelled: Library Board Meeting (2026-12-10 16:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/1223/overview"/>
-    <summary>City of Sweet Home · 2026-12-10 16:30 (PT) · 3225 Main Street, Sweet Home</summary>
   </entry>
 </feed>

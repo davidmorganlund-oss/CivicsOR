@@ -3,60 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Multnomah County
 BEGIN:VEVENT
-UID:922122480a36@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261210T173000Z
-DTEND:20261210T183000Z
-SUMMARY:Board of County Commissioners meeting (Multnomah County)
-LOCATION:Multnomah Building\, Boardroom 100\, 501 SE Hawthorne Blvd.\, Port
- land (and online)
-URL:https://multco.us/info/about-board-meetings
-END:VEVENT
-BEGIN:VEVENT
-UID:df930e268ceb@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261210T180000Z
-DTEND:20261210T190000Z
-SUMMARY:Council meeting (Metro (regional government))
-LOCATION:Metro Regional Center\, Council chamber\; https://zoom.us/j/615079
- 992 (Webinar ID: 615079992) or 253-205-0468 (toll free)\, https://www.yout
- ube.com/@OregonMetro/streams
-URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3759&GID=641&
- G=7309CF62-5730-456F-B280-2DEB3B0BE132
-END:VEVENT
-BEGIN:VEVENT
-UID:aa3d4bfdb3ca@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261210T180000Z
-DTEND:20261210T190000Z
-SUMMARY:Council work session (Metro (regional government))
-LOCATION:Metro Regional Center\, Council Chamber\; https://zoom.us/j/615079
- 992 (Webinar ID: 615079992) or 253-205-0468 (toll free)\, https://www.yout
- ube.com/@OregonMetro/streams
-URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3760&GID=641&
- G=7309CF62-5730-456F-B280-2DEB3B0BE132
-END:VEVENT
-BEGIN:VEVENT
-UID:a17d6cbb8ae0@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261210T200000Z
-DTEND:20261210T210000Z
-SUMMARY:Board Policy Committee (Multnomah Education Service District)
-LOCATION:Virtual Via Zoom
-URL:https://meetings.boardbook.org/Public/Agenda/1538?meeting=778955
-END:VEVENT
-BEGIN:VEVENT
-UID:cb4c74a53dd4@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261210T210000Z
-DTEND:20261210T220000Z
-SUMMARY:Board Finance Committee (Multnomah Education Service District)
-LOCATION:Virtual Via Zoom
-URL:https://meetings.boardbook.org/Public/Agenda/1538?meeting=779021
-END:VEVENT
-BEGIN:VEVENT
 UID:935dd86f74a1@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261211T160000Z
 DTEND:20261211T170000Z
 SUMMARY:Board Policy Review Committee (Gresham-Barlow School District)
@@ -66,7 +14,7 @@ URL:https://meetings.boardbook.org/Public/Agenda/3214?meeting=779262
 END:VEVENT
 BEGIN:VEVENT
 UID:97a90c5a3dad@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261215T023000Z
 DTEND:20261215T033000Z
 SUMMARY:Business Meeting (Parkrose School District)
@@ -74,8 +22,20 @@ LOCATION:Parkrose School District Boardroom & Zoom\, 10636 NE Prescott St
 URL:https://meetings.boardbook.org/Public/Agenda/1541?meeting=782725
 END:VEVENT
 BEGIN:VEVENT
+UID:7a556a3de640@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20261215T180000Z
+DTEND:20261215T190000Z
+SUMMARY:Council meeting (Metro (regional government))
+LOCATION:Metro Regional Center\, Council chamber\; https://zoom.us/j/615079
+ 992 (Webinar ID: 615079992) or 253-205-0468 (toll free)\, https://www.yout
+ ube.com/@OregonMetro/streams
+URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3766&GID=641&
+ G=7309CF62-5730-456F-B280-2DEB3B0BE132
+END:VEVENT
+BEGIN:VEVENT
 UID:a48a5ce29872@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261215T180000Z
 DTEND:20261215T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -85,7 +45,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:e8009975bd59@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261216T000000Z
 DTEND:20261216T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -94,7 +54,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:53fd5410a26f@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -103,27 +63,39 @@ LOCATION:Gresham City Hall\, Council Chambers\, 1333 NW Eastman Pkwy. (and
 URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
-UID:de5374182aee@civicsor
-DTSTAMP:20261211T042436Z
+UID:fa1f6889e3f3@civicsor
+DTSTAMP:20261212T041134Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
-SUMMARY:Board regular meeting (online) (Multnomah Education Service Distric
- t)
-LOCATION:Online (Zoom)
-URL:https://www.multnomahesd.org/about-us/board/meetings
+SUMMARY:December Board Regular Session meeting (Multnomah Education Service
+  District)
+LOCATION:Virtual Via Zoom
+URL:https://meetings.boardbook.org/Public/Agenda/1538?meeting=780460
 END:VEVENT
 BEGIN:VEVENT
-UID:57f5065478d7@civicsor
-DTSTAMP:20261211T042436Z
+UID:0ccb695fed2c@civicsor
+DTSTAMP:20261212T041134Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
-SUMMARY:Board work session (Portland Public Schools)
-LOCATION:501 N. Dixon Street\, Portland
-URL:https://www.pps.net/board/board-of-education/board-main-page
+SUMMARY:Board Meeting (Portland Public Schools)
+LOCATION:McDaniel High School\, 2735 NE 82nd Ave
+URL:https://meetings.boardbook.org/Public/Agenda/915?meeting=782197
+END:VEVENT
+BEGIN:VEVENT
+UID:357125e60cdb@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20261216T190000Z
+DTEND:20261216T200000Z
+SUMMARY:SHS RPOC FY26 Annual Regional Report Subcommittee (Metro (regional 
+ government))
+LOCATION:Zoom Meeting ID: 985 0218 9385 Meeting password: 299787 Meeting ph
+ one: 971-247-1195 \, 888-475-4499\; https://zoom.us/j/98502189385
+URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3761&GID=641&
+ G=7309CF62-5730-456F-B280-2DEB3B0BE132
 END:VEVENT
 BEGIN:VEVENT
 UID:a561584ae6d0@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T010000Z
 DTEND:20261217T020000Z
 SUMMARY:Metro Policy Advisory Committee (MPAC) (Metro (regional government)
@@ -134,8 +106,18 @@ URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3763&GID=641&
  G=7309CF62-5730-456F-B280-2DEB3B0BE132
 END:VEVENT
 BEGIN:VEVENT
+UID:4b57d2a74d3c@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20261217T013000Z
+DTEND:20261217T023000Z
+SUMMARY:Audit Committee Meeting (Portland Public Schools)
+LOCATION:Dr. Matthew Prophet Education Center - Board Auditorium\, 501 N. D
+ ixon St
+URL:https://meetings.boardbook.org/Public/Agenda/915?meeting=780054
+END:VEVENT
+BEGIN:VEVENT
 UID:a666d84c49a7@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:City Council evening meeting (City of Portland)
@@ -144,18 +126,17 @@ LOCATION:City Hall\, Council Chambers\, 1221 SW Fourth Avenue\, Portland (a
 URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
-UID:90ceffc04f41@civicsor
-DTSTAMP:20261211T042436Z
+UID:73f1e084e125@civicsor
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
-SUMMARY:School Board business meeting (Reynolds School District)
-LOCATION:RSD Edgefield Campus\, Building I\, 2408 SW Halsey Street\, Troutd
- ale
-URL:https://www.reynolds.k12.or.us/schoolboard
+SUMMARY:Business Meeting (Reynolds School District)
+LOCATION:Building I\, Edgefield Campus\, 2408 SW Halsey Street
+URL:https://meetings.boardbook.org/Public/Agenda/1006?meeting=780479
 END:VEVENT
 BEGIN:VEVENT
 UID:79dd923dfceb@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T030000Z
 DTEND:20261217T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -163,27 +144,29 @@ LOCATION:Council Chambers\, 1300 NE Village Street
 URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2614
 END:VEVENT
 BEGIN:VEVENT
-UID:9b60c0db8a9d@civicsor
-DTSTAMP:20261211T042436Z
+UID:b6d2af775fcc@civicsor
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
-SUMMARY:Parks Advisory Committee (City of Troutdale)
-LOCATION:Troutdale Police Community Center - Kellogg Room\, 234 SW Kendall 
- Ct
-URL:https://www.troutdaleoregon.gov/Calendar.aspx?EID=706
+SUMMARY:Regular School Board Meeting (Corbett School District)
+LOCATION:CMS at Woodard Rd\, 31520 E Woodard Rd
+URL:https://meetings.boardbook.org/Public/Agenda/1554?meeting=782669
 END:VEVENT
 BEGIN:VEVENT
-UID:91e217127be9@civicsor
-DTSTAMP:20261211T042436Z
-DTSTART:20261217T030000Z
-DTEND:20261217T040000Z
-SUMMARY:School Board business meeting (Corbett School District)
-LOCATION:In person and on Zoom
-URL:https://corbett.k12.or.us/school-board/
+UID:4cb07b215947@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20261217T153000Z
+DTEND:20261217T163000Z
+SUMMARY:Joint Policy Advisory Committee on Transportation (JPACT) (Metro (r
+ egional government))
+LOCATION:https://zoom.us/j/91720995437 Webinar ID: 917 2099 5437 or +1 507 
+ 473 4847 (toll free)
+URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3762&GID=641&
+ G=7309CF62-5730-456F-B280-2DEB3B0BE132
 END:VEVENT
 BEGIN:VEVENT
 UID:8d74e8e2b0f8@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T173000Z
 DTEND:20261217T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
@@ -192,8 +175,20 @@ LOCATION:Multnomah Building\, Boardroom 100\, 501 SE Hawthorne Blvd.\, Port
 URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:4138464b6893@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20261217T180000Z
+DTEND:20261217T190000Z
+SUMMARY:Council meeting (Metro (regional government))
+LOCATION:Metro Regional Center\, Council chamber\; https://zoom.us/j/615079
+ 992 (Webinar ID: 615079992) or 253-205-0468 (toll free)\, https://www.yout
+ ube.com/@OregonMetro/streams
+URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3767&GID=641&
+ G=7309CF62-5730-456F-B280-2DEB3B0BE132
+END:VEVENT
+BEGIN:VEVENT
 UID:7c2252d65b5f@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261217T180000Z
 DTEND:20261217T190000Z
 SUMMARY:Council work session (Metro (regional government))
@@ -205,7 +200,7 @@ URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3772&GID=641&
 END:VEVENT
 BEGIN:VEVENT
 UID:2c3b371502b5@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261222T180000Z
 DTEND:20261222T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -215,7 +210,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:2d2050370a55@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261223T173000Z
 DTEND:20261223T183000Z
 SUMMARY:City Council meeting (City of Portland)
@@ -225,7 +220,7 @@ URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:711d2a4abc1d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261224T173000Z
 DTEND:20261224T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
@@ -235,7 +230,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:c6581a156cf9@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -245,7 +240,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:acc4fab0419e@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261230T173000Z
 DTEND:20261230T183000Z
 SUMMARY:City Council meeting (City of Portland)
@@ -255,7 +250,7 @@ URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:47214e703a96@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20261231T173000Z
 DTEND:20261231T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
@@ -265,7 +260,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ea30eb1f6dd0@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -275,7 +270,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:9654248bca2c@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -284,7 +279,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:683044f62614@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -294,7 +289,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:0ffb68f8d636@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270106T173000Z
 DTEND:20270106T183000Z
 SUMMARY:City Council meeting (City of Portland)
@@ -304,7 +299,7 @@ URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:a20ce31bce15@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270107T020000Z
 DTEND:20270107T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -313,7 +308,7 @@ URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2769
 END:VEVENT
 BEGIN:VEVENT
 UID:71cebb2c0dec@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270107T173000Z
 DTEND:20270107T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
@@ -323,7 +318,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:c0dcb2271eff@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270112T180000Z
 DTEND:20270112T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -333,7 +328,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:9fea167573f7@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270113T013000Z
 DTEND:20270113T023000Z
 SUMMARY:Library Advisory Board meeting (Multnomah County Library Advisory B
@@ -343,7 +338,7 @@ URL:https://multcolib.org/governance/library-advisory-board
 END:VEVENT
 BEGIN:VEVENT
 UID:0191a7b948cc@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Board meeting (Portland Public Schools)
@@ -352,7 +347,7 @@ URL:https://www.pps.net/board/board-of-education/board-main-page
 END:VEVENT
 BEGIN:VEVENT
 UID:49e4ed43e470@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270113T173000Z
 DTEND:20270113T183000Z
 SUMMARY:City Council meeting (City of Portland)
@@ -362,7 +357,7 @@ URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:c579dbe06adb@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270114T023000Z
 DTEND:20270114T033000Z
 SUMMARY:School Board meeting (Centennial School District)
@@ -371,7 +366,7 @@ URL:https://www.csd28j.org/boardmeetings
 END:VEVENT
 BEGIN:VEVENT
 UID:c2a2e7236feb@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270114T173000Z
 DTEND:20270114T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
@@ -381,7 +376,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:b6f99ecb269f@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270119T180000Z
 DTEND:20270119T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -391,7 +386,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6e01a5ab2c@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -400,7 +395,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:5accacb02051@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -410,7 +405,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:420f78203568@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:Board regular meeting (online) (Multnomah Education Service Distric
@@ -420,7 +415,7 @@ URL:https://www.multnomahesd.org/about-us/board/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:8a965fcaa2d6@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T020000Z
 DTEND:20270121T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -429,7 +424,7 @@ URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2781
 END:VEVENT
 BEGIN:VEVENT
 UID:ca6ef59d144d@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:City Council evening meeting (City of Portland)
@@ -438,8 +433,18 @@ LOCATION:City Hall\, Council Chambers\, 1221 SW Fourth Avenue\, Portland (a
 URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
+UID:a9ad13345728@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20270121T030000Z
+DTEND:20270121T040000Z
+SUMMARY:Parks Advisory Committee (City of Troutdale)
+LOCATION:Troutdale Police Community Center - Kellogg Room\, 234 SW Kendall 
+ Ct
+URL:https://www.troutdaleoregon.gov/Calendar.aspx?EID=706
+END:VEVENT
+BEGIN:VEVENT
 UID:b1528fafbbfd@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:School Board business meeting (Corbett School District)
@@ -448,7 +453,7 @@ URL:https://corbett.k12.or.us/school-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:b03b4fe55053@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270121T173000Z
 DTEND:20270121T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
@@ -458,7 +463,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:7da175d4c450@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270126T180000Z
 DTEND:20270126T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -468,7 +473,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:02a3d129bd21@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:Board work session (Portland Public Schools)
@@ -477,7 +482,7 @@ URL:https://www.pps.net/board/board-of-education/board-main-page
 END:VEVENT
 BEGIN:VEVENT
 UID:fec11f49b3ed@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270127T173000Z
 DTEND:20270127T183000Z
 SUMMARY:City Council meeting (City of Portland)
@@ -487,7 +492,7 @@ URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac72555b6f4@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:School Board business meeting (Reynolds School District)
@@ -497,7 +502,7 @@ URL:https://www.reynolds.k12.or.us/schoolboard
 END:VEVENT
 BEGIN:VEVENT
 UID:aafa3650d0b7@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270128T023000Z
 DTEND:20270128T033000Z
 SUMMARY:Board work session (online) (Centennial School District)
@@ -506,7 +511,7 @@ URL:https://www.csd28j.org/boardmeetings
 END:VEVENT
 BEGIN:VEVENT
 UID:a4f8bd44e248@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270128T173000Z
 DTEND:20270128T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
@@ -516,7 +521,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ce519407b6dc@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270202T180000Z
 DTEND:20270202T190000Z
 SUMMARY:Board of County Commissioners briefing (Multnomah County)
@@ -526,7 +531,7 @@ URL:https://multco.us/info/about-board-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:4f4fec61b76a@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270203T000000Z
 DTEND:20270203T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -535,7 +540,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:5bca0dc5cec0@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -545,7 +550,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:8ed51ebe8b8e@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:Board meeting (Portland Public Schools)
@@ -554,7 +559,7 @@ URL:https://www.pps.net/board/board-of-education/board-main-page
 END:VEVENT
 BEGIN:VEVENT
 UID:74a5b6294ae6@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270203T173000Z
 DTEND:20270203T183000Z
 SUMMARY:City Council meeting (City of Portland)
@@ -564,7 +569,7 @@ URL:https://www.portland.gov/council/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:43cf57f4daf0@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270204T020000Z
 DTEND:20270204T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -573,12 +578,32 @@ URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2770
 END:VEVENT
 BEGIN:VEVENT
 UID:e91ac80e7e1f@civicsor
-DTSTAMP:20261211T042436Z
+DTSTAMP:20261212T041134Z
 DTSTART:20270204T173000Z
 DTEND:20270204T183000Z
 SUMMARY:Board of County Commissioners meeting (Multnomah County)
 LOCATION:Multnomah Building\, Boardroom 100\, 501 SE Hawthorne Blvd.\, Port
  land (and online)
 URL:https://multco.us/info/about-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:5a067e61222e@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20270209T180000Z
+DTEND:20270209T190000Z
+SUMMARY:Board of County Commissioners briefing (Multnomah County)
+LOCATION:Multnomah Building\, Boardroom 100\, 501 SE Hawthorne Blvd.\, Port
+ land (and online)
+URL:https://multco.us/info/about-board-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:ce6ebfcb4fda@civicsor
+DTSTAMP:20261212T041134Z
+DTSTART:20270210T013000Z
+DTEND:20270210T023000Z
+SUMMARY:Library Advisory Board meeting (Multnomah County Library Advisory B
+ oard)
+LOCATION:Online\; some meetings are held at a library
+URL:https://multcolib.org/governance/library-advisory-board
 END:VEVENT
 END:VCALENDAR
