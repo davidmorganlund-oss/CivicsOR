@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-11T20:11:34-08:00</updated>
+  <updated>2026-12-12T18:54:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:454154901a5e:new</id>
+    <title>New meeting: Museum Advisory Board Meeting (2027-02-10 17:30)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2278/overview"/>
+    <summary>City of Independence · 2027-02-10 17:30 (PT) · Museum Meeting Room</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:1cd7edcd16d7:new</id>
     <title>New meeting: City Council Meeting (2027-02-09 18:30)</title>

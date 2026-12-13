@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-11T20:11:34-08:00</updated>
+  <updated>2026-12-12T18:54:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:a2eb527e8b02:new</id>
+    <title>New meeting: Citizenship Class (2027-02-10 18:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://cornelius-or.libcal.com/event/18052790"/>
+    <summary>Cornelius Public Library · 2027-02-10 18:00 (PT) · Walters Community Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d10493a0737f:new</id>
+    <title>New meeting: Citizenship Class | Clase de Ciudadanía (2027-02-10 18:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674da"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-10 18:00 (PT) · Cornelius Public Library, 1370 N Adair St, Cornelius</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a774f230afd1:new</id>
+    <title>New meeting: Citizenship Class (Mission: Citizen) (2027-02-10 17:30)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b0e041b12cb570045099960"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-10 17:30 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:579c62f64195:new</id>
     <title>New meeting: BCC Work Session (2027-02-09 11:00)</title>

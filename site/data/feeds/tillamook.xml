@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-11T20:11:34-08:00</updated>
+  <updated>2026-12-12T18:54:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:22e55ca64b6a:new</id>
+    <title>New meeting: City Council Meeting (2027-02-10 18:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://rockawaybeachor.portal.civicclerk.com/event/2758/overview"/>
+    <summary>City of Rockaway Beach · 2027-02-10 18:00 (PT) · Rockaway Beach City Hall, 276 S Hwy 101, Rockaway Beach</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b90f932232f3:new</id>
+    <title>New meeting: City Council Workshop (2027-02-10 16:30)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://rockawaybeachor.portal.civicclerk.com/event/2745/overview"/>
+    <summary>City of Rockaway Beach · 2027-02-10 16:30 (PT) · Rockaway Beach City Hall, 276 S Hwy 101, Rockaway Beach</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:91ff4f9aa0b7:agenda</id>
     <title>Agenda posted: Planning Commission Meeting (2026-12-17 17:00)</title>

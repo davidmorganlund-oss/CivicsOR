@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-11T20:11:34-08:00</updated>
+  <updated>2026-12-12T18:54:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:b269c19d1c18:new</id>
+    <title>New meeting: BCC Work Session &amp; Regular Meeting (2027-02-10 17:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=372"/>
+    <summary>Clatsop County · 2027-02-10 17:00 (PT) · Judge Guy Boyington Building, 857 Commercial Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:acfd7998939d:new</id>
     <title>New meeting: City Commission Meeting 2027.02.09 (2027-02-09 18:00)</title>

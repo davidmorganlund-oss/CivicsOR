@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-11T20:11:34-08:00</updated>
+  <updated>2026-12-12T18:54:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:83ca83e9c65a:new</id>
+    <title>New meeting: Urban Area Planning Commission (2027-02-10 18:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4461"/>
+    <summary>City of Grants Pass · 2027-02-10 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a63121765bb2:new</id>
     <title>New meeting: Committee on Public Art (2027-02-09 17:30)</title>

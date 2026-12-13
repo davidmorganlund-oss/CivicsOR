@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-11T20:11:34-08:00</updated>
+  <updated>2026-12-12T18:54:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:90efdac03aa1:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-10 18:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/1723/overview"/>
+    <summary>City of Toledo · 2027-02-10 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:70569a62d044:agenda</id>
     <title>Agenda posted: City Council Executive Session (2026-12-16 20:00)</title>
@@ -96,20 +103,6 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=927"/>
     <summary>Lincoln County · 2027-02-03 10:00 (PT) · In the Board of Commissioners' chambers on the first floor of the Lincoln County Courthouse., Lincoln County Courthouse, 225 W Olive Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f68712b7c3a0:new</id>
-    <title>New meeting: Notice of Possible Quorum - Adult Holiday Party (2026-12-11 18:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/2723/overview"/>
-    <summary>City of Toledo · 2026-12-11 18:00 (PT) · 173 NW 7th Street, Toledo · On the agenda: This is to inform the public of a possible quorum at the Adult Holiday Party held at the Toledo Public Library, 173 NW 7th, Toledo, OR…; NO CITY BUSINESS WILL BE DISCUSSED</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f68712b7c3a0:agenda</id>
-    <title>Agenda posted: Notice of Possible Quorum - Adult Holiday Party (2026-12-11 18:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/2723/files/agenda/6694"/>
-    <summary>City of Toledo · 2026-12-11 18:00 (PT) · 173 NW 7th Street, Toledo · On the agenda: This is to inform the public of a possible quorum at the Adult Holiday Party held at the Toledo Public Library, 173 NW 7th, Toledo, OR…; NO CITY BUSINESS WILL BE DISCUSSED</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c4bb34ecba36:agenda</id>

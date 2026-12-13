@@ -2,15 +2,4 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Oregon Legislature
-BEGIN:VEVENT
-UID:cd2d079f344e@civicsor
-DTSTAMP:20261212T041134Z
-DTSTART:20261211T210000Z
-DTEND:20261211T220000Z
-SUMMARY:Joint Task Force on Municipal Solid Waste in the Willamette Valley 
- (Oregon Legislature)
-LOCATION:Virtual HR 50
-URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFMSW/Overvie
- w
-END:VEVENT
 END:VCALENDAR

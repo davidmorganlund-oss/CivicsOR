@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-11T20:11:34-08:00</updated>
+  <updated>2026-12-12T18:54:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:bc3312e4ffeb:new</id>
+    <title>New meeting: 2027-02-10 Joint Session with City Council/Park Commission Business Meeting (2027-02-10 17:30)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1611/overview"/>
+    <summary>City of Ashland · 2027-02-10 17:30 (PT) · 1175 E Main Street, Ashland</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:f11a52ebe56d:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-09 19:00)</title>
