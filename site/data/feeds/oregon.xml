@@ -4,21 +4,105 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-12T18:54:16-08:00</updated>
+  <updated>2026-12-13T18:29:09-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:bded869f30c8:new</id>
+    <title>New meeting: Library Board Meeting (2027-02-11 19:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://www.cityoflyons.org/events/library-board-meeting-2027-02-11/"/>
+    <summary>City of Lyons · 2027-02-11 19:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:28a80149a9f7:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-11 18:30)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://www.woodburn-or.gov/Calendar.aspx?EID=560"/>
+    <summary>City of Woodburn · 2027-02-11 18:30 (PT) · City Hall, 270 Montgomery St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ceda4800ed58:new</id>
+    <title>New meeting: City Council Meeting (2027-02-11 18:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=845"/>
+    <summary>City of Central Point · 2027-02-11 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:42cb8a723be5:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-11 18:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://www.cityofgearhart.com/Calendar.aspx?EID=626"/>
+    <summary>City of Gearhart · 2027-02-11 18:00 (PT) · Gearhart City Hall, 698 Pacific Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9f9179be6be4:new</id>
+    <title>New meeting: Volunteer Coordinating Committee Meeting (2027-02-11 18:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3556/overview"/>
+    <summary>City of Keizer · 2027-02-11 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7266a2375a72:new</id>
+    <title>New meeting: Budget Committee (2027-02-11 18:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3560/overview"/>
+    <summary>City of Wilsonville · 2027-02-11 18:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:2c6c102105e3:new</id>
+    <title>New meeting: Citizenship Class (2027-02-11 17:30)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a90"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-11 17:30 (PT) · Hillsboro Public Library, Brookwood, 2850 NE Brookwood Pkwy, Hillsboro</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e879be14e2d4:new</id>
+    <title>New meeting: Historical Buildings and Sites Commission (2027-02-11 17:15)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4566"/>
+    <summary>City of Grants Pass · 2027-02-11 17:15 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:43dc3b138029:new</id>
+    <title>New meeting: Climate and Environment Policy Advisory Committee (CEPAC) Meeting (2027-02-11 17:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1534/overview"/>
+    <summary>City of Ashland · 2027-02-11 17:00 (PT) · 51 Winburn Way, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5522b71043f5:new</id>
+    <title>New meeting: Parks Advisory Committee (2027-02-11 15:30)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5034"/>
+    <summary>City of Grants Pass · 2027-02-11 15:30 (PT) · Ridge Conference Room, 101 NW A Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:26464655f92f:new</id>
+    <title>New meeting: Finance Committee Meeting (2027-02-11 14:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/1174/overview"/>
+    <summary>City of Yachats · 2027-02-11 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8f4e54216253:new</id>
+    <title>New meeting: Board of Commissioners Formal Session (2027-02-11 10:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=808"/>
+    <summary>Yamhill County · 2027-02-11 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:242c774f4ee8:cancelled</id>
+    <title>Cancelled: Citizenship Class (2026-12-15 17:30)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://cedarmillbethany.libcal.com/event/17162083"/>
+    <summary>Cedar Mill &amp; Bethany Community Libraries · 2026-12-15 17:30 (PT) · Bethany Library, Annex</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a5d2804d00e5:new</id>
     <title>New meeting: Natural Resources Committee (2027-02-10 18:30)</title>
     <updated>2026-12-12T12:00:00Z</updated>
     <link href="https://oregoncityor.portal.civicclerk.com/event/3600/overview"/>
     <summary>City of Oregon City · 2027-02-10 18:30 (PT) · 695 Warner Parrott Rd, Oregon City</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:83ca83e9c65a:new</id>
-    <title>New meeting: Urban Area Planning Commission (2027-02-10 18:00)</title>
-    <updated>2026-12-12T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4461"/>
-    <summary>City of Grants Pass · 2027-02-10 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1c473700176e:new</id>
@@ -35,18 +119,25 @@
     <summary>City of Rockaway Beach · 2027-02-10 18:00 (PT) · Rockaway Beach City Hall, 276 S Hwy 101, Rockaway Beach</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:90efdac03aa1:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-10 18:00)</title>
-    <updated>2026-12-12T12:00:00Z</updated>
-    <link href="https://toledoor.portal.civicclerk.com/event/1723/overview"/>
-    <summary>City of Toledo · 2027-02-10 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:64d0c04efa32:new</id>
     <title>New meeting: Planning Commission (2027-02-10 18:00)</title>
     <updated>2026-12-12T12:00:00Z</updated>
     <link href="https://wilsonvilleor.portal.civicclerk.com/event/3412/overview"/>
     <summary>City of Wilsonville · 2027-02-10 18:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:83ca83e9c65a:new</id>
+    <title>New meeting: Urban Area Planning Commission (2027-02-10 18:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4461"/>
+    <summary>City of Grants Pass · 2027-02-10 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:90efdac03aa1:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-10 18:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/1723/overview"/>
+    <summary>City of Toledo · 2027-02-10 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:a2eb527e8b02:new</id>
@@ -63,13 +154,6 @@
     <summary>Washington County Cooperative Library Services · 2027-02-10 18:00 (PT) · Cornelius Public Library, 1370 N Adair St, Cornelius</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:bc3312e4ffeb:new</id>
-    <title>New meeting: 2027-02-10 Joint Session with City Council/Park Commission Business Meeting (2027-02-10 17:30)</title>
-    <updated>2026-12-12T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1611/overview"/>
-    <summary>City of Ashland · 2027-02-10 17:30 (PT) · 1175 E Main Street, Ashland</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:454154901a5e:new</id>
     <title>New meeting: Museum Advisory Board Meeting (2027-02-10 17:30)</title>
     <updated>2026-12-12T12:00:00Z</updated>
@@ -82,6 +166,13 @@
     <updated>2026-12-12T12:00:00Z</updated>
     <link href="https://wccls.bibliocommons.com/events/6b0e041b12cb570045099960"/>
     <summary>Washington County Cooperative Library Services · 2027-02-10 17:30 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bc3312e4ffeb:new</id>
+    <title>New meeting: 2027-02-10 Joint Session with City Council/Park Commission Business Meeting (2027-02-10 17:30)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1611/overview"/>
+    <summary>City of Ashland · 2027-02-10 17:30 (PT) · 1175 E Main Street, Ashland</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:b269c19d1c18:new</id>
@@ -1029,20 +1120,6 @@
     <summary>City of Warrenton · 2026-12-14 10:00 (PT) · 225 S. Main, Warrenton · On the agenda: Under the authority of ORS 192.660(2)(h); to consult with counsel concerning the legal rights and duties of a public body with regard to…</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:3f6dd1bbba77:new</id>
-    <title>New meeting: Community Park Cleanup (2026-12-12 09:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/4339/overview"/>
-    <summary>City of Independence · 2026-12-12 09:00 (PT) · Riverview Park · On the agenda: Community Park Cleanup The City is holding a Community Park Cleanup on Saturday, December 12, from 9 a.m. to noon at Riverview Park. This…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3f6dd1bbba77:agenda</id>
-    <title>Agenda posted: Community Park Cleanup (2026-12-12 09:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/4339/files/agenda/10812"/>
-    <summary>City of Independence · 2026-12-12 09:00 (PT) · Riverview Park · On the agenda: Community Park Cleanup The City is holding a Community Park Cleanup on Saturday, December 12, from 9 a.m. to noon at Riverview Park. This…</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:53692319146e:new</id>
     <title>New meeting: Citizenship Class (SOAR) (2027-02-06 11:00)</title>
     <updated>2026-12-08T12:00:00Z</updated>
@@ -1328,82 +1405,5 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
     <summary>Eugene School District 4J · 2027-02-03 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:63c7f6805f1d:new</id>
-    <title>New meeting: Citizenship Class (Mission: Citizen) (2027-02-03 17:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995f"/>
-    <summary>Washington County Cooperative Library Services · 2027-02-03 17:30 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:479a4f6dc41c:new</id>
-    <title>New meeting: Historic Preservation Advisory Commission Meeting (2027-02-03 16:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1427/overview"/>
-    <summary>City of Ashland · 2027-02-03 16:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f218db5877c8:new</id>
-    <title>New meeting: BCC Work Session (2027-02-03 10:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=343"/>
-    <summary>Clatsop County · 2027-02-03 10:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5ac2b01eb5fb:new</id>
-    <title>New meeting: Board of Commissioners Meeting (2027-02-03 10:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=927"/>
-    <summary>Lincoln County · 2027-02-03 10:00 (PT) · In the Board of Commissioners' chambers on the first floor of the Lincoln County Courthouse., Lincoln County Courthouse, 225 W Olive Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:babb5957f802:new</id>
-    <title>New meeting: Board of Commissioners Meeting - Public Meeting (2027-02-03 09:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.umatillacounty.gov/"/>
-    <summary>Umatilla County · 2027-02-03 09:00 (PT) · 214 SE 4th St, Pendleton, OR 97801, USA, Courthouse-1-North-Room 130</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5f151d3af34d:new</id>
-    <title>New meeting: Work Session of the School Board (2026-12-15 17:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://calendar.google.com/calendar/embed?src=seasidek12.org_5346hknh2p1rcccrkqijhmp3fg%40group.calendar.google.com"/>
-    <summary>Seaside School District · 2026-12-15 17:00 (PT) · 2600 Spruce Drive, Suite 200 - Secondary School Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5f87d688bb9a:new</id>
-    <title>New meeting: City Council Meeting (2027-02-02 19:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://boardmanor.portal.civicclerk.com/event/28/overview"/>
-    <summary>City of Boardman · 2027-02-02 19:00 (PT) · 200 City Circle Center, Boardman</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7d126d2499a9:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-02 19:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.brookings.or.us/Calendar.aspx?EID=2704"/>
-    <summary>City of Brookings · 2027-02-02 19:00 (PT) · City Hall, 898 Elk Drive</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:56fbaa4e2af2:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-02 18:30)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1226"/>
-    <summary>City of Veneta · 2027-02-02 18:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:42e5f88148a1:new</id>
-    <title>New meeting: Planning Commission Public Hearing &amp; Regular Meeting (2027-02-02 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=442"/>
-    <summary>City of Millersburg · 2027-02-02 18:00 (PT) · 4222 NE Old Salem Road</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:cdc959439a5d:new</id>
-    <title>New meeting: Planning Commission (2027-02-02 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=894"/>
-    <summary>City of Central Point · 2027-02-02 18:00 (PT)</summary>
   </entry>
 </feed>

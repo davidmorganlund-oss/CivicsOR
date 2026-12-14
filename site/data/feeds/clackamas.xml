@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-12T18:54:16-08:00</updated>
+  <updated>2026-12-13T18:29:09-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:7266a2375a72:new</id>
+    <title>New meeting: Budget Committee (2027-02-11 18:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3560/overview"/>
+    <summary>City of Wilsonville · 2027-02-11 18:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a5d2804d00e5:new</id>
     <title>New meeting: Natural Resources Committee (2027-02-10 18:30)</title>
