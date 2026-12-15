@@ -163,7 +163,7 @@ G["your-school-board"] = dict(
   </ul>
 """,
     sources=[("https://ballotpedia.org/Rules_governing_school_board_election_dates_and_timing_in_Oregon", "School board election dates in Oregon (Ballotpedia)"),
-             ("https://sos.oregon.gov/elections/Pages/candidate-filing-district-sel-190.aspx", "District candidate filing, form SEL 190 (Oregon Secretary of State)"),
+             ("https://sos.oregon.gov/elections/Documents/SEL190.pdf", "District candidate filing, form SEL 190 (Oregon Secretary of State)"),
              ("https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/candidate-filing-window-opens-today-new-deadlines", "Earlier filing deadline for elected incumbents (Oregon Secretary of State)"),
              ("https://sos.oregon.gov/elections/Pages/registration.aspx", "Register to vote: who can register (Oregon Secretary of State)"),
              ("https://www.oregonlegislature.gov/bills_laws/ors/ors332.html", "ORS chapter 332, local administration of education (Oregon Legislature)"),
