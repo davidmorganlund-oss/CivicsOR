@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-13T18:29:09-08:00</updated>
+  <updated>2026-12-15T00:39:58-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:88f8d7d8995a:new</id>
+    <title>New meeting: Citizenship Class (SOAR) (2027-02-13 11:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f87"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-13 11:00 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:2c6c102105e3:new</id>
     <title>New meeting: Citizenship Class (2027-02-11 17:30)</title>

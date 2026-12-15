@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-13T18:29:09-08:00</updated>
+  <updated>2026-12-15T00:39:58-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:cdf57ea1f5d9:new</id>
+    <title>New meeting: Council Community Connection (2027-02-12 10:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5237"/>
+    <summary>City of Grants Pass · 2027-02-12 10:00 (PT) · The Lonely Pine, 130 SE G Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:e879be14e2d4:new</id>
     <title>New meeting: Historical Buildings and Sites Commission (2027-02-11 17:15)</title>
@@ -208,19 +215,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5416"/>
     <summary>City of Grants Pass · 2026-12-15 15:30 (PT) · Police Department Headquarters, 726 NE 7th Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:59c4e10bb826:new</id>
-    <title>New meeting: Urban Tree Advisory Committee (2026-12-14 18:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4617"/>
-    <summary>City of Grants Pass · 2026-12-14 18:30 (PT) · Ridge Conference Room, 101 NW A Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:92fec9677433:new</id>
-    <title>New meeting: City Council Workshop and Special Meeting in Executive Session (2026-12-14 11:45)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4996"/>
-    <summary>City of Grants Pass · 2026-12-14 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
 </feed>

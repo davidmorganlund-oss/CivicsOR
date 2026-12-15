@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-13T18:29:09-08:00</updated>
+  <updated>2026-12-15T00:39:58-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:72d60427e5c9:new</id>
+    <title>New meeting: City Commission Special Meeting 2026.12.16 (2026-12-16 09:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/6229/overview"/>
+    <summary>City of Warrenton · 2026-12-16 09:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Consideration of Temporary Road Closure — SW 9th St Catch Basin Repair</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:72d60427e5c9:agenda</id>
+    <title>Agenda posted: City Commission Special Meeting 2026.12.16 (2026-12-16 09:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/6229/files/agenda/7459"/>
+    <summary>City of Warrenton · 2026-12-16 09:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Consideration of Temporary Road Closure — SW 9th St Catch Basin Repair</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:42cb8a723be5:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-11 18:00)</title>
@@ -47,27 +61,6 @@
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/4195/overview"/>
     <summary>City of Warrenton · 2027-02-08 16:00 (PT) · 225 S Main Ave, Warrenton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1a59f65fb48d:agenda</id>
-    <title>Agenda posted: City Commission Special Meeting 2026.12.14 (2026-12-14 10:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/6228/files/agenda/6457"/>
-    <summary>City of Warrenton · 2026-12-14 10:00 (PT) · 225 S. Main, Warrenton · On the agenda: Under the authority of ORS 192.660(2)(h); to consult with counsel concerning the legal rights and duties of a public body with regard to…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1d84892b274e:agenda</id>
-    <title>Agenda posted: Parks Advisory Board Meeting (2026-12-14 16:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/1162/files/agenda/6448"/>
-    <summary>City of Warrenton · 2026-12-14 16:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Carruther's Sand Volleyball Court; Election of Parks Advisory Board Chairperson; Quincy &amp; Bessie Robinson Community Park Sign Update</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1a59f65fb48d:new</id>
-    <title>New meeting: City Commission Special Meeting 2026.12.14 (2026-12-14 10:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/6228/overview"/>
-    <summary>City of Warrenton · 2026-12-14 10:00 (PT) · 225 S. Main, Warrenton · On the agenda: Under the authority of ORS 192.660(2)(h); to consult with counsel concerning the legal rights and duties of a public body with regard to…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6e071f5b79dd:new</id>
@@ -278,26 +271,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/31/overview"/>
     <summary>City of Warrenton · 2026-12-22 18:00 (PT) · City Hall, 225 S. Main, Warrenton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f0a83e316147:new</id>
-    <title>New meeting: City Council Meeting (2026-12-14 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1179"/>
-    <summary>City of Seaside · 2026-12-14 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:17ed2789cb72:new</id>
-    <title>New meeting: City Council Work Session (2026-12-14 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1199"/>
-    <summary>City of Seaside · 2026-12-14 17:00 (PT) · 989 Broadway</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1d84892b274e:new</id>
-    <title>New meeting: Parks Advisory Board Meeting (2026-12-14 16:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://warrentonor.portal.civicclerk.com/event/1162/overview"/>
-    <summary>City of Warrenton · 2026-12-14 16:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Carruther's Sand Volleyball Court; Election of Parks Advisory Board Chairperson; Quincy &amp; Bessie Robinson Community Park Sign Update</summary>
   </entry>
 </feed>
