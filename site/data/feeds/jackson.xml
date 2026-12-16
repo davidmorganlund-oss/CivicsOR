@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T21:01:50-08:00</updated>
+  <updated>2026-12-16T12:17:43-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:25e1de12df8a:new</id>
+    <title>New meeting: City Council Special Meeting (2026-12-22 16:00)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1668/overview"/>
+    <summary>City of Ashland · 2026-12-22 16:00 (PT) · Council Chambers, 1175 E Main Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:83b42a5ccb58:new</id>
     <title>New meeting: City Council Business Meeting (2027-02-02 18:00)</title>
@@ -119,20 +126,6 @@
     <summary>City of Talent · 2026-12-16 18:00 (PT) · Community Center - Dining Room and Zoom, 104 East Main Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:2885f9483011:new</id>
-    <title>New meeting: City Council Work Session Meeting (2026-12-15 12:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3328"/>
-    <summary>City of Jacksonville · 2026-12-15 12:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2885f9483011:cancelled</id>
-    <title>Cancelled: City Council Work Session Meeting (2026-12-15 12:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3328"/>
-    <summary>City of Jacksonville · 2026-12-15 12:00 (PT)</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:c8fbbecf38c7:new</id>
     <title>New meeting: State of the City (2027-01-20 17:30)</title>
     <updated>2026-12-10T12:00:00Z</updated>
@@ -145,13 +138,6 @@
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1635/overview"/>
     <summary>City of Ashland · 2027-01-20 16:30 (PT) · Pioneer Hall , 73 Winburn Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:069d7fd8f41c:agenda</id>
-    <title>Agenda posted: City Council Business Meeting (2026-12-15 18:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1074/files/agenda/3842"/>
-    <summary>City of Ashland · 2026-12-15 18:00 (PT) · Council Chambers · On the agenda: Appeal of Planning Commission denial of a request for a Water Resource Protection Zone Hardship Exception to the 30-foot Water Resource…; Second Reading for Ordinance 3316 Amending AMC 2.04 Rules of City Council; Resolution 2026-32 Adopting Surcharge for BPA Rate Increase due to State Spillway Restrictions</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:d410f3c34a04:new</id>
@@ -453,12 +439,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://jcls.libcal.com/event/17461411"/>
     <summary>Jackson County Library District · 2026-12-16 16:00 (PT) · Medford Library, Board Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:069d7fd8f41c:new</id>
-    <title>New meeting: City Council Business Meeting (2026-12-15 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1074/overview"/>
-    <summary>City of Ashland · 2026-12-15 18:00 (PT) · Council Chambers · On the agenda: Appeal of Planning Commission denial of a request for a Water Resource Protection Zone Hardship Exception to the 30-foot Water Resource…; Second Reading for Ordinance 3316 Amending AMC 2.04 Rules of City Council; Resolution 2026-32 Adopting Surcharge for BPA Rate Increase due to State Spillway Restrictions</summary>
   </entry>
 </feed>

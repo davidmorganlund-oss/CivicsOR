@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T21:01:50-08:00</updated>
+  <updated>2026-12-16T12:17:43-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:a1481e79f475:new</id>
+    <title>New meeting: City Council Workshop, League of Oregon Cities Training (2027-01-11 11:45)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5667"/>
+    <summary>City of Grants Pass · 2027-01-11 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:cdf57ea1f5d9:new</id>
     <title>New meeting: Council Community Connection (2027-02-12 10:00)</title>
@@ -208,12 +215,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5020"/>
     <summary>City of Grants Pass · 2026-12-16 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:652adc88fb4f:new</id>
-    <title>New meeting: Public Safety Advisory Committee (2026-12-15 15:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5416"/>
-    <summary>City of Grants Pass · 2026-12-15 15:30 (PT) · Police Department Headquarters, 726 NE 7th Street</summary>
   </entry>
 </feed>
