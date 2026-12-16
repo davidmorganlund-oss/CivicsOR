@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T00:39:58-08:00",
+ "generated": "2026-12-15T21:01:50-08:00",
  "events": [
   {
    "id": "5c35594c1b87",
@@ -303,7 +303,7 @@
    "url": "https://calendar.google.com/calendar/embed?src=seasidek12.org_5346hknh2p1rcccrkqijhmp3fg%40group.calendar.google.com",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "1a615add0867",
@@ -322,24 +322,6 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
-  },
-  {
-   "id": "242c774f4ee8",
-   "title": "Citizenship Class",
-   "host": "Cedar Mill & Bethany Community Libraries",
-   "source": "cedar-mill-bethany-libraries",
-   "area": "countywide",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "library",
-   "start": "2026-12-15T17:30:00-08:00",
-   "end": "2026-12-15T19:30:00-08:00",
-   "all_day": false,
-   "location": "Bethany Library, Annex",
-   "url": "https://cedarmillbethany.libcal.com/event/17162083",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": true
   },
   {
    "id": "155444124688",
@@ -825,7 +807,7 @@
    "tz": "PT",
    "category": "council",
    "start": "2026-12-16T09:00:00-08:00",
-   "end": "2026-12-16T11:00:00-08:00",
+   "end": "2026-12-16T13:00:00-08:00",
    "all_day": false,
    "location": "Courthouse-1-North-Room 130",
    "url": "https://www.umatillacounty.gov/",
@@ -1986,6 +1968,24 @@
    "cancelled": false
   },
   {
+   "id": "08509b5616a9",
+   "title": "Parks Committee Meeting",
+   "host": "City of Jacksonville",
+   "source": "jacksonville",
+   "area": "Jacksonville",
+   "county": "Jackson",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-17T13:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall Conference Room, 206 N Fifth St",
+   "url": "https://www.jacksonvilleor.us/Calendar.aspx?EID=3329",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "6b8ac7d81756",
    "title": "Public Advisory Committee - Balancing Working Lands and Energy",
    "host": "Crook County",
@@ -2024,9 +2024,13 @@
    "all_day": false,
    "location": "Remote via Zoom",
    "url": "https://wilsonvilleor.portal.civicclerk.com/event/3712/overview",
-   "agenda_url": "",
+   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/3712/files/agenda/6306",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "2027 Event Planning"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "552b3cc12af5",
@@ -2060,7 +2064,7 @@
    "all_day": false,
    "location": "Remote via Zoom",
    "url": "https://wilsonvilleor.portal.civicclerk.com/event/3713/overview",
-   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/3713/files/agenda/6293",
+   "agenda_url": "https://wilsonvilleor.portal.civicclerk.com/event/3713/files/agenda/6304",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -2082,6 +2086,24 @@
    "all_day": false,
    "location": "",
    "url": "https://www.co.lincoln.or.us/Calendar.aspx?EID=2729",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "73511b299325",
+   "title": "Policy Committee Meeting",
+   "host": "Portland Public Schools",
+   "source": "portland-public-schools",
+   "area": "Portland",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-17T15:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Dr. Matthew Prophet Education Center, 501 N. Dixon St.",
+   "url": "https://meetings.boardbook.org/Public/Agenda/915?meeting=783265",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -2169,9 +2191,16 @@
    "all_day": false,
    "location": "Siskiyou Room - 51 Winburn Way, ASHLAND",
    "url": "https://ashlandor.portal.civicclerk.com/event/1408/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ashlandor.portal.civicclerk.com/event/1408/files/agenda/3852",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Welcome & Announcements",
+    "Quorum confirmation",
+    "Labor Acknowledgment - We also pause to recognize and acknowledge the labor upon which our country, state, and institutions are built. We\u2026"
+   ],
+   "highlights_more": 3,
+   "agenda_text": "Welcome & Announcements \u00b7 Quorum confirmation \u00b7 Labor Acknowledgment - We also pause to recognize and acknowledge the labor upon which our country, state, and institutions are built. We\u2026 \u00b7 We will celebrate Committee Accomplishments before the State of the City on January 20th. The State of the City will be held on January 20\u2026 \u00b7 PAAC accomplishments for 2026 - Reflection, Celebration, and Thanks \u00b7 2027 Workplan & Strategy Update Materials from the Oregon Arts & Culture Conference and awards as input for planning: Here are the two\u2026"
   },
   {
    "id": "91ff4f9aa0b7",
@@ -2364,7 +2393,32 @@
    "agenda_text": "Field Trip Report \u00b7 Student Enrollment \u00b7 Future Agenda Items \u00b7 Upcoming Board Events & Activities"
   },
   {
-   "id": "c6e1a8895229",
+   "id": "22a8d267fcdf",
+   "title": "Regular Meeting",
+   "host": "North Wasco County School District",
+   "source": "north-wasco-sd",
+   "area": "The Dalles",
+   "county": "Wasco",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-17T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "The Dalles Middle School - Commons, 1100 East 12th Street",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1556?meeting=778662",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Presentation : OTA Hero Award - Jacklyn Kerr",
+    "Action Item: Approve Resolution 26-27-06 - Declaring Qualifying Previously Adopted Instructional Materials Surplus and Authorizing an\u2026",
+    "Action Item : to Approve Out-of-State Travel Request for 10 NWCSD Staff Members to Attend the Boomerang Project: LINK and WEB Crew Training\u2026"
+   ],
+   "highlights_more": 11,
+   "agenda_text": "Presentation : OTA Hero Award - Jacklyn Kerr \u00b7 Action Item: Approve Resolution 26-27-06 - Declaring Qualifying Previously Adopted Instructional Materials Surplus and Authorizing an\u2026 \u00b7 Action Item : to Approve Out-of-State Travel Request for 10 NWCSD Staff Members to Attend the Boomerang Project: LINK and WEB Crew Training\u2026 \u00b7 Action Item : Approve Resolution 26-27-07 - to Accept and Appropriate Unanticipated Revenue \u00b7 Action Item: Approve Resolution 26-27-08 \u2014 Declaring two vehicles surplus \u00b7 Action Item : Approve Resolution 26-27-09 \u2013 To Accept and Appropriate Unanticipated Revenue \u00b7 Action Item : Approve the Expenditure of up to $75,000 for the Purchase of Two Replacement District Vehicles \u00b7 Action Item : Approve the Expenditure of $30,650.64 for the District\u2019s Share of an E-Rate Project to Install Network Cabling at The Dalles\u2026 \u00b7 Follow-ups from prior meetings, as needed \u00b7 Financial Statements \u00b7 Student Enrollment \u00b7 Board Attorney's Report \u00b7 Board Action Calendar - Review \u00b7 Members R"
+  },
+  {
+   "id": "85f79a7c1665",
    "title": "School Board Regular Session",
    "host": "Ashland School District",
    "source": "ashland-sd",
@@ -2376,10 +2430,15 @@
    "end": null,
    "all_day": false,
    "location": "Ashland City Council Chamber, 1175 East Main Street",
-   "url": "https://meetings.boardbook.org/Public/Organization/1537",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1537?meeting=771393",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "ACTION: Ashland School District Transformation Proposal",
+    "The next Regular Session meeting will be held on Thursday, January 14, 2027, in the City Council Chamber, 1175 E. Main St., Ashland"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "b13b4a07183b",
@@ -2395,7 +2454,7 @@
    "all_day": false,
    "location": "City Hall - Council Chambers",
    "url": "https://independenceor.portal.civicclerk.com/event/4327/overview",
-   "agenda_url": "https://independenceor.portal.civicclerk.com/event/4327/files/agenda/11818",
+   "agenda_url": "https://independenceor.portal.civicclerk.com/event/4327/files/agenda/11824",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -2403,8 +2462,8 @@
     "Public Hearing, Proposed Ordinance 1643: An Ordinance Renaming a Portion of \"Airport Road\" in Independence as \"South Airport Road\" (Evander)",
     "Proposed Resolution 26-1669: A Resolution Authorizing Budget Amendments for the Fiscal Year 2026-27 Budget (Carey)"
    ],
-   "highlights_more": 3,
-   "agenda_text": "Second Reading: Proposed Ordinance 1641, Revisions to Park and Open Space Dedication Requirements for New Subdivisions and Multi-unit\u2026 \u00b7 Public Hearing, Proposed Ordinance 1643: An Ordinance Renaming a Portion of \"Airport Road\" in Independence as \"South Airport Road\" (Evander) \u00b7 Proposed Resolution 26-1669: A Resolution Authorizing Budget Amendments for the Fiscal Year 2026-27 Budget (Carey) \u00b7 Management Team Notes 12/09/2026 \u00b7 Miscellaneous Correspondence. Any communications received after publication of the agenda packet, but before 3:00 pm the date of the\u2026 \u00b7 Pending Agenda Calendar 12/09/2026"
+   "highlights_more": 4,
+   "agenda_text": "Second Reading: Proposed Ordinance 1641, Revisions to Park and Open Space Dedication Requirements for New Subdivisions and Multi-unit\u2026 \u00b7 Public Hearing, Proposed Ordinance 1643: An Ordinance Renaming a Portion of \"Airport Road\" in Independence as \"South Airport Road\" (Evander) \u00b7 Proposed Resolution 26-1669: A Resolution Authorizing Budget Amendments for the Fiscal Year 2026-27 Budget (Carey) \u00b7 Changes to Library Operating Hours (West) \u00b7 Management Team Notes 12/09/2026 \u00b7 Miscellaneous Correspondence. Any communications received after publication of the agenda packet, but before 3:00 pm the date of the\u2026 \u00b7 Pending Agenda Calendar 12/09/2026"
   },
   {
    "id": "f146f0ea09a1",
@@ -3255,24 +3314,6 @@
    "cancelled": true
   },
   {
-   "id": "630d4073f238",
-   "title": "Washington County Transit Committee (WCTC)",
-   "host": "Washington County",
-   "source": "washington-county",
-   "area": "countywide",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-25T13:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Zoom",
-   "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13568",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "865fd7496297",
    "title": "Woodburn City Council Meeting",
    "host": "City of Woodburn",
@@ -3807,6 +3848,24 @@
    "all_day": false,
    "location": "Council Chambers, 101 NW A St.",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5614",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "5542d8ad72ad",
+   "title": "City Council Meeting",
+   "host": "City of Florence",
+   "source": "florence",
+   "area": "Florence",
+   "county": "Lane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-04T17:30:00-08:00",
+   "end": "2027-01-04T19:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall, 250 Hwy 101",
+   "url": "https://www.ci.florence.or.us/Calendar.aspx?EID=826",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -5125,6 +5184,24 @@
    "all_day": false,
    "location": "Hanlon Commission Chambers, 1234 Linn Ave, Oregon City",
    "url": "https://oregoncityor.portal.civicclerk.com/event/3570/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "29d14b153fba",
+   "title": "City Council Work Session",
+   "host": "City of Florence",
+   "source": "florence",
+   "area": "Florence",
+   "county": "Lane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-07T09:00:00-08:00",
+   "end": "2027-01-07T13:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall, 250 Hwy 101",
+   "url": "https://www.ci.florence.or.us/Calendar.aspx?EID=845",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -7423,6 +7500,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. The time and place are on each meeting's notice.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "dd0eac920ae3",
+   "title": "Public Advisory Committee - Preserving Our Community Character",
+   "host": "Crook County",
+   "source": "crook-county",
+   "area": "countywide",
+   "county": "Crook",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-19T08:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "320 NE Court Street, Prineville",
+   "url": "https://crookcoor.portal.civicclerk.com/event/5597/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "5454b6912868",
@@ -10432,6 +10527,24 @@
    "all_day": false,
    "location": "Council Chambers, 101 NW A St.",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5615",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "808c35f424e2",
+   "title": "City Council Meeting",
+   "host": "City of Florence",
+   "source": "florence",
+   "area": "Florence",
+   "county": "Lane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-01T17:30:00-08:00",
+   "end": "2027-02-01T19:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall, 250 Hwy 101",
+   "url": "https://www.ci.florence.or.us/Calendar.aspx?EID=827",
    "agenda_url": "",
    "note": "",
    "cancelled": false

@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T00:39:58-08:00</updated>
+  <updated>2026-12-15T21:01:50-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:88f8d7d8995a:new</id>
@@ -19,13 +19,6 @@
     <updated>2026-12-13T12:00:00Z</updated>
     <link href="https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a90"/>
     <summary>Washington County Cooperative Library Services · 2027-02-11 17:30 (PT) · Hillsboro Public Library, Brookwood, 2850 NE Brookwood Pkwy, Hillsboro</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:242c774f4ee8:cancelled</id>
-    <title>Cancelled: Citizenship Class (2026-12-15 17:30)</title>
-    <updated>2026-12-13T12:00:00Z</updated>
-    <link href="https://cedarmillbethany.libcal.com/event/17162083"/>
-    <summary>Cedar Mill &amp; Bethany Community Libraries · 2026-12-15 17:30 (PT) · Bethany Library, Annex</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:a2eb527e8b02:new</id>
@@ -497,13 +490,6 @@
     <summary>Washington County · 2027-01-05 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:630d4073f238:new</id>
-    <title>New meeting: Washington County Transit Committee (WCTC) (2026-12-25 13:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13568"/>
-    <summary>Washington County · 2026-12-25 13:00 (PT) · Zoom</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:cf165ca68d9e:new</id>
     <title>New meeting: Housing Advisory Committee (HAC) (2026-12-24 09:00)</title>
     <updated>2026-11-25T12:00:00Z</updated>
@@ -579,12 +565,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://cornelius-or.libcal.com/event/18052785"/>
     <summary>Cornelius Public Library · 2027-01-06 18:00 (PT) · Walters Community Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:242c774f4ee8:new</id>
-    <title>New meeting: Citizenship Class (2026-12-15 17:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://cedarmillbethany.libcal.com/event/17162083"/>
-    <summary>Cedar Mill &amp; Bethany Community Libraries · 2026-12-15 17:30 (PT) · Bethany Library, Annex</summary>
   </entry>
 </feed>

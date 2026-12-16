@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T00:39:58-08:00</updated>
+  <updated>2026-12-15T21:01:50-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:68b2dc8f9f1e:agenda</id>
+    <title>Agenda posted: Diversity, Equity and Inclusion (DEI) Juneteenth Subcommittee (2026-12-17 14:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3712/files/agenda/6306"/>
+    <summary>City of Wilsonville · 2026-12-17 14:00 (PT) · Remote via Zoom · On the agenda: 2027 Event Planning</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:7266a2375a72:new</id>
     <title>New meeting: Budget Committee (2027-02-11 18:00)</title>
@@ -150,7 +157,7 @@
     <id>tag:civicsor.org,2026:b22dc73eddd6:agenda</id>
     <title>Agenda posted: Diversity, Equity and Inclusion (DEI) Pride Subcommittee (2026-12-17 15:00)</title>
     <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3713/files/agenda/6293"/>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3713/files/agenda/6304"/>
     <summary>City of Wilsonville · 2026-12-17 15:00 (PT) · Remote via Zoom · On the agenda: Vote to Approve Time of Event</summary>
   </entry>
   <entry>
@@ -158,7 +165,7 @@
     <title>New meeting: Diversity, Equity and Inclusion (DEI) Juneteenth Subcommittee (2026-12-17 14:00)</title>
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://wilsonvilleor.portal.civicclerk.com/event/3712/overview"/>
-    <summary>City of Wilsonville · 2026-12-17 14:00 (PT) · Remote via Zoom</summary>
+    <summary>City of Wilsonville · 2026-12-17 14:00 (PT) · Remote via Zoom · On the agenda: 2027 Event Planning</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:7c2252d65b5f:new</id>

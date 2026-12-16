@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T00:39:58-08:00</updated>
+  <updated>2026-12-15T21:01:50-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:fd7750864ec2:new</id>
@@ -19,6 +19,13 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5590/overview"/>
     <summary>Crook County · 2027-01-27 16:00 (PT) · 320 NE Court Street, Prineville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:dd0eac920ae3:new</id>
+    <title>New meeting: Public Advisory Committee - Preserving Our Community Character (2027-01-19 08:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5597/overview"/>
+    <summary>Crook County · 2027-01-19 08:30 (PT) · 320 NE Court Street, Prineville</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:46ac6fd64411:new</id>

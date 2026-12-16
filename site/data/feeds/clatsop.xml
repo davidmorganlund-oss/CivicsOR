@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T00:39:58-08:00</updated>
+  <updated>2026-12-15T21:01:50-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:72d60427e5c9:new</id>
@@ -19,6 +19,13 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/6229/files/agenda/7459"/>
     <summary>City of Warrenton · 2026-12-16 09:00 (PT) · 225 S Main Ave, Warrenton · On the agenda: Consideration of Temporary Road Closure — SW 9th St Catch Basin Repair</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5f151d3af34d:cancelled</id>
+    <title>Cancelled: Work Session of the School Board (2026-12-15 17:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://calendar.google.com/calendar/embed?src=seasidek12.org_5346hknh2p1rcccrkqijhmp3fg%40group.calendar.google.com"/>
+    <summary>Seaside School District · 2026-12-15 17:00 (PT) · 2600 Spruce Drive, Suite 200 - Secondary School Library</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:42cb8a723be5:new</id>

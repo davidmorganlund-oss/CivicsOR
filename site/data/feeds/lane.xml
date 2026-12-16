@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T00:39:58-08:00</updated>
+  <updated>2026-12-15T21:01:50-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:808c35f424e2:new</id>
+    <title>New meeting: City Council Meeting (2027-02-01 17:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=827"/>
+    <summary>City of Florence · 2027-02-01 17:30 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:ee158504ec8d:new</id>
     <title>New meeting: Public Arts Committee Meeting (2027-01-25 16:00)</title>
@@ -19,6 +26,20 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=814"/>
     <summary>City of Florence · 2027-01-11 16:00 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:29d14b153fba:new</id>
+    <title>New meeting: City Council Work Session (2027-01-07 09:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=845"/>
+    <summary>City of Florence · 2027-01-07 09:00 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5542d8ad72ad:new</id>
+    <title>New meeting: City Council Meeting (2027-01-04 17:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=826"/>
+    <summary>City of Florence · 2027-01-04 17:30 (PT) · City Hall, 250 Hwy 101</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:3023cb894683:new</id>

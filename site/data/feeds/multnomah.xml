@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-15T00:39:58-08:00</updated>
+  <updated>2026-12-15T21:01:50-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:73511b299325:new</id>
+    <title>New meeting: Policy Committee Meeting (2026-12-17 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/915?meeting=783265"/>
+    <summary>Portland Public Schools · 2026-12-17 15:00 (PT) · Dr. Matthew Prophet Education Center, 501 N. Dixon St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a9ad13345728:new</id>
     <title>New meeting: Parks Advisory Committee (2027-01-20 19:00)</title>
