@@ -38,8 +38,10 @@ def head(title, up, desc, share=None, lang="en", scripts=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://geocoding.geo.census.gov{scripts}; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://geocoding.geo.census.gov{scripts}; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2DM7BG2KFJ"></script>
+<script src="{up}analytics.js"></script>
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc, quote=True)}">
 <meta property="og:site_name" content="CivicsOR">
@@ -422,7 +424,7 @@ print(len(ALL), "guides written")
 <p class="muted">Email <a href="mailto:{REPORT}">{REPORT}</a>. Tell us what's wrong and where, and include a link to the right information if you have one.</p>
 
 <h2 id="privacy">Privacy</h2>
-<p>CivicsOR has no accounts, no ads and no cookies, and it doesn't sell or share information about visitors. The county you pick is saved only in your own browser. <a href="privacy.html">Read the privacy page</a>.</p>
+<p>CivicsOR has no accounts or ads, and it uses Google Analytics to count visits. We don't sell or share information about visitors. The county you pick is saved only in your own browser. <a href="privacy.html">Read the privacy page</a>.</p>
 
 <h2 id="accessibility">Accessibility</h2>
 <p>We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1, level AA. Pages work with a keyboard and screen readers, text meets contrast standards, and the site works on phones. If something gets in your way, please <a href="mailto:{REPORT}?subject=CivicsOR%20accessibility">tell us</a> and we'll fix it.</p>
@@ -458,7 +460,14 @@ print(len(ALL), "guides written")
 # ---------- Privacy ----------
 PRIV_EN = """
   <h2>The short version</h2>
-  <p>CivicsOR has no accounts, no ads, no cookies and no tracking or analytics. We don't collect your name, email or address.</p>
+  <p>CivicsOR has no accounts or ads, and it uses Google Analytics to count visits. We don't sell or share information about visitors. We don't ask for your name, email or address. We use Google Analytics to count visits and see which pages people use, so we can improve the site and reach more people.</p>
+  <h2>What we measure</h2>
+  <ul>
+    <li><strong>Google Analytics.</strong> When you visit, Google Analytics records the pages you view, how you got here (for example a search, a link or one of our ads), your general area (city or region), your type of device and browser, and clicks on downloads and on links to other sites. It uses cookies on this site to tell a returning visitor from a new one. Google Analytics does not log or store your IP address.</li>
+    <li><strong>What it doesn't get.</strong> It doesn't receive the address you type to look up your representatives. The county, city and search words you pick on the calendar appear in the page address, so Google Analytics does see those.</li>
+    <li><strong>How we set it up.</strong> We turned off Google's options to share this data with other Google products, and we don't use it to build ad profiles or to follow you to other websites. We see totals, not individual people.</li>
+    <li><strong>Opting out.</strong> Block cookies for this site in your browser settings, or install Google's <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a>. The site works the same either way.</li>
+  </ul>
   <h2>What stays on your device</h2>
   <ul>
     <li><strong>Your county and city.</strong> When you pick them, your browser remembers them so the calendar opens there next time. That choice is stored only in your browser. Clearing your browser data removes it.</li>
@@ -467,13 +476,14 @@ PRIV_EN = """
   <h2>What leaves your device</h2>
   <ul>
     <li><strong>Address lookups.</strong> When you look up your representatives, your browser sends the address straight to the U.S. Census Bureau's public geocoder to find your districts. Your browser then sends only the map point the Census Bureau returns, not the address, to public map services run by the Oregon State Fire Marshal, the state's education agencies and the Oregon Department of Agriculture to find fire, education and conservation districts. For an address in Portland or Multnomah County, it also goes to the City of Portland's and Multnomah County's public maps to find your city council and county commissioner districts. Neither passes through us, and we never see or store them.</li>
+    <li><strong>Visit statistics.</strong> The measurements described above go to Google, which runs Google Analytics. <a href="https://policies.google.com/technologies/partner-sites">Google's privacy page</a> explains how it handles them.</li>
     <li><strong>Hosting.</strong> The site is hosted on GitHub Pages. Like any web host, GitHub keeps standard server logs, such as IP addresses, for security. We don't get or use those logs.</li>
     <li><strong>Links you follow.</strong> Meeting details, agendas and guide sources open on government and other websites, which have their own privacy policies.</li>
     <li><strong>Problem reports.</strong> If you email us a correction, it goes to BarNone's inbox ({REPORT}). We use it only to fix the site.</li>
   </ul>
-  <p class="muted">Updated November 2026. Questions: {REPORT}.</p>
+  <p class="muted">Updated December 2026. Questions: {REPORT}.</p>
 """
-(SITE / "privacy.html").write_text(f'''{head("Privacy | CivicsOR", "", "CivicsOR has no accounts, no ads, no cookies and no tracking.")}
+(SITE / "privacy.html").write_text(f'''{head("Privacy | CivicsOR", "", "CivicsOR has no accounts or ads, and it uses Google Analytics to count visits.")}
 <a class="skip" href="#privacy">Skip to content</a>
 {top("", "", alt="es/privacy.html")}
 <main class="wrap narrow guide" id="privacy">
@@ -706,7 +716,7 @@ ABOUT_ES = """
 <p class="muted">Escriba a <a href="mailto:{REPORT}">{REPORT}</a>. Díganos qué está mal y dónde, e incluya un enlace a la información correcta si lo tiene. Puede escribir en español.</p>
 
 <h2 id="privacidad">Privacidad</h2>
-<p>CivicsOR no tiene cuentas, anuncios ni cookies, y no vende ni comparte información sobre quienes lo visitan. El condado que usted elige se guarda solo en su propio navegador. <a href="privacy.html">Lea la página de privacidad</a>.</p>
+<p>CivicsOR no tiene cuentas ni anuncios, y usa Google Analytics para contar las visitas. No vendemos ni compartimos información sobre sus visitantes. El condado que usted elige se guarda solo en su propio navegador. <a href="privacy.html">Lea la página de privacidad</a>.</p>
 
 <h2 id="accesibilidad">Accesibilidad</h2>
 <p>Buscamos cumplir con las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, nivel AA. Las páginas funcionan con teclado y con lectores de pantalla, el texto cumple con los estándares de contraste y el sitio funciona en teléfonos. Si algo le impide usar el sitio, por favor <a href="mailto:{REPORT}?subject=CivicsOR%3A%20accesibilidad">díganoslo</a> y lo corregiremos.</p>
@@ -732,22 +742,30 @@ ABOUT_ES = """
 
 PRIV_ES = """
   <h2>En resumen</h2>
-  <p>CivicsOR no tiene cuentas, anuncios, cookies, rastreo ni analítica. No recopilamos su nombre, su correo electrónico ni su dirección.</p>
+  <p>CivicsOR no tiene cuentas ni anuncios, y usa Google Analytics para contar las visitas. No vendemos ni compartimos información sobre sus visitantes. No le pedimos su nombre, correo ni dirección. Usamos Google Analytics para contar las visitas y ver qué páginas se usan, para mejorar el sitio y llegar a más personas.</p>
+  <h2>Lo que medimos</h2>
+  <ul>
+    <li><strong>Google Analytics.</strong> Cuando visita el sitio, Google Analytics registra las páginas que ve, cómo llegó (por ejemplo, desde una búsqueda, un enlace o uno de nuestros anuncios), su zona general (ciudad o región), el tipo de dispositivo y navegador, y los clics en descargas y en enlaces a otros sitios. Usa cookies en este sitio para distinguir a quien regresa de quien visita por primera vez. Google Analytics no registra ni guarda su dirección IP.</li>
+    <li><strong>Lo que no recibe.</strong> No recibe la dirección que escribe para buscar a sus representantes. El condado, la ciudad y las palabras de búsqueda que elige en el calendario aparecen en la dirección de la página, así que Google Analytics sí los ve.</li>
+    <li><strong>Cómo lo configuramos.</strong> Desactivamos las opciones de Google para compartir estos datos con otros productos de Google, y no los usamos para crear perfiles publicitarios ni para seguirle a otros sitios. Vemos totales, no personas.</li>
+    <li><strong>Cómo evitarlo.</strong> Bloquee las cookies de este sitio en la configuración de su navegador, o instale el <a href="https://tools.google.com/dlpage/gaoptout?hl=es">complemento de inhabilitación de Google</a>. El sitio funciona igual de las dos maneras.</li>
+  </ul>
   <h2>Lo que se queda en su dispositivo</h2>
   <ul>
-    <li><strong>Su condado y su ciudad.</strong> Cuando los elige, su navegador los recuerda para que el calendario abra allí la próxima vez. Esa elección se guarda solo en su navegador. Si borra los datos de su navegador, se borra.</li>
+    <li><strong>Su condado y ciudad.</strong> Cuando los elige, su navegador los recuerda para que el calendario abra allí la próxima vez. Esa elección se guarda solo en su navegador. Si borra los datos de su navegador, se borra.</li>
     <li><strong>La aplicación.</strong> Si agrega CivicsOR a su pantalla de inicio, su dispositivo guarda una copia de las páginas y del calendario más reciente para que funcione sin señal.</li>
   </ul>
   <h2>Lo que sale de su dispositivo</h2>
   <ul>
     <li><strong>Búsqueda por dirección.</strong> Cuando busca a sus representantes, su navegador envía la dirección directamente al servicio público de búsqueda de direcciones (geocoder) de la Oficina del Censo de EE. UU. para encontrar sus distritos. Después, su navegador envía solo el punto en el mapa que devuelve la Oficina del Censo, no la dirección, a los servicios públicos de mapas de la Oficina del Jefe de Bomberos del Estado de Oregon (Oregon State Fire Marshal), de las agencias de educación del estado y del Departamento de Agricultura de Oregon, para encontrar los distritos de bomberos, de educación y de conservación. Si la dirección está en Portland o en el condado de Multnomah, el punto también va a los mapas públicos de la Ciudad de Portland y del Condado de Multnomah, para encontrar sus distritos del concejo municipal y de comisionados del condado. Ni la dirección ni el punto pasan por nosotros, y nunca los vemos ni los guardamos.</li>
-    <li><strong>Alojamiento.</strong> El sitio está alojado en GitHub Pages. Como cualquier servidor web, GitHub guarda registros estándar del servidor, como las direcciones IP, por seguridad. Nosotros no recibimos ni usamos esos registros.</li>
-    <li><strong>Enlaces que usted abre.</strong> Los detalles de las reuniones, las agendas y las fuentes de las guías se abren en sitios de gobierno y otros sitios, que tienen sus propias políticas de privacidad.</li>
-    <li><strong>Reportes de problemas.</strong> Si nos envía una corrección por correo electrónico, llega a la bandeja de entrada de BarNone ({REPORT}). Solo la usamos para corregir el sitio.</li>
+    <li><strong>Estadísticas de visitas.</strong> Las mediciones descritas arriba van a Google, que opera Google Analytics. La <a href="https://policies.google.com/technologies/partner-sites?hl=es">página de privacidad de Google</a> explica cómo las maneja.</li>
+    <li><strong>Alojamiento.</strong> El sitio está en GitHub Pages. Como cualquier servidor web, GitHub guarda registros estándar, como direcciones IP, por seguridad. Nosotros no recibimos ni usamos esos registros.</li>
+    <li><strong>Enlaces.</strong> Los detalles de reuniones, agendas y fuentes abren en sitios de gobierno y otros sitios, que tienen sus propias políticas de privacidad.</li>
+    <li><strong>Reportes de problemas.</strong> Si nos envía una corrección por correo, llega a la bandeja de BarNone ({REPORT}). Solo la usamos para corregir el sitio.</li>
   </ul>
-  <p class="muted">Actualizado en noviembre de 2026. Preguntas: {REPORT}. Puede escribir en español.</p>
+  <p class="muted">Actualizado en diciembre de 2026. Preguntas: {REPORT}.</p>
 """
-(ES / "privacy.html").write_text(f'''{head("Privacidad | CivicsOR", "../", "CivicsOR no tiene cuentas, anuncios, cookies ni rastreo. Lo que se queda en su dispositivo y lo que sale de él.", lang="es")}
+(ES / "privacy.html").write_text(f'''{head("Privacidad | CivicsOR", "../", "CivicsOR no tiene cuentas ni anuncios, y usa Google Analytics para contar las visitas. No vendemos ni compartimos información sobre sus visitantes. Lo que se queda en su dispositivo y lo que sale de él.", lang="es")}
 <a class="skip" href="#privacy">Ir al contenido</a>
 {top("", "", lang="es", alt="../privacy.html")}
 <main class="wrap narrow guide" id="privacy">

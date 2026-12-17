@@ -20,7 +20,7 @@ nightly publish, rewritten for Oregon.
 - `.github/workflows/refresh.yml` runs both every night, saves the result and
   publishes the site with GitHub Pages.
 - `.github/workflows/links.yml` checks every outside link weekly.
-- `site/` is a plain static site that reads those files. No accounts, no tracking.
+- `site/` is a plain static site that reads those files. No accounts. Uses Google Analytics to count visits (see `site/privacy.html`).
 - `tools/pages/gen.py` writes the guide, Engage, calendar, Legislature, reps,
   About, Coverage and privacy pages from `tools/pages/guides_or.py` and
   `tools/pages/guides_or2.py` (27 guides), and the Spanish pages in `site/es/`
