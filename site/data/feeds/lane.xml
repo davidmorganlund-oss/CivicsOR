@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-16T12:17:43-08:00</updated>
+  <updated>2026-12-17T09:13:26-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:808c35f424e2:new</id>
@@ -40,13 +40,6 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=826"/>
     <summary>City of Florence · 2027-01-04 17:30 (PT) · City Hall, 250 Hwy 101</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3023cb894683:new</id>
-    <title>New meeting: City Council Special Meeting (2026-12-16 17:30)</title>
-    <updated>2026-12-15T12:00:00Z</updated>
-    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=813"/>
-    <summary>City of Florence · 2026-12-16 17:30 (PT) · City Hall, 250 Hwy 101</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:66d55deebe0a:new</id>
@@ -147,13 +140,6 @@
     <summary>Eugene School District 4J · 2027-01-06 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:9bdaff40746e:new</id>
-    <title>New meeting: Board Work Session (2026-12-16 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/1549?meeting=753233"/>
-    <summary>Eugene School District 4J · 2026-12-16 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street · On the agenda: VIII.1. Receive an Update on the César Chávez Elementary School Renaming Process Presenters: Carmen Xiomara Urbina, Chief of Staff Renaming…; IX.1. Consider for Approval Resolution 2026-27-08 Relating to a Change in the High Schools Standard Schedule Presenters: Sebastian Bolden…; IX.2. Board Workforce Negotiations Ad Hoc Committee Update Presenters: Board Director Judy Newman, Committee Chair Board Director Maya…</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:0127dad94da5:new</id>
     <title>New meeting: Economic Development Committee Meeting (2027-01-20 15:30)</title>
     <updated>2026-11-22T12:00:00Z</updated>
@@ -194,26 +180,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1190"/>
     <summary>City of Veneta · 2026-12-25 09:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3f8ca9360e19:new</id>
-    <title>New meeting: December Board Meeting (2026-12-16 17:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.ltd.org/event/december-board-meeting/"/>
-    <summary>Lane Transit District · 2026-12-16 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6e3938b69764:new</id>
-    <title>New meeting: Economic Development Committee (2026-12-16 15:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1130"/>
-    <summary>City of Veneta · 2026-12-16 15:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4fbd6b1d9007:new</id>
-    <title>New meeting: Siuslaw Public Library Board of Directors Meeting (2026-12-16 14:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.rivercal.org/event/siuslaw-public-library-board-of-directors-meeting-2-2/2026-12-16/"/>
-    <summary>Siuslaw Public Library District · 2026-12-16 14:00 (PT) · Siuslaw Public Library – Florence, 1460 9th Street, Florence, OR, 97439, United States</summary>
   </entry>
 </feed>

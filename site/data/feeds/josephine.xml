@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-16T12:17:43-08:00</updated>
+  <updated>2026-12-17T09:13:26-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:a1481e79f475:new</id>
@@ -54,13 +54,6 @@
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5217"/>
     <summary>City of Grants Pass · 2027-01-08 10:00 (PT) · Taste &amp; See, 239 SE G Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:305d1d4a653e:new</id>
-    <title>New meeting: Regular Session (2026-12-16 17:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/796?meeting=779371"/>
-    <summary>Three Rivers School District · 2026-12-16 17:00 (PT) · District Office, 8550 New Hope Road · On the agenda: Coaches - December 2026; Evergreen Library Manager Christina Paul requests board approval to apply for the Allcare Health Grant for $3,000.00. If awarded, the money…; Illinois Valley Teacher Jaime Szijjarto requests board approval to take a group of students and to travel to Spain in June of 2028 through…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:0bde4b4375cd:new</id>
@@ -208,12 +201,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5665"/>
     <summary>City of Grants Pass · 2026-12-23 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:74cc91353f35:new</id>
-    <title>New meeting: City Council Meeting (2026-12-16 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5020"/>
-    <summary>City of Grants Pass · 2026-12-16 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
 </feed>
