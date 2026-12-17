@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:13:26-08:00",
+ "generated": "2026-12-17T12:23:34-08:00",
  "events": [
   {
    "id": "4cb07b215947",
@@ -28,8 +28,8 @@
     "Fatal Crash Report",
     "Transit Minute"
    ],
-   "highlights_more": 8,
-   "agenda_text": "JPACT Workplan \u00b7 Fatal Crash Report \u00b7 Transit Minute \u00b7 2027 JPACT Meeting Schedule \u00b7 2027 Work Program Memo \u00b7 Future Vision Update \u00b7 Consideration of the November 19, 2026 JPACT Meeting Minutes \u00b7 Resolution no. 26-5651 For The Purpose of Adding, Amending, or Canceling Fifteen Projects of the 2027-30 MTIP to Meet Federal Project\u2026 \u00b7 2028 Regional Transportation Plan: Call for Projects Process, Cost Targets and Evaluation Approach \u00b7 Key Findings from the Governor\u2019s Rebuilding Our Transportation Vision Workgroup \u00b7 Legislative Priorities"
+   "highlights_more": 9,
+   "agenda_text": "JPACT Workplan \u00b7 Fatal Crash Report \u00b7 Transit Minute \u00b7 2027 JPACT Meeting Schedule \u00b7 2027 Work Program Memo \u00b7 Future Vision Update \u00b7 Consideration of the November 19, 2026 JPACT Meeting Minutes \u00b7 Resolution no. 26-5651 For The Purpose of Adding, Amending, or Canceling Fifteen Projects of the 2027-30 MTIP to Meet Federal Project\u2026 \u00b7 2028 Regional Transportation Plan: Call for Projects Process, Cost Targets and Evaluation Approach \u00b7 Key Findings from the Governor\u2019s Rebuilding Our Transportation Vision Workgroup \u00b7 Legislative Priorities \u00b7 December 17, 2026 JPACT Meeting Chat Log"
   },
   {
    "id": "ad5ed6a86dfc",
@@ -977,7 +977,7 @@
    "regular": true
   },
   {
-   "id": "25e1de12df8a",
+   "id": "0ae58a68bd7b",
    "title": "City Council Special Meeting",
    "host": "City of Ashland",
    "source": "ashland",
@@ -985,7 +985,7 @@
    "county": "Jackson",
    "tz": "PT",
    "category": "council",
-   "start": "2026-12-22T16:00:00-08:00",
+   "start": "2026-12-22T17:00:00-08:00",
    "end": null,
    "all_day": false,
    "location": "Council Chambers, 1175 E Main Street",
@@ -6980,6 +6980,24 @@
    "cancelled": false
   },
   {
+   "id": "fd0607147b57",
+   "title": "Land Use Hearings",
+   "host": "Washington County",
+   "source": "washington-county",
+   "area": "countywide",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "hearing",
+   "start": "2027-01-21T09:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "virtual",
+   "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13766",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "b03b4fe55053",
    "title": "Board of County Commissioners meeting",
    "host": "Multnomah County",
@@ -7641,24 +7659,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "3f63f9046fb5",
-   "title": "Clean Water Services (CWS) Board of Directors",
-   "host": "Washington County",
-   "source": "washington-county",
-   "area": "countywide",
-   "county": "Washington",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-26T09:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Charles D. Cameron Public Services Building, Auditorium",
-   "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13617",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "7da175d4c450",

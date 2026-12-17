@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-17T09:13:26-08:00</updated>
+  <updated>2026-12-17T12:23:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:5eb843ad8ba1:new</id>
@@ -21,11 +21,11 @@
     <summary>Umatilla County · 2027-02-15 09:00 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:7a81967b4267:new</id>
-    <title>New meeting: Board Meeting (Business Session) - 01/14/27 (2027-01-14 18:00)</title>
+    <id>tag:civicsor.org,2026:fd0607147b57:new</id>
+    <title>New meeting: Land Use Hearings (2027-01-21 09:00)</title>
     <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=242"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-14 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13766"/>
+    <summary>Washington County · 2027-01-21 09:00 (PT) · virtual</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:33a9c2f7c2d9:new</id>
@@ -35,11 +35,25 @@
     <summary>Salem-Keizer Public Schools · 2027-01-14 18:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:7a81967b4267:new</id>
+    <title>New meeting: Board Meeting (Business Session) - 01/14/27 (2027-01-14 18:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=242"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-14 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:0e3f30adb620:new</id>
     <title>New meeting: Board Meeting (Executive Session) - 01/05/27 (2027-01-05 17:30)</title>
     <updated>2026-12-17T12:00:00Z</updated>
     <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=244"/>
     <summary>Salem-Keizer Public Schools · 2027-01-05 17:30 (PT) · Virtual Board Meeting</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0ae58a68bd7b:new</id>
+    <title>New meeting: City Council Special Meeting (2026-12-22 17:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1668/overview"/>
+    <summary>City of Ashland · 2026-12-22 17:00 (PT) · Council Chambers, 1175 E Main Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:f54c15df6a43:agenda</id>
@@ -61,13 +75,6 @@
     <updated>2026-12-16T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5667"/>
     <summary>City of Grants Pass · 2027-01-11 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:25e1de12df8a:new</id>
-    <title>New meeting: City Council Special Meeting (2026-12-22 16:00)</title>
-    <updated>2026-12-16T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1668/overview"/>
-    <summary>City of Ashland · 2026-12-22 16:00 (PT) · Council Chambers, 1175 E Main Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:88f8d7d8995a:new</id>
@@ -1398,12 +1405,5 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5568/overview"/>
     <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:85ffabfce00f:new</id>
-    <title>New meeting: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13763"/>
-    <summary>Washington County · 2027-01-06 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
   </entry>
 </feed>

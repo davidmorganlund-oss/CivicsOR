@@ -4,21 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-17T09:13:26-08:00</updated>
+  <updated>2026-12-17T12:23:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
-  <entry>
-    <id>tag:civicsor.org,2026:7a81967b4267:new</id>
-    <title>New meeting: Board Meeting (Business Session) - 01/14/27 (2027-01-14 18:00)</title>
-    <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=242"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-14 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
-  </entry>
   <entry>
     <id>tag:civicsor.org,2026:33a9c2f7c2d9:new</id>
     <title>New meeting: Junta Directive Escolar (Sesión de negocios) - 01/14/27 (2027-01-14 18:00)</title>
     <updated>2026-12-17T12:00:00Z</updated>
     <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=243"/>
     <summary>Salem-Keizer Public Schools · 2027-01-14 18:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7a81967b4267:new</id>
+    <title>New meeting: Board Meeting (Business Session) - 01/14/27 (2027-01-14 18:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=242"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-14 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:0e3f30adb620:new</id>
