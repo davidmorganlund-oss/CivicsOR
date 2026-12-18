@@ -165,6 +165,7 @@ site.page("index.html", body=f'''
   </main>
 
   <aside class="side">
+    <!-- opportunities -->
     <div class="card">
       <h2>Get it on your phone</h2>
       <p id="subscribe-text">Subscribe once and these meetings show up in the calendar app you already use.</p>
@@ -420,6 +421,7 @@ site.page("es/index.html", body=f'''
   </main>
 
   <aside class="side">
+    <!-- opportunities -->
     <div class="card">
       <h2>En su teléfono</h2>
       <p id="subscribe-text">Suscríbase una vez y estas reuniones aparecerán en la aplicación de calendario que ya usa.</p>
