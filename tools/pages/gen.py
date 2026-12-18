@@ -113,12 +113,38 @@ def footer(up, first):
 
 # ---------- guides ----------
 ALL = {**guides_or.G, **guides_or2.G}
+# Browser-tab (search result) titles for English guides, worded the way people
+# search, usually with "Oregon" in them. The page heading keeps the full title.
+TITLE_SEO = {
+    "courts": "Oregon court system: how the courts work",
+    "public-records-requests": "Oregon public records: how to request them",
+    "public-meetings-law": "Oregon Public Meetings Law: what it requires",
+    "speak-at-a-public-meeting": "Public comment: how to speak at an Oregon meeting",
+    "boards-and-commissions": "Oregon boards and commissions: how to serve",
+    "campaign-finance": "Oregon campaign finance and ORESTAR reports",
+    "state-budgets": "Oregon state budget process and how to weigh in",
+    "federal-budget": "The federal budget process and where you weigh in",
+    "local-government": "How Oregon local government works",
+    "constitution": "The U.S. and Oregon constitutions explained",
+    "state-agencies": "Oregon state agencies: which one does what",
+    "federal-agencies": "Working with federal agencies from Oregon",
+    "running-for-office": "Running for office in Oregon",
+    "state-initiatives": "Oregon initiatives and referendums",
+    "local-ballot-measures": "Oregon local ballot measures: bonds and levies",
+    "volunteer-and-public-service": "Volunteering and public service jobs in Oregon",
+    "contact-your-representatives": "How to contact your Oregon representatives",
+    "weigh-in-on-a-state-bill": "How to testify or weigh in on an Oregon bill",
+}
+for _k, _v in TITLE_SEO.items():
+    assert len(_v + " | CivicsOR") <= 60, (_k, len(_v))
+
+
 for slug, g in ALL.items():
     sources = "\n".join(f'    <li><a href="{html.escape(u, quote=True)}" rel="noopener">{html.escape(t)}</a></li>' for u, t in g["sources"])
     script = '\n<script src="../local.js"></script>' if 'class="near-you"' in g["body"] else ""
     # "short" and "desc" are optional: a shorter <title> and meta description
     # for guides whose heading or lede runs past what search results show.
-    page = f'''{head(g.get("short", g["title"]) + " | CivicsOR", "../", g.get("desc", g["lede"]))}
+    page = f'''{head(TITLE_SEO.get(slug, g.get("short", g["title"])) + " | CivicsOR", "../", g.get("desc", g["lede"]), g["title"])}
 <a class="skip" href="#guide">Skip to guide</a>
 {top("../", "engage", alt=("../es/guides/" + slug + ".html") if slug in guides_or_es.G else None)}
 
@@ -196,7 +222,7 @@ for i, (heading, items) in enumerate(SECTIONS):
         rows.append(f'    <li><a href="{href}">{html.escape(label)}<span>{html.escape(blurb)}</span></a></li>')
     blocks.append(f'  <h2{style}>{heading}</h2>\n  <ul class="guide-links">\n' + "\n".join(rows) + "\n  </ul>")
 assert listed == set(ALL), (listed ^ set(ALL))
-(SITE / "engage.html").write_text(f'''{head("Engage | CivicsOR", "", "Plain-language guides to how government works in Oregon and where you can step in.")}
+(SITE / "engage.html").write_text(f'''{head("Oregon civics guides: how to take part | CivicsOR", "", "Plain-language guides to how government works in Oregon and where you can step in.")}
 <a class="skip" href="#guides">Skip to guides</a>
 {top("", "engage", alt="es/engage.html")}
 
@@ -215,7 +241,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
 ''')
 
 # ---------- calendar ----------
-(SITE / "index.html").write_text(f'''{head("Get Engaged, Oregon | CivicsOR", "", "See what your city council, county commissioners, Metro and the Oregon Legislature are deciding this week, and how to make your voice heard.", "Get Engaged, Oregon: what your community is deciding this week")}
+(SITE / "index.html").write_text(f'''{head("CivicsOR: Oregon public meetings calendar and guides", "", "See what your city council, county commissioners, Metro and the Oregon Legislature are deciding this week, and how to make your voice heard.", "Get Engaged, Oregon: what your community is deciding this week")}
 <a class="skip" href="#events">Skip to events</a>
 {top("", "calendar", alt="es/")}
 
@@ -226,7 +252,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
   <form class="search" id="search">
     <div class="field">
       <label for="county">County</label>
-      <select id="county"><option value="">All of Oregon</option></select>
+      <select id="county"><option value="">Pick your county</option></select>
     </div>
     <div class="field">
       <label for="city">City</label>
@@ -289,7 +315,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
 ''')
 
 # ---------- representatives ----------
-(SITE / "reps.html").write_text(f'''{head("Who represents you | CivicsOR", "", "Enter an Oregon street address to see every district you live in, your state legislators and members of Congress, and where to find city and county officials.", scripts=REPS_SCRIPTS)}
+(SITE / "reps.html").write_text(f'''{head("Who represents me in Oregon? Find your district | CivicsOR", "", "Enter an Oregon street address to see every district you live in, your state legislators and members of Congress, and where to find city and county officials.", scripts=REPS_SCRIPTS)}
 <a class="skip" href="#results">Skip to results</a>
 {top("", "reps", alt="es/reps.html")}
 
@@ -324,7 +350,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
 ''')
 print(len(ALL), "guides written")
 
-(SITE / "legislature.html").write_text(f'''{head("The Oregon Legislature, day by day | CivicsOR", "", "Every Oregon Legislature committee meeting coming up, with the bills on each agenda, topic filters, and how to testify in person or remotely.", "The Oregon Legislature, day by day")}
+(SITE / "legislature.html").write_text(f'''{head("Oregon Legislature committee schedule | CivicsOR", "", "Every Oregon Legislature committee meeting coming up, with the bills on each agenda, topic filters, and how to testify in person or remotely.", "The Oregon Legislature, day by day")}
 <a class="skip" href="#hearings">Skip to the meetings</a>
 {top("", "legislature")}
 
@@ -590,7 +616,7 @@ assert es_listed == set(guides_or_es.G), (es_listed ^ set(guides_or_es.G))
   <form class="search" id="search">
     <div class="field">
       <label for="county">Condado</label>
-      <select id="county"><option value="">Todo Oregon</option></select>
+      <select id="county"><option value="">Elija su condado</option></select>
     </div>
     <div class="field">
       <label for="city">Ciudad</label>
@@ -822,7 +848,7 @@ def twin(rel):
 ORG = {
     "@context": "https://schema.org",
     "@graph": [
-        {"@type": "WebSite", "@id": SITE_URL + "#site", "name": "CivicsOR", "url": SITE_URL,
+        {"@type": "WebSite", "@id": SITE_URL + "#site", "name": "CivicsOR", "alternateName": ["Civics OR", "Civics Oregon"], "url": SITE_URL,
          "inLanguage": ["en", "es"], "publisher": {"@id": "https://barnoneinc.org/#org"},
          "description": "A free calendar of what Oregon's city councils, county boards, Metro and the Legislature are deciding, with plain-language guides to taking part."},
         {"@type": "NGO", "@id": "https://barnoneinc.org/#org", "name": "BarNone", "url": "https://barnoneinc.org",
