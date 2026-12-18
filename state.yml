@@ -27,7 +27,7 @@ pages:
   share_alt: {en: "CivicsOR: Get Engaged, Oregon.", es: "CivicsOR: Participe, Oregon."}
   alternate_names: [Civics OR, Civics Oregon]
   nav: [calendar, legislature, federal, engage, reps]
-  spanish: [index.html, engage.html, reps.html, about.html, privacy.html, coverage.html, disaster.html, federal.html]
+  spanish: [index.html, engage.html, reps.html, about.html, privacy.html, coverage.html, disaster.html, federal.html, legislature.html]
   footer: [about, coverage, disaster, privacy]
   reviewed_es: "Revisado en noviembre de 2026. Esta guía es información general, no asesoría legal. Las reglas cambian, así que revise las fuentes antes de depender de un plazo. La mayoría de las fuentes oficiales están solo en inglés."
   # The state's own entries in the disaster page's "More help" card.
@@ -40,3 +40,60 @@ pages:
       - "<strong>211info</strong>: llame al 2-1-1, envíe su código postal por mensaje de texto al 898211, o visite <a href=\"https://www.211info.org/\" rel=\"noopener\" hreflang=\"en\">211info.org</a> para comida, vivienda y otra ayuda local."
     then_es:
       - "<strong>Preguntas de seguros</strong>: la <a href=\"https://dfr.oregon.gov/insure/home/storm\" rel=\"noopener\" hreflang=\"en\">División de Regulación Financiera de Oregon (en inglés)</a> tiene defensores del consumidor que ayudan gratis con los reclamos después de un desastre. Llame al 888-877-4894."
+  # The Legislature page (engine pages/framework.py legislature(), site/legislature.js).
+  legislature:
+    capitol: Oregon State Capitol, Salem
+    session_start: "2027-01-11"
+    example: HB 2001
+    bill_url: "https://olis.oregonlegislature.gov/liz/{session}/Measures/Overview/{idns}"
+    vote_word: work session
+    testify_url: https://www.oregonlegislature.gov/citizen_engagement/Pages/How-to-Testify.aspx
+    watch_url: agenda
+    watch_home: https://olis.oregonlegislature.gov/liz/
+    schedule_url: https://olis.oregonlegislature.gov/liz/
+    schedule_label: olis.oregonlegislature.gov
+    en:
+      title: The Oregon Legislature, Day by Day
+      desc: Every Oregon Legislature committee meeting coming up, with the bills on each agenda, topic filters, and how to testify in person or remotely.
+      eyebrow: Oregon Legislature
+      h1: What the Legislature is hearing, day by day.
+      lede: Every committee meeting at the Capitol, day by day. See which bills are up, which meetings take public testimony, and how to register before it closes.
+      note: The 2027 long session starts in January. Until then, these are interim committees, which meet during Legislative Days to study issues between sessions.
+      terms:
+        - [Public hearing, "The committee takes public testimony on the bill. This is your chance to speak, in person or remotely, or to send written testimony."]
+        - [Work session, "The committee discusses the bill and may vote on amendments and on sending it to the floor. There's usually no public testimony, but you can watch."]
+        - [Informational meeting, "A briefing for the committee from agencies, experts or invited guests. No votes."]
+      testify_title: How to testify
+      testify_steps:
+        - Find the bill on a committee's agenda. Registration opens once a public hearing is scheduled.
+        - "On the bill's OLIS page, choose <strong>Register to Testify</strong>, in person or remotely by video or phone. Registration closes 30 minutes before the meeting starts."
+        - "Or choose <strong>Submit Testimony</strong> to send it in writing, up to 48 hours after the meeting's scheduled start."
+        - "Keep it short: who you are, where you live, and how the bill would affect you."
+      testify_link: How to testify, from the Legislature
+      testify_label: How to testify
+      watch_text: "Committee meetings and floor sessions stream live on OLIS, the Legislature's information system, and the recordings are kept. Open a committee's page and pick the meeting date."
+      watch_link: Open OLIS
+      watch: Watch live or later
+      between: "Between sessions, interim committees meet only during Legislative Days, a few days every month or two. Once the 2027 session starts in January, most committees meet several times a week."
+    es:
+      title: La Legislatura de Oregon, día por día
+      desc: Cada reunión de los comités de la Legislatura de Oregon, con los proyectos de ley de cada agenda, filtros por tema y cómo testificar en persona o a distancia.
+      eyebrow: Legislatura de Oregon
+      h1: Lo que la Legislatura está tratando, día por día.
+      lede: Cada reunión de comité en el Capitolio, día por día. Vea qué proyectos de ley se tratan, qué reuniones reciben testimonio del público y cómo registrarse antes de que se cierre el registro.
+      note: La sesión larga de 2027 empieza en enero. Hasta entonces, estos son comités interinos, que se reúnen durante los Días Legislativos para estudiar temas entre sesiones.
+      terms:
+        - [Audiencia pública (public hearing), "El comité recibe testimonio del público sobre el proyecto de ley. Es su oportunidad de hablar, en persona o a distancia, o de enviar testimonio por escrito."]
+        - [Sesión de trabajo (work session), "El comité habla del proyecto de ley y puede votar enmiendas y si lo envía al pleno. Por lo general no hay testimonio del público, pero usted puede observar."]
+        - [Reunión informativa (informational meeting), "Una sesión informativa para el comité de agencias, expertos o invitados. No hay votaciones."]
+      testify_title: Cómo testificar
+      testify_steps:
+        - Busque el proyecto de ley en la agenda de un comité. El registro se abre cuando se programa una audiencia pública.
+        - "En la página del proyecto de ley en OLIS, elija <strong>Register to Testify</strong> para testificar en persona o a distancia por video o teléfono. El registro se cierra 30 minutos antes de que empiece la reunión."
+        - "O elija <strong>Submit Testimony</strong> para enviarlo por escrito, hasta 48 horas después de la hora programada de la reunión."
+        - "Sea breve: quién es usted, dónde vive y cómo le afectaría el proyecto de ley."
+      testify_link: Cómo testificar, de la Legislatura (en inglés)
+      watch_text: "Las reuniones de los comités y las sesiones del pleno se transmiten en vivo en OLIS, el sistema de información de la Legislatura, y las grabaciones se guardan. Abra la página de un comité y elija la fecha de la reunión."
+      watch_link: Abrir OLIS (en inglés)
+      watch: Ver en vivo o después
+      between: "Entre sesiones, los comités interinos se reúnen solo durante los Días Legislativos, unos pocos días cada uno o dos meses. Cuando empiece la sesión de 2027 en enero, la mayoría de los comités se reunirán varias veces por semana."

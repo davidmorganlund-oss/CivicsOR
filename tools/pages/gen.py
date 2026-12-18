@@ -244,75 +244,6 @@ site.page("reps.html", body=f'''
 <script src="reps.js"></script>''')
 print(len(ALL), "guides written")
 
-site.page("legislature.html", body=f'''
-
-<section class="hero"><div class="wrap">
-  <p class="eyebrow light">Oregon Legislature</p>
-  <h1>What the Legislature is hearing, day by day.</h1>
-  <p class="lede">Every committee meeting at the Capitol, day by day. See which bills are up, which meetings take public testimony, and how to register before it closes.</p>
-  <p class="small" id="session-note">The 2027 long session starts in January. Until then, these are interim committees, which meet during Legislative Days to study issues between sessions.</p>
-</div></section>
-
-<div class="wrap layout">
-  <main class="main" id="hearings">
-    <div class="heading">
-      <h2 id="day-heading">Committee meetings</h2>
-      <span id="day-count"></span>
-    </div>
-    <div class="chips days scroll" role="group" aria-label="Pick a day" id="days"></div>
-    <div class="find">
-      <label for="bill">Find a bill or a word</label>
-      <input id="bill" type="search" placeholder="A bill number or a word: HB 2001, sentencing, rent" autocomplete="off">
-    </div>
-    <div class="topics-wrap" id="topics-wrap" hidden>
-      <p class="topics-label" id="topics-label">Follow a topic</p>
-      <div class="chips scroll" role="group" aria-labelledby="topics-label" id="topics"></div>
-    </div>
-    <div class="list" id="list" aria-live="polite"><p class="empty">Loading committee meetings…</p></div>
-  </main>
-
-  <aside class="side">
-    <div class="card">
-      <h2>What the agenda words mean</h2>
-      <p><strong>Public hearing.</strong> The committee takes public testimony on the bill. This is your chance to speak, in person or remotely, or to send written testimony.</p>
-      <p><strong>Work session.</strong> The committee discusses the bill and may vote on amendments and on sending it to the floor. There's usually no public testimony, but you can watch.</p>
-      <p><strong>Informational meeting.</strong> A briefing for the committee from agencies, experts or invited guests. No votes.</p>
-    </div>
-    <div class="card">
-      <h2>How to testify</h2>
-      <ol class="tight">
-        <li>Find the bill on a committee's agenda. Registration opens once a public hearing is scheduled.</li>
-        <li>On the bill's OLIS page, choose <strong>Register to Testify</strong>, in person or remotely by video or phone. Registration closes 30 minutes before the meeting starts.</li>
-        <li>Or choose <strong>Submit Testimony</strong> to send it in writing, up to 48 hours after the meeting's scheduled start.</li>
-        <li>Keep it short: who you are, where you live, and how the bill would affect you.</li>
-      </ol>
-      <a class="link" href="https://www.oregonlegislature.gov/citizen_engagement/Pages/How-to-Testify.aspx" rel="noopener">How to testify, from the Legislature</a>
-      <a class="link" href="guides/weigh-in-on-a-state-bill.html">How to weigh in on a bill</a>
-      <a class="link" href="reps.html">Find your legislators</a>
-    </div>
-    <div class="card">
-      <h2>Watch it live</h2>
-      <p>Committee meetings and floor sessions stream live on OLIS, the Legislature's information system, and the recordings are kept. Open a committee's page and pick the meeting date.</p>
-      <a class="link" href="https://olis.oregonlegislature.gov/liz/" rel="noopener">Open OLIS</a>
-    </div>
-    <div class="card">
-      <h2>Get it on your phone</h2>
-      <p>Subscribe once and every committee meeting shows up in the calendar app you already use.</p>
-      <a class="link" href="data/ics/statewide.ics">Subscribe to Legislature committee meetings</a>
-    </div>
-  </aside>
-</div>
-
-''',
-          title="Oregon Legislature committee schedule | CivicsOR",
-          desc="Every Oregon Legislature committee meeting coming up, with the bills on each agenda, topic filters, and how to testify in person or remotely.",
-          share="The Oregon Legislature, day by day",
-          current="legislature",
-          skip=("#hearings", "Skip to the meetings"),
-          foot="Committee meetings, agendas and bill descriptions come from the Oregon Legislature's own public data service and are refreshed every night. <span id=\"updated\"></span> Topics are matched by keyword from the committee's name and each bill's description, so they're a guide, not an official category. Agendas change, so check the committee's page before you go.",
-          tail=f'''
-
-<script src="legislature.js"></script>''')
 
 
 # ---------- About and Coverage ----------
@@ -358,6 +289,7 @@ site.page("about.html", body=f'''
           skip=("#about", "Skip to the page"),
           foot="CivicsOR reads public calendars every night and links every meeting back to its host.")
 
+site.legislature()
 site.coverage()
 site.disaster()
 site.federal()

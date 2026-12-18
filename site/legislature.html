@@ -7,10 +7,10 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2DM7BG2KFJ"></script>
 <script src="analytics.js"></script>
-<title>Oregon Legislature committee schedule | CivicsOR</title>
+<title>The Oregon Legislature, Day by Day | CivicsOR</title>
 <meta name="description" content="Every Oregon Legislature committee meeting coming up, with the bills on each agenda, topic filters, and how to testify in person or remotely.">
 <meta property="og:site_name" content="CivicsOR">
-<meta property="og:title" content="The Oregon Legislature, day by day">
+<meta property="og:title" content="The Oregon Legislature, Day by Day">
 <meta property="og:description" content="Every Oregon Legislature committee meeting coming up, with the bills on each agenda, topic filters, and how to testify in person or remotely.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://civicsor.org/share.png">
@@ -34,6 +34,9 @@
 <!-- seo -->
 <link rel="canonical" href="https://civicsor.org/legislature.html">
 <meta property="og:url" content="https://civicsor.org/legislature.html">
+<link rel="alternate" hreflang="en" href="https://civicsor.org/legislature.html">
+<link rel="alternate" hreflang="es" href="https://civicsor.org/es/legislature.html">
+<link rel="alternate" hreflang="x-default" href="https://civicsor.org/legislature.html">
 <!-- seo -->
 </head>
 <body>
@@ -42,6 +45,7 @@
 
 <header class="top"><div class="wrap">
   <a class="brand" href="./">Civics<span>OR</span></a>
+  <a class="lang-switch" href="es/legislature.html" lang="es" hreflang="es">Español</a>
   <nav aria-label="Main">
     <a href="./" aria-label="Community Calendar"><span class="full">Community Calendar</span><span class="short">Calendar</span></a>
     <a href="legislature.html" aria-current="page">Legislature</a>
@@ -50,7 +54,6 @@
     <a href="reps.html" aria-label="My representatives"><span class="full">My representatives</span><span class="short">My reps</span></a>
   </nav>
 </div></header>
-
 <section aria-label="Introduction" class="hero"><div class="wrap">
   <p class="eyebrow light">Oregon Legislature</p>
   <h1>What the Legislature is hearing, day by day.</h1>
@@ -73,7 +76,8 @@
       <p class="topics-label" id="topics-label">Follow a topic</p>
       <div class="chips scroll" role="group" aria-labelledby="topics-label" id="topics"></div>
     </div>
-    <div class="list" id="list" aria-live="polite"><p class="empty">Loading committee meetings…</p></div>
+    <div class="list" id="list" aria-live="polite"><p class="empty js-only">Loading committee meetings…</p></div>
+    <noscript><p class="empty">This list needs JavaScript, which is turned off in your browser. The Legislature posts every committee meeting at <a href="https://olis.oregonlegislature.gov/liz/">olis.oregonlegislature.gov</a>.</p></noscript>
   </main>
 
   <aside class="side">
@@ -107,13 +111,12 @@
     </div>
   </aside>
 </div>
-
 <footer><div class="wrap">
-  <p>Committee meetings, agendas and bill descriptions come from the Oregon Legislature's own public data service and are refreshed every night. <span id="updated"></span> Topics are matched by keyword from the committee's name and each bill's description, so they're a guide, not an official category. Agendas change, so check the committee's page before you go.</p>
+  <p>Committee meetings come from the Legislature’s own calendar and are refreshed every night. <span id="updated"></span> Topics are matched by keyword from the committee’s name and each bill’s description, so they’re a guide, not an official category. Agendas change, so check the Legislature’s page before you go.</p>
   <p class="by-barnone"><a href="https://barnoneinc.org"><img src="barnone-phoenix.png" alt="" width="28" height="28"><span>A service of <strong>BarNone, Inc.</strong></span></a> An independent nonprofit. CivicsOR is not a government website, is not affiliated with any government agency, and does not speak for any public office.</p>
   <p class="footer-links"><a href="about.html">About</a> · <a href="coverage.html">Coverage</a> · <a href="disaster.html">Disaster help</a> · <a href="privacy.html">Privacy</a> · <a href="about.html#accessibility">Accessibility</a> · <a href="mailto:admin@barnoneinc.org?subject=CivicsOR%3A%20report%20a%20problem">Report a problem or a missing meeting</a></p>
 </div></footer>
-
+<script src="state.js"></script>
 <script src="legislature.js"></script>
 </body>
 </html>

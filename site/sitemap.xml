@@ -91,6 +91,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/"/>
   </url>
   <url>
+    <loc>https://civicsor.org/es/legislature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/legislature.html"/>
+  </url>
+  <url>
     <loc>https://civicsor.org/es/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/privacy.html"/>
@@ -212,6 +218,9 @@
   </url>
   <url>
     <loc>https://civicsor.org/legislature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/legislature.html"/>
   </url>
   <url>
     <loc>https://civicsor.org/privacy.html</loc>
