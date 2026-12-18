@@ -4,7 +4,7 @@ PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Marion County
 BEGIN:VEVENT
 UID:f54c15df6a43@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20261222T020000Z
 DTEND:20261222T030000Z
 SUMMARY:City Council Meeting (City of Keizer)
@@ -13,7 +13,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3526/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5e1fec421252@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20261225T023000Z
 DTEND:20261225T043000Z
 SUMMARY:CANCELLED: Planning Commission Meeting (City of Woodburn)
@@ -23,7 +23,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:865fd7496297@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:Woodburn City Council Meeting (City of Woodburn)
 LOCATION:
@@ -31,7 +31,7 @@ URL:https://www.woodburn-or.gov/Calendar.aspx?EID=1781
 END:VEVENT
 BEGIN:VEVENT
 UID:b055d2e13636@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:City Council meeting (City of Salem)
@@ -41,7 +41,7 @@ URL:https://www.cityofsalem.net/government/city-council-mayor/city-council-
 END:VEVENT
 BEGIN:VEVENT
 UID:780b25f96ca6@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:City Council Meeting (City of Keizer)
@@ -50,7 +50,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3482/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0e3f30adb620@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270106T013000Z
 DTEND:20270106T023000Z
 SUMMARY:Board Meeting (Executive Session) (Salem-Keizer Public Schools)
@@ -60,7 +60,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:68cc36a57b0c@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270109T160000Z
 DTEND:20270109T170000Z
 SUMMARY:Board Meeting (Winter Retreat) (Salem-Keizer Public Schools)
@@ -70,7 +70,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:6dfdec6a27e4@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270109T160000Z
 DTEND:20270109T170000Z
 SUMMARY:Junta Directive Escolar (Retiro de Invierno) (Salem-Keizer Public S
@@ -81,7 +81,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:8d283cc77de8@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Woodburn City Council Meeting (City of Woodburn)
 LOCATION:
@@ -89,7 +89,7 @@ URL:https://www.woodburn-or.gov/Calendar.aspx?EID=1727
 END:VEVENT
 BEGIN:VEVENT
 UID:0713f57d7d36@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:City Council Work Session Meeting (City of Keizer)
@@ -98,7 +98,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3393/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6c0d92240781@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:City Council meeting (City of Salem)
@@ -108,7 +108,7 @@ URL:https://www.cityofsalem.net/government/city-council-mayor/city-council-
 END:VEVENT
 BEGIN:VEVENT
 UID:06061f7c1368@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Keizer Parks & Recreation Advisory Board Meeting (City of Keizer)
@@ -117,7 +117,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3567/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:bda88f2979a2@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Board Meeting (Business Session) (Salem-Keizer Public Schools)
@@ -127,7 +127,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:2e462540cf15@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Junta Directive Escolar (Sesión de negocios) (Salem-Keizer Public 
@@ -138,7 +138,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:c6893a1a1244@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Planning Commission Meeting (City of Keizer)
@@ -147,7 +147,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3580/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d55065ced6c1@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:Volunteer Coordinating Committee Meeting (City of Keizer)
@@ -156,7 +156,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3555/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:7a81967b4267@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:Board Meeting (Business Session) (Salem-Keizer Public Schools)
@@ -166,7 +166,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:33a9c2f7c2d9@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:Junta Directive Escolar (Sesión de negocios) (Salem-Keizer Public 
@@ -177,7 +177,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:def99a38f71f@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270115T023000Z
 DTEND:20270115T043000Z
 SUMMARY:Planning Commission Meeting (City of Woodburn)
@@ -186,7 +186,7 @@ URL:https://www.woodburn-or.gov/Calendar.aspx?EID=559
 END:VEVENT
 BEGIN:VEVENT
 UID:ffb8c1ef3387@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Meeting (City of Keizer)
@@ -195,7 +195,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3485/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c3bb0791ab5b@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270122T020000Z
 DTEND:20270122T030000Z
 SUMMARY:Multi-Modal Safety Committee Meeting (City of Keizer)
@@ -204,7 +204,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3530/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:755033ee375c@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Woodburn City Council Meeting (City of Woodburn)
 LOCATION:
@@ -212,7 +212,7 @@ URL:https://www.woodburn-or.gov/Calendar.aspx?EID=1782
 END:VEVENT
 BEGIN:VEVENT
 UID:0109ad8dd074@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:City Council meeting (City of Salem)
@@ -222,7 +222,7 @@ URL:https://www.cityofsalem.net/government/city-council-mayor/city-council-
 END:VEVENT
 BEGIN:VEVENT
 UID:ac4db8ce12fc@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:Public Arts Commission Meeting (City of Keizer)
@@ -231,7 +231,7 @@ URL:https://keizeror.portal.civicclerk.com/event/513/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:289d8929c373@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:Board Meeting (Limited Business Session) (Salem-Keizer Public Schoo
@@ -242,7 +242,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:66e91cdad487@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:Junta Directive Escolar (Sesión de trabajo) (Salem-Keizer Public S
@@ -253,7 +253,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:ed8e2b7ebd70@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270129T023000Z
 DTEND:20270129T043000Z
 SUMMARY:Planning Commission Meeting (City of Woodburn)
@@ -262,7 +262,7 @@ URL:https://www.woodburn-or.gov/Calendar.aspx?EID=937
 END:VEVENT
 BEGIN:VEVENT
 UID:a83cfadd8593@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:City Council Meeting (City of Keizer)
@@ -271,7 +271,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3470/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f66af4849782@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Woodburn City Council Meeting (City of Woodburn)
 LOCATION:
@@ -279,7 +279,7 @@ URL:https://www.woodburn-or.gov/Calendar.aspx?EID=1728
 END:VEVENT
 BEGIN:VEVENT
 UID:c872c7373879@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270209T020000Z
 DTEND:20270209T030000Z
 SUMMARY:Long Range Planning Task Force (City of Keizer)
@@ -288,7 +288,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3483/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9920e11ac9b6@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270209T020000Z
 DTEND:20270209T030000Z
 SUMMARY:City Council meeting (City of Salem)
@@ -298,7 +298,7 @@ URL:https://www.cityofsalem.net/government/city-council-mayor/city-council-
 END:VEVENT
 BEGIN:VEVENT
 UID:ec81ad8d4440@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:Keizer Parks & Recreation Advisory Board Meeting (City of Keizer)
@@ -307,7 +307,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3568/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e4fcc4ae5c33@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:Board Meeting (Business Session) (Salem-Keizer Public Schools)
@@ -317,7 +317,7 @@ URL:https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:1c473700176e@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270211T020000Z
 DTEND:20270211T030000Z
 SUMMARY:Planning Commission Meeting (City of Keizer)
@@ -326,7 +326,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3581/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9f9179be6be4@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270212T020000Z
 DTEND:20270212T030000Z
 SUMMARY:Volunteer Coordinating Committee Meeting (City of Keizer)
@@ -335,7 +335,7 @@ URL:https://keizeror.portal.civicclerk.com/event/3556/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:28a80149a9f7@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270212T023000Z
 DTEND:20270212T043000Z
 SUMMARY:Planning Commission Meeting (City of Woodburn)
@@ -344,7 +344,7 @@ URL:https://www.woodburn-or.gov/Calendar.aspx?EID=560
 END:VEVENT
 BEGIN:VEVENT
 UID:71557826b283@civicsor
-DTSTAMP:20261218T175345Z
+DTSTAMP:20261218T190422Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council Meeting (City of Keizer)
