@@ -358,27 +358,8 @@ site.page("about.html", body=f'''
           skip=("#about", "Skip to the page"),
           foot="CivicsOR reads public calendars every night and links every meeting back to its host.")
 
-site.page("coverage.html", body=f'''
-
-<section class="hero"><div class="wrap">
-  <p class="eyebrow light">Coverage</p>
-  <h1>What the calendar covers</h1>
-  <p class="lede" id="cov-summary">Loading…</p>
-</div></section>
-
-<main class="wrap" id="coverage" style="padding-block: 32px 64px; display: flex; flex-direction: column; gap: 12px; max-width: 860px">
-  <p>Open a county to see the calendars we read there and when each one was last read. Where we can't read a county's calendars yet, we link to its own meetings page. Know a calendar we're missing? <a href="mailto:{REPORT}?subject=CivicsOR%20missing%20calendar">Tell us</a>.</p>
-  <div id="cov-list" style="display: flex; flex-direction: column; gap: 12px"></div>
-</main>
-
-''',
-          title="Coverage | CivicsOR",
-          desc="Every public calendar CivicsOR reads each night, county by county, and when each was last read.",
-          current="",
-          skip=("#coverage", "Skip to the list"),
-          foot="Calendars are read every night. When one can't be reached, the site keeps showing what it listed before.",
-          tail=f'''
-<script src="coverage.js"></script>''')
+site.coverage()
+site.disaster()
 
 
 # ---------- Privacy ----------

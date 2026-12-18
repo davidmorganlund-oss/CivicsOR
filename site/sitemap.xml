@@ -8,6 +8,15 @@
   </url>
   <url>
     <loc>https://civicsor.org/coverage.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/coverage.html"/>
+  </url>
+  <url>
+    <loc>https://civicsor.org/disaster.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/disaster.html"/>
   </url>
   <url>
     <loc>https://civicsor.org/engage.html</loc>
@@ -20,6 +29,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/about.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/about.html"/>
+  </url>
+  <url>
+    <loc>https://civicsor.org/es/coverage.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/coverage.html"/>
+  </url>
+  <url>
+    <loc>https://civicsor.org/es/disaster.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/disaster.html"/>
   </url>
   <url>
     <loc>https://civicsor.org/es/engage.html</loc>
