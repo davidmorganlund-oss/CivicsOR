@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-17T17:15:02-08:00</updated>
+  <updated>2026-12-18T08:46:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:ef385d6d61ff:new</id>
+    <title>New meeting: Planning Commission Regular Meeting (2027-02-16 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/2295/overview"/>
+    <summary>City of Yachats · 2027-02-16 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:26464655f92f:new</id>
     <title>New meeting: Finance Committee Meeting (2027-02-11 14:00)</title>
@@ -138,12 +145,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://toledoor.portal.civicclerk.com/event/133/overview"/>
     <summary>City of Toledo · 2026-12-23 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d84a80a15d14:new</id>
-    <title>New meeting: Lincoln County Citizen Corps Coordinating Council (2026-12-17 15:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=2729"/>
-    <summary>Lincoln County · 2026-12-17 15:00 (PT)</summary>
   </entry>
 </feed>

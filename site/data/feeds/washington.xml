@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-17T17:15:02-08:00</updated>
+  <updated>2026-12-18T08:46:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
+    <title>New meeting: Library Board Meeting (2027-02-16 19:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://cedarmillbethany.libcal.com/event/17486151"/>
+    <summary>Cedar Mill &amp; Bethany Community Libraries · 2027-02-16 19:00 (PT) · Cedar Mill Library, Elm &amp; Oak Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:09aff9028b4d:new</id>
+    <title>New meeting: Board of County Commissioners (BCC) (2027-02-16 10:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13646"/>
+    <summary>Washington County · 2027-02-16 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e218febbac06:new</id>
+    <title>New meeting: BCC Work Session (2027-02-16 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13645"/>
+    <summary>Washington County · 2027-02-16 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:fd0607147b57:new</id>
     <title>New meeting: Land Use Hearings (2027-01-21 09:00)</title>
@@ -70,34 +91,6 @@
     <summary>Washington County · 2027-02-09 09:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:4138464b6893:new</id>
-    <title>New meeting: Council meeting (2026-12-17 10:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3767&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-17 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Written Public Comment; Councilor Communication Materials; Resolution No. 26-5651 For the Purpose of Adding, Amending, or Canceling Fifteen Projects of the 2027-2030 MTIP to Meet Federal Project…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4138464b6893:agenda</id>
-    <title>Agenda posted: Council meeting (2026-12-17 10:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3767_A_Council_meeting_26-12-17_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-17 10:00 (PT) · Metro Regional Center, Council chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Written Public Comment; Councilor Communication Materials; Resolution No. 26-5651 For the Purpose of Adding, Amending, or Canceling Fifteen Projects of the 2027-2030 MTIP to Meet Federal Project…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4cb07b215947:new</id>
-    <title>New meeting: Joint Policy Advisory Committee on Transportation (JPACT) (2026-12-17 07:30)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3762&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-17 07:30 (PT) · https://zoom.us/j/91720995437 Webinar ID: 917 2099 5437 or +1 507 473 4847 (toll free) · On the agenda: JPACT Workplan; Fatal Crash Report; Transit Minute</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4cb07b215947:agenda</id>
-    <title>Agenda posted: Joint Policy Advisory Committee on Transportation (JPACT) (2026-12-17 07:30)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3762_A_Joint_Policy_Advisory_Committee_on_Transportation_%28JPACT%29_26-12-17_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-17 07:30 (PT) · https://zoom.us/j/91720995437 Webinar ID: 917 2099 5437 or +1 507 473 4847 (toll free) · On the agenda: JPACT Workplan; Fatal Crash Report; Transit Minute</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:8e1df3e88220:new</id>
     <title>New meeting: Citizenship Class | Clase de Ciudadanía (2027-02-03 18:00)</title>
     <updated>2026-12-10T12:00:00Z</updated>
@@ -131,20 +124,6 @@
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674d5"/>
     <summary>Washington County Cooperative Library Services · 2027-01-06 18:00 (PT) · Cornelius Public Library, 1370 N Adair St, Cornelius</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7c2252d65b5f:new</id>
-    <title>New meeting: Council work session (2026-12-17 10:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3772&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-17 10:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Targeted Universalism Implementation Update</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7c2252d65b5f:agenda</id>
-    <title>Agenda posted: Council work session (2026-12-17 10:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3772_A_Council_work_session_26-12-17_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-17 10:00 (PT) · Metro Regional Center, Council Chamber; https://zoom.us/j/615079992 (Webinar ID: 615079992) or 253-205-0468 (toll free), https://www.youtube.com/@OregonMetro/streams · On the agenda: Targeted Universalism Implementation Update</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:53692319146e:new</id>
@@ -418,20 +397,6 @@
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13354"/>
     <summary>Washington County · 2026-12-24 09:00 (PT) · Adams Crossing, 161 NW Adams Avenue, Olympic Conference Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:552b3cc12af5:new</id>
-    <title>New meeting: Homeless Solutions Advisory Council (2026-12-17 14:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13341"/>
-    <summary>Washington County · 2026-12-17 14:00 (PT) · Hybrid (In-Person and Virtual)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ad5ed6a86dfc:new</id>
-    <title>New meeting: Land Use Hearings (2026-12-17 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13510"/>
-    <summary>Washington County · 2026-12-17 09:00 (PT) · virtual</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:fecbd0f8ac5e:new</id>

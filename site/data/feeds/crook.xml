@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-17T17:15:02-08:00</updated>
+  <updated>2026-12-18T08:46:22-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3bcee9f44ed3:new</id>
+    <title>New meeting: Board of Commissioners Special Meeting (2027-02-16 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5574/overview"/>
+    <summary>Crook County · 2027-02-16 14:00 (PT) · 320 NE Court Street, Prineville</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:8bf286ad6d7b:agenda</id>
     <title>Agenda posted: Planning Commission Meeting 4th Wednesday (2027-01-27 16:00)</title>
@@ -119,13 +126,6 @@
     <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:6b8ac7d81756:agenda</id>
-    <title>Agenda posted: Public Advisory Committee - Balancing Working Lands and Energy (2026-12-17 13:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5561/files/agenda/10056"/>
-    <summary>Crook County · 2026-12-17 13:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome – Marlo Dill; Review of minutes; Review of Goal 5 administrative rules and current comprehensive plan related to groundwater resources</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:7da4460cc6d0:new</id>
     <title>New meeting: Board of Commissioners Work Session (2027-01-27 09:00)</title>
     <updated>2026-11-28T12:00:00Z</updated>
@@ -180,12 +180,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.cityofprineville.com/Calendar.aspx?EID=382"/>
     <summary>City of Prineville · 2026-12-22 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6b8ac7d81756:new</id>
-    <title>New meeting: Public Advisory Committee - Balancing Working Lands and Energy (2026-12-17 13:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5561/overview"/>
-    <summary>Crook County · 2026-12-17 13:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome – Marlo Dill; Review of minutes; Review of Goal 5 administrative rules and current comprehensive plan related to groundwater resources</summary>
   </entry>
 </feed>
