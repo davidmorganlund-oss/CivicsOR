@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T08:46:22-08:00</updated>
+  <updated>2026-12-18T08:54:38-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
@@ -190,14 +190,14 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:85ffabfce00f:new</id>
-    <title>New meeting: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
+    <title>New meeting: Planning Commission (2027-01-06 18:30)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13763"/>
     <summary>Washington County · 2027-01-06 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:85ffabfce00f:cancelled</id>
-    <title>Cancelled: Planning Commission - Jan 06 2027 (2027-01-06 18:30)</title>
+    <title>Cancelled: Planning Commission (2027-01-06 18:30)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13763"/>
     <summary>Washington County · 2027-01-06 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>

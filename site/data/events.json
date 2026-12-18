@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:46:22-08:00",
+ "generated": "2026-12-18T08:54:38-08:00",
  "events": [
   {
    "id": "f97bf3e4583d",
@@ -249,9 +249,17 @@
    "all_day": false,
    "location": "Community Center - Conference Room D and Zoom, 104 East Main Street",
    "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1480",
-   "agenda_url": "",
+   "agenda_url": "https://www.cityoftalent.org/AgendaCenter/ViewFile/Agenda/_12222026-298",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "DLCD Green Infrastructure Grant 5.1.1. Irrigation to Medians Update 5.1.2. Bioswales- Consideration of Recommendation",
+    "Tree City USA Application 5.2.1. Consideration of proposed Annual Work Plan",
+    "Council Goal Setting"
+   ],
+   "highlights_more": 7,
+   "agenda_text": "DLCD Green Infrastructure Grant 5.1.1. Irrigation to Medians Update 5.1.2. Bioswales- Consideration of Recommendation \u00b7 Tree City USA Application 5.2.1. Consideration of proposed Annual Work Plan \u00b7 Council Goal Setting \u00b7 Arbor Day 2027 \u00b7 Tree markers project \u00b7 Tree code revisions \u00b7 Work Party Schedule for Winter 2027 \u00b7 Heritage Trees \u00b7 FEMA Phase 2 Hazard Mitigation Grant, planting update \u00b7 Article for Flash/TNR",
+   "agenda_read": 4
   },
   {
    "id": "54e844d514d2",
@@ -623,7 +631,7 @@
    "all_day": false,
    "location": "16345 6th St.",
    "url": "https://www.lapineoregon.gov/Calendar.aspx?EID=381",
-   "agenda_url": "",
+   "agenda_url": "https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_12232026-149?html=true",
    "note": "",
    "cancelled": true
   },
@@ -660,7 +668,7 @@
    "all_day": false,
    "location": "Council Chambers, 101 NW A St.",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5665",
-   "agenda_url": "",
+   "agenda_url": "https://www.grantspassoregon.gov/AgendaCenter/ViewFile/Agenda/_12232026-5632",
    "note": "",
    "cancelled": true
   },
@@ -1418,7 +1426,7 @@
    "all_day": false,
    "location": "",
    "url": "https://www.cityofprineville.com/Calendar.aspx?EID=431",
-   "agenda_url": "",
+   "agenda_url": "https://www.cityofprineville.com/AgendaCenter/ViewFile/Agenda/_01042027-85",
    "note": "",
    "cancelled": false
   },
@@ -1820,7 +1828,7 @@
    "all_day": false,
    "location": "104 E Main St",
    "url": "https://www.cityoftalent.org/Calendar.aspx?EID=1320",
-   "agenda_url": "",
+   "agenda_url": "https://www.cityoftalent.org/AgendaCenter/ViewFile/Agenda/_01052027-290?html=true",
    "note": "",
    "cancelled": false
   },
@@ -1862,7 +1870,7 @@
   },
   {
    "id": "0e3f30adb620",
-   "title": "Board Meeting (Executive Session) - 01/05/27",
+   "title": "Board Meeting (Executive Session)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -1874,7 +1882,7 @@
    "all_day": false,
    "location": "Virtual Board Meeting",
    "url": "https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&Id=244",
-   "agenda_url": "",
+   "agenda_url": "https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&Id=244",
    "note": "",
    "cancelled": false
   },
@@ -1913,7 +1921,7 @@
    "url": "https://ashlandor.portal.civicclerk.com/event/1642/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "9eba5e8da817",
@@ -2395,7 +2403,7 @@
   },
   {
    "id": "b9cf94a235f8",
-   "title": "2027-01-06 Park Commission Study Session",
+   "title": "Park Commission Study Session",
    "host": "City of Ashland",
    "source": "ashland",
    "area": "Ashland",
@@ -2614,7 +2622,7 @@
   },
   {
    "id": "85ffabfce00f",
-   "title": "Planning Commission - Jan 06 2027",
+   "title": "Planning Commission",
    "host": "Washington County",
    "source": "washington-county",
    "area": "countywide",
@@ -2851,7 +2859,7 @@
   },
   {
    "id": "68cc36a57b0c",
-   "title": "Board Meeting (Winter Retreat) - 01/09/27",
+   "title": "Board Meeting (Winter Retreat)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -2869,7 +2877,7 @@
   },
   {
    "id": "6dfdec6a27e4",
-   "title": "Junta Directive Escolar (Retiro de Invierno) - 01/09/27",
+   "title": "Junta Directive Escolar (Retiro de Invierno)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -3956,7 +3964,7 @@
   },
   {
    "id": "bda88f2979a2",
-   "title": "Board Meeting (Business Session) - 01/12/27",
+   "title": "Board Meeting (Business Session)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -3974,7 +3982,7 @@
   },
   {
    "id": "2e462540cf15",
-   "title": "Junta Directive Escolar (Sesi\u00f3n de negocios) - 01/12/27",
+   "title": "Junta Directive Escolar (Sesi\u00f3n de negocios)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -4361,7 +4369,7 @@
   },
   {
    "id": "558d553ec62d",
-   "title": "2027-01-13 Park Commission Business Meeting",
+   "title": "Park Commission Business Meeting",
    "host": "City of Ashland",
    "source": "ashland",
    "area": "Ashland",
@@ -4891,7 +4899,7 @@
   },
   {
    "id": "7a81967b4267",
-   "title": "Board Meeting (Business Session) - 01/14/27",
+   "title": "Board Meeting (Business Session)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -4909,7 +4917,7 @@
   },
   {
    "id": "33a9c2f7c2d9",
-   "title": "Junta Directive Escolar (Sesi\u00f3n de negocios) - 01/14/27",
+   "title": "Junta Directive Escolar (Sesi\u00f3n de negocios)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -5251,6 +5259,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "60fd2e578823",
+   "title": "City Council Meeting",
+   "host": "City of Irrigon",
+   "source": "irrigon",
+   "area": "Irrigon",
+   "county": "Morrow",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-19T16:00:00-08:00",
+   "end": "2027-01-19T17:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall Building, 500 NE Main Ave, Irrigon",
+   "url": "https://ci.irrigon.or.us/event/city-council-meeting-3/2027-01-19/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "18b5fc5be478",
@@ -6009,7 +6035,7 @@
   },
   {
    "id": "53c997303c1c",
-   "title": "Urban Renewal Commission Meeting - January 20, 2027",
+   "title": "Urban Renewal Commission Meeting",
    "host": "City of Oregon City",
    "source": "oregon-city",
    "area": "Oregon City",
@@ -7241,7 +7267,7 @@
   },
   {
    "id": "289d8929c373",
-   "title": "Board Meeting (Limited Business Session) - 01/26/27",
+   "title": "Board Meeting (Limited Business Session)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -7259,7 +7285,7 @@
   },
   {
    "id": "66e91cdad487",
-   "title": "Junta Directive Escolar (Sesi\u00f3n de trabajo) - 01/26/27",
+   "title": "Junta Directive Escolar (Sesi\u00f3n de trabajo)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -8985,7 +9011,7 @@
   },
   {
    "id": "d410f3c34a04",
-   "title": "2027-02-03 Park Commission Study Session",
+   "title": "Park Commission Study Session",
    "host": "City of Ashland",
    "source": "ashland",
    "area": "Ashland",
@@ -9571,13 +9597,13 @@
   },
   {
    "id": "93978a7f9b78",
-   "title": "One Time Event",
+   "title": "Parks Advisory Board",
    "host": "City of Warrenton",
    "source": "warrenton",
    "area": "Warrenton",
    "county": "Clatsop",
    "tz": "PT",
-   "category": "other",
+   "category": "council",
    "start": "2027-02-08T16:00:00-08:00",
    "end": null,
    "all_day": false,
@@ -10403,7 +10429,7 @@
   },
   {
    "id": "e4fcc4ae5c33",
-   "title": "Board Meeting (Business Session) - 02/09/27",
+   "title": "Board Meeting (Business Session)",
    "host": "Salem-Keizer Public Schools",
    "source": "salem-keizer-sd",
    "area": "Salem",
@@ -10624,7 +10650,7 @@
   },
   {
    "id": "bc3312e4ffeb",
-   "title": "2027-02-10 Joint Session with City Council/Park Commission Business Meeting",
+   "title": "Joint Session with City Council/Park Commission Business Meeting",
    "host": "City of Ashland",
    "source": "ashland",
    "area": "Ashland",
@@ -11462,6 +11488,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "c40d0ce7de30",
+   "title": "City Council Meeting",
+   "host": "City of Irrigon",
+   "source": "irrigon",
+   "area": "Irrigon",
+   "county": "Morrow",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-16T16:00:00-08:00",
+   "end": "2027-02-16T17:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall Building, 500 NE Main Ave, Irrigon",
+   "url": "https://ci.irrigon.or.us/event/city-council-meeting-3/2027-02-16/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "79dc9540974d",
