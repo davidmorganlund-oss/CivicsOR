@@ -1,0 +1,34 @@
+{
+ "generated": "2026-12-18T09:45:47-08:00",
+ "declarations": [
+  {
+   "number": 4907,
+   "id": "DR-4907-OR",
+   "kind": "DR",
+   "title": "Severe Storms, Straight-Line Winds, Flooding, Landslides, and Mudslides",
+   "incident_type": "Severe Storm",
+   "declared": "2026-04-07",
+   "incident_begin": "2025-12-15",
+   "incident_end": "2025-12-21",
+   "ia_deadline": "",
+   "ia_areas": [],
+   "pa_areas": [
+    "Clackamas County",
+    "Clatsop County",
+    "Hood River County",
+    "Lane County",
+    "Lincoln County",
+    "Linn County",
+    "Polk County",
+    "Tillamook County",
+    "Union County",
+    "Wasco County",
+    "Yamhill County"
+   ],
+   "url": "https://www.fema.gov/disaster/4907",
+   "ia_open": false,
+   "centers": [],
+   "local": []
+  }
+ ]
+}
