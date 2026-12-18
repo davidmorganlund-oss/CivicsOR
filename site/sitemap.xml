@@ -49,6 +49,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/engage.html"/>
   </url>
   <url>
+    <loc>https://civicsor.org/es/federal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/federal.html"/>
+  </url>
+  <url>
     <loc>https://civicsor.org/es/guides/contact-your-representatives.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/guides/contact-your-representatives.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/guides/contact-your-representatives.html"/>
@@ -95,6 +101,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/reps.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/reps.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/reps.html"/>
+  </url>
+  <url>
+    <loc>https://civicsor.org/federal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsor.org/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsor.org/es/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsor.org/federal.html"/>
   </url>
   <url>
     <loc>https://civicsor.org/guides/boards-and-commissions.html</loc>
