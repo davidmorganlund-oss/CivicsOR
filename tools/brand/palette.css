@@ -1,0 +1,34 @@
+:root {
+  /* CivicsOR palette, November 2026: coast teal on driftwood. Deep Pacific
+     teal is for text, links, buttons and rules; driftwood and sand carry the
+     large areas, with weathered stone as a second accent. Field and chip
+     borders use stone: 3.8:1 on sand, 4.1:1 on white, 3.1:1 on driftwood
+     (WCAG 1.4.11 asks 3:1). */
+  --teal: #0E5C63; --teal-dark: #08434A; --teal-medium: #1C7A82; --teal-light: #D3E8E8;
+  --driftwood: #E6DED2; --driftwood-light: #F1ECE4; --stone: #8A7B68; --stone-light: #C9BFB1; --sand: #F8F5F0;
+
+  --ground: var(--sand); --ink: #1E2A2C; --petrol: var(--teal); --muted: rgb(30 42 44 / 0.75);
+  --line: rgb(138 123 104 / 0.35); --chip-line: var(--stone); --tint: var(--driftwood-light); --card: #FFFFFF;
+  --accent: var(--teal); --accent-soft: var(--driftwood-light); --accent-ink: var(--teal-dark);
+  --alert-soft: var(--teal-light); --alert-ink: var(--teal-dark);
+  --focus: var(--teal-medium);
+  --hero-bg: var(--driftwood); --hero-ink: #1E2A2C; --hero-heading: var(--teal-dark); --hero-rule: var(--teal);
+  --hero-accent: #5E5040; --field-line: var(--stone);
+  --btn-bg: var(--teal); --btn-ink: #FFFFFF;
+  --brand-accent: var(--stone); --brand-badge: var(--teal-medium); --brand-navy: var(--teal-dark); --notice-focus: var(--driftwood);
+  --sans: "Inter", Arial, system-ui, sans-serif;
+  --display: "Source Serif 4", "Times New Roman", Times, serif;
+  --condensed: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+}
+/* Always the light driftwood look, whatever the device's dark-mode setting.
+   (A dark palette is kept under data-theme="dark" for later use.) */
+:root { color-scheme: light; }
+:root[data-theme="dark"] {
+  --ground: #121A1B; --ink: #EEF2F1; --petrol: #8FD0D3; --muted: rgb(238 242 241 / 0.76);
+  --line: rgb(201 191 177 / 0.25); --chip-line: rgb(201 191 177 / 0.5); --tint: rgb(201 191 177 / 0.12); --card: #1B2526;
+  --accent: #8FD0D3; --accent-soft: rgb(143 208 211 / 0.16); --accent-ink: #D3E8E8;
+  --alert-soft: rgb(143 208 211 / 0.16); --alert-ink: #8FD0D3; --focus: #8FD0D3;
+  --hero-bg: #182324; --hero-ink: #EEF2F1; --hero-heading: #D3E8E8; --hero-rule: #1C7A82;
+  --hero-accent: #C9BFB1; --field-line: rgb(201 191 177 / 0.5);
+  --btn-bg: #1C7A82; --btn-ink: #FFFFFF; --brand-accent: #C9BFB1; --brand-navy: #062F33;
+}

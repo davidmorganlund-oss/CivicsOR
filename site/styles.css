@@ -1,3 +1,6 @@
+/* The shared Civics stylesheet (civics-engine/site/base.css). Each site's
+   colors come from its tools/brand/palette.css, put in where the palette marker
+   is when the pages are built. Edit this file in the engine, not in site/. */
 /* Brand fonts, served from this site (no third-party font requests) */
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/inter-latin-500-normal.woff2") format("woff2"); }
@@ -189,7 +192,7 @@ footer p { margin: 0; flex: 1 1 320px; }
 
 .eyebrow.light { color: var(--hero-accent); margin: 0; }
 
-/* Time zone label under an event's time: Oregon runs on Pacific time, and most of Malheur County on Mountain. */
+/* Time zone label under an event's time, for states with more than one. */
 .when small { display: block; margin-top: 2px; font-family: var(--condensed); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
 .card.warm, .card.warm h2, .card.warm p { color: var(--accent-ink); }
 .card.warm a { color: var(--accent-ink); }
@@ -265,6 +268,7 @@ h3 { font-family: var(--sans); }
 .footer-links { font-size: 15px; }
 .footer-links a { color: inherit; }
 
+.actions a.report { color: var(--muted); font-weight: 500; font-size: 14px; }
 
 /* Legislature page: day and topic chips, bills on each agenda */
 .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
