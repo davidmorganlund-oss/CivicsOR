@@ -12,6 +12,10 @@ nightly publish, rewritten for Oregon.
 ## How it works
 
 - `pipeline/sources.yml` lists the public calendars and published schedules the site reads.
+- The calendar code is shared with the other Civics sites and lives in
+  [civics-engine](https://github.com/davidmorganlund-oss/civics-engine). This
+  site's own settings (name, time zones, holidays, robots.txt policy) are in
+  `state.yml`. To run locally, clone the engine into `engine/` first.
 - `pipeline/build.py` reads each one and writes `site/data/events.json`,
   `site/data/status.json`, the subscribable calendars in `site/data/ics/` and
   the what's-new feeds in `site/data/feeds/`.
