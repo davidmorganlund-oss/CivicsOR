@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T11:14:59-08:00</updated>
+  <updated>2026-12-18T12:25:58-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
@@ -112,6 +112,34 @@
     <summary>City of Irrigon · 2027-01-19 16:00 (PT) · City Hall Building, 500 NE Main Ave, Irrigon</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:d19aa3012722:new</id>
+    <title>New meeting: Board Meeting (Executive Session) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=245"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d19aa3012722:agenda</id>
+    <title>Agenda posted: Board Meeting (Executive Session) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=245"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:579956bc43de:new</id>
+    <title>New meeting: Junta Directive Escolar (Sesión extraordinaria) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=247"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:579956bc43de:agenda</id>
+    <title>Agenda posted: Junta Directive Escolar (Sesión extraordinaria) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=247"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:89f59148fcc1:cancelled</id>
     <title>Cancelled: City Council Business Meeting - No Meeting/Winter Break (2027-01-05 18:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
@@ -124,6 +152,20 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=244"/>
     <summary>Salem-Keizer Public Schools · 2027-01-05 17:30 (PT) · Virtual Board Meeting</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d94277687003:new</id>
+    <title>New meeting: Junta Directive Escolar (Sesión Extraordinaria Virtual) (2027-01-05 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=246"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-05 17:30 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d94277687003:agenda</id>
+    <title>Agenda posted: Junta Directive Escolar (Sesión Extraordinaria Virtual) (2027-01-05 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=246"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-05 17:30 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:38215c93150d:agenda</id>
@@ -1363,47 +1405,5 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5571/overview"/>
     <summary>Crook County · 2027-01-19 15:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1122d427704a:new</id>
-    <title>New meeting: Board of Commissioners Special Meeting (2027-01-14 14:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5570/overview"/>
-    <summary>Crook County · 2027-01-14 14:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2e462540cf15:new</id>
-    <title>New meeting: Junta Directive Escolar (Sesión de negocios) (2027-01-12 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=239"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-12 18:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4edd4786a252:new</id>
-    <title>New meeting: Board of Commissioners Special Meeting (2027-01-12 14:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5569/overview"/>
-    <summary>Crook County · 2027-01-12 14:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:68cc36a57b0c:new</id>
-    <title>New meeting: Board Meeting (Winter Retreat) (2027-01-09 08:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=190"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-09 08:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6dfdec6a27e4:new</id>
-    <title>New meeting: Junta Directive Escolar (Retiro de Invierno) (2027-01-09 08:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=238"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-09 08:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8ee7874222d8:new</id>
-    <title>New meeting: Board of Commissioners Special Meeting (2027-01-07 10:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5568/overview"/>
-    <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville</summary>
   </entry>
 </feed>
