@@ -87,6 +87,7 @@
       legislature: 'State Legislature', legNotFound: 'Legislative districts not found',
       legTitle: function (sd, hd) { return 'Senate District ' + sd + ' · House District ' + hd; },
       senator: 'State Senator', noSenator: 'No senator listed.', rep: 'State Representative', noRep: 'No representative listed.',
+      legIncoming: function (name, when) { return name + ' was elected in November and takes office ' + when + '.'; },
       noRoster: 'We could not load the member list.',
       confirm: 'Each Senate district is two House districts put together, so you have one state senator and one state representative. Members elected in November take office in January, and this list can lag by a few weeks. Confirm current members with the Legislature’s ',
       finder: 'Find Your Legislator', pageEnd: ' page.',
@@ -153,6 +154,7 @@
       legislature: 'Legislatura estatal', legNotFound: 'No se encontraron los distritos legislativos',
       legTitle: function (sd, hd) { return 'Distrito del Senado ' + sd + ' · Distrito de la Cámara ' + hd; },
       senator: 'Senador o senadora estatal', noSenator: 'No hay senador en la lista.', rep: 'Representante estatal', noRep: 'No hay representante en la lista.',
+      legIncoming: function (name, when) { return name + ' ganó la elección de noviembre y asume el cargo el ' + when + '.'; },
       noRoster: 'No pudimos cargar la lista de miembros.',
       confirm: 'Cada distrito del Senado está formado por dos distritos de la Cámara, así que usted tiene un senador o senadora estatal y un o una representante estatal. Los miembros elegidos en noviembre asumen el cargo en enero, y esta lista puede tardar unas semanas en actualizarse. Confirme los miembros actuales en la página de la Legislatura ',
       finder: 'Find Your Legislator (en inglés)', pageEnd: '.',
@@ -194,6 +196,7 @@
   }
 
   var officials = null;
+  var legIncoming = null;  // data/legislature_incoming.json: members elected in November who replace someone else
   var localData = null;
   var mayors = null;
   var countyOfficials = null;
@@ -373,6 +376,30 @@
     card.appendChild(el('span', 'eyebrow', title));
     if (subtitle) card.appendChild(el('h3', null, subtitle));
     return card;
+  }
+
+  function longDay(day) {
+    var p = day.split('-');
+    return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString(S.locale, { month: 'long', day: 'numeric', year: 'numeric' });
+  }
+
+  // Last word of a name, without accents, to tell whether the roster already
+  // shows the member elected in November.
+  function surname(name) {
+    var words = String(name || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[a-z]+/g) || [];
+    words = words.filter(function (w) { return ['jr', 'sr', 'ii', 'iii'].indexOf(w) < 0; });
+    return words.length ? words[words.length - 1] : '';
+  }
+
+  // A legislative seat: the current member, and a note (or, once the new
+  // Legislature convenes, the new member) when November's winner is someone else.
+  function legSeat(card, list, chamber, district, emptyText) {
+    var inc = legIncoming && legIncoming[chamber] && district ? legIncoming[chamber][district] : null;
+    var already = inc && (list || []).some(function (p) { return surname(p.name) === surname(inc); });
+    if (!inc || already) { people(card, list, emptyText); return; }
+    var today = new Date().toISOString().slice(0, 10);
+    if (today >= legIncoming.takes_office) { people(card, [{ name: inc }], emptyText); }
+    else { people(card, list, emptyText); card.appendChild(el('p', 'muted', S.legIncoming(inc, longDay(legIncoming.takes_office)))); }
   }
 
   function people(card, list, emptyText) {
@@ -556,9 +583,9 @@
     var legCard = section(S.legislature, sd || hd ? S.legTitle(sd || '?', hd || '?') : S.legNotFound);
     if (leg) {
       legCard.appendChild(el('h4', null, S.senator));
-      people(legCard, senators, S.noSenator);
+      legSeat(legCard, senators, 'senate', sd, S.noSenator);
       legCard.appendChild(el('h4', null, S.rep));
-      people(legCard, reps, S.noRep);
+      legSeat(legCard, reps, 'house', hd, S.noRep);
     } else {
       legCard.appendChild(el('p', 'muted', S.noRoster));
     }
@@ -614,4 +641,5 @@
   fetch(BASE + 'data/officials.json').then(function (r) { return r.json(); }).then(function (d) { officials = d; }).catch(function () {});
   fetch(BASE + 'data/mayors.json').then(function (r) { return r.json(); }).then(function (d) { mayors = d; }).catch(function () {});
   fetch(BASE + 'data/county_officials.json').then(function (r) { return r.json(); }).then(function (d) { countyOfficials = d; }).catch(function () {});
+  fetch(BASE + 'data/legislature_incoming.json').then(function (r) { return r.json(); }).then(function (d) { legIncoming = d; }).catch(function () {});
 })();

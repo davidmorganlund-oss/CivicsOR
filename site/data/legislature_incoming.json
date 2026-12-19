@@ -1,0 +1,25 @@
+{
+ "_note": "Members elected Nov 3, 2026 who replace a different member when the 2027 Legislature convenes. From the Secretary of State's official results, certified Dec 10, 2026. After takes_office, My Reps shows these names until the nightly roster catches up. Remove this file once the roster shows them.",
+ "takes_office": "2027-01-11",
+ "source": "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf",
+ "as_of": "2026-12-19",
+ "senate": {
+  "3": "Denise D Krause",
+  "6": "Jack Tibbetts",
+  "11": "Virginia Stapleton",
+  "15": "Myrna A Munoz",
+  "16": "Courtney Bangs",
+  "26": "Jeff Helfrich"
+ },
+ "house": {
+  "7": "Kori Rodley",
+  "9": "Claire Lynn",
+  "11": "Ken Jackola",
+  "17": "Dan Farrington",
+  "18": "Amanda Staehely",
+  "21": "Michael Welsh",
+  "27": "Tammy Carpenter",
+  "40": "Michael W Sugar",
+  "52": "Hank Sanders"
+ }
+}
