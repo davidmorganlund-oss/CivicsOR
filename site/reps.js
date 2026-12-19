@@ -78,6 +78,7 @@
       courtWhat: 'A county court is a county judge and two commissioners. The judge chairs it.',
       title: { Judge: 'County Judge', Chair: 'Chair', 'Vice Chair': 'Vice Chair', 'Vice-Chair': 'Vice Chair', President: 'President', 'Pres.': 'President' },
       termEnds: function (y) { return 'Term ends January ' + y; },
+      termEndsDec: function (y) { return 'Term ends December 31, ' + y; },
       incoming: function (name, d, when, seat) { return name + ' was elected ' + (seat ? seat : d ? 'for District ' + d : 'to the board') + ' and takes office in ' + when + '.'; },
       incomingSource: 'Election results',
       bbCounty: 'county page', bbCity: 'city page', bbSource: 'Source: Oregon Blue Book, ',
@@ -145,6 +146,7 @@
       courtWhat: 'Una corte del condado está formada por un juez del condado y dos comisionados. El juez la preside.',
       title: { Judge: 'Juez del condado', Chair: 'Presidencia', 'Vice Chair': 'Vicepresidencia', 'Vice-Chair': 'Vicepresidencia', President: 'Presidencia', 'Pres.': 'Presidencia' },
       termEnds: function (y) { return 'Su período termina en enero de ' + y; },
+      termEndsDec: function (y) { return 'Su período termina el 31 de diciembre de ' + y; },
       incoming: function (name, d, when, seat) { return name + ' fue elegido/a ' + (seat ? seat : d ? 'por el Distrito ' + d : 'para la junta') + ' y asume el cargo en ' + when.replace('January', 'enero de') + '.'; },
       incomingSource: 'Resultados electorales (en inglés)',
       bbCounty: 'página del condado', bbCity: 'página de la ciudad', bbSource: 'Fuente: Oregon Blue Book (en inglés), ',
@@ -480,6 +482,12 @@
     }
   }
 
+  // Counties whose charter starts terms on January 1, so a term the Blue Book
+  // lists as ending in a year ends on December 31 of the year before.
+  // Multnomah County Home Rule Charter 4.20(1): a term "shall begin the first
+  // of the year immediately following that person's election".
+  var TERMS_END_DEC31 = { Multnomah: true };
+
   // County commissioners or county court, from the Oregon Blue Book
   // (data/county_officials.json). Returns true if it added the list.
   function addCountyBoard(card, county) {
@@ -491,7 +499,7 @@
       if (m.term_ends && +m.term_ends <= 2027) onBallot = true;
       var bits = [];
       if (m.title && S.title[m.title]) bits.push(S.title[m.title]);
-      if (m.term_ends) bits.push(S.termEnds(m.term_ends));
+      if (m.term_ends) bits.push(TERMS_END_DEC31[county] ? S.termEndsDec(+m.term_ends - 1) : S.termEnds(m.term_ends));
       if (m.next && LANG === 'en') bits.push(m.next);
       return { name: m.name, seat: m.district || '', byDistrict: m.elected_by === 'district', note: bits.join(' · ') };
     }), '');
