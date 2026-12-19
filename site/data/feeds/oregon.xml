@@ -4,21 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-19T00:05:13-08:00</updated>
+  <updated>2026-12-19T00:08:52-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
-  <entry>
-    <id>tag:civicsor.org,2026:69e2e3818453:new</id>
-    <title>New meeting: City Commission Regular Meeting (third Wednesdays) (2027-02-17 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://oregoncityor.portal.civicclerk.com/event/3584/overview"/>
-    <summary>City of Oregon City · 2027-02-17 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
-  </entry>
   <entry>
     <id>tag:civicsor.org,2026:4f8652d0b50d:new</id>
     <title>New meeting: School Board Meeting (2027-02-17 19:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.riddleschooldistrict.com/"/>
     <summary>Riddle School District 70 · 2027-02-17 19:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:69e2e3818453:new</id>
+    <title>New meeting: City Commission Regular Meeting (third Wednesdays) (2027-02-17 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3584/overview"/>
+    <summary>City of Oregon City · 2027-02-17 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:757d7430212b:new</id>
@@ -28,18 +28,18 @@
     <summary>City of Talent · 2027-02-17 18:45 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:a6f05c73c0ce:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-17 18:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=838"/>
-    <summary>City of Madras · 2027-02-17 18:30 (PT) · City Hall, 125 SW E Street</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:6655a3925653:new</id>
     <title>New meeting: Planning Commission (2027-02-17 18:30)</title>
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13521"/>
     <summary>Washington County · 2027-02-17 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a6f05c73c0ce:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-17 18:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.madras.gov/Calendar.aspx?EID=838"/>
+    <summary>City of Madras · 2027-02-17 18:30 (PT) · City Hall, 125 SW E Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:0d707663cb54:new</id>
@@ -56,6 +56,13 @@
     <summary>City of Grants Pass · 2027-02-17 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:18d5cccdcf39:new</id>
+    <title>New meeting: Board Work Session (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
+    <summary>Eugene School District 4J · 2027-02-17 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:21b4d212b74d:new</id>
     <title>New meeting: City Council Meeting (2027-02-17 18:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
@@ -70,20 +77,6 @@
     <summary>City of Toledo · 2027-02-17 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:85f66e9b6c22:new</id>
-    <title>New meeting: Citizenship Class (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://cornelius-or.libcal.com/event/18052791"/>
-    <summary>Cornelius Public Library · 2027-02-17 18:00 (PT) · Walters Community Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:18d5cccdcf39:new</id>
-    <title>New meeting: Board Work Session (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
-    <summary>Eugene School District 4J · 2027-02-17 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:464720dc1480:new</id>
     <title>New meeting: Citizenship Class | Clase de Ciudadanía (2027-02-17 18:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
@@ -91,11 +84,11 @@
     <summary>Washington County Cooperative Library Services · 2027-02-17 18:00 (PT) · Cornelius Public Library, 1370 N Adair St, Cornelius</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:bc4a8e2cd40c:new</id>
-    <title>New meeting: February Board Meeting (2027-02-17 17:30)</title>
+    <id>tag:civicsor.org,2026:85f66e9b6c22:new</id>
+    <title>New meeting: Citizenship Class (2027-02-17 18:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.ltd.org/event/february-board-meeting/"/>
-    <summary>Lane Transit District · 2027-02-17 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+    <link href="https://cornelius-or.libcal.com/event/18052791"/>
+    <summary>Cornelius Public Library · 2027-02-17 18:00 (PT) · Walters Community Room</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:3d0069693f22:new</id>
@@ -103,6 +96,13 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://wccls.bibliocommons.com/events/6b0e041b12cb570045099961"/>
     <summary>Washington County Cooperative Library Services · 2027-02-17 17:30 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bc4a8e2cd40c:new</id>
+    <title>New meeting: February Board Meeting (2027-02-17 17:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/february-board-meeting/"/>
+    <summary>Lane Transit District · 2027-02-17 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:17bc1944a42f:new</id>
@@ -126,13 +126,6 @@
     <summary>Clatsop County · 2027-02-17 10:30 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:93feb0bb0c12:new</id>
-    <title>New meeting: Metro Technical Advisory Committee meeting (2027-02-17 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/metro-technical-advisory-committee-meeting-2027-02-17"/>
-    <summary>Metro (regional government) · 2027-02-17 09:00 (PT) · Event meeting format Online</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:248b05a86fb3:new</id>
     <title>New meeting: Board of Commissioners Meeting - Public Meeting (2027-02-17 09:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
@@ -140,11 +133,11 @@
     <summary>Umatilla County · 2027-02-17 09:00 (PT) · Courthouse-1-North-Room 130</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:141c6485f83e:new</id>
-    <title>New meeting: Board of Commissioners Meeting (2027-02-17)</title>
+    <id>tag:civicsor.org,2026:93feb0bb0c12:new</id>
+    <title>New meeting: Metro Technical Advisory Committee meeting (2027-02-17 09:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=979"/>
-    <summary>Lincoln County · 2027-02-17 (PT) · The Board of Commissioners Chambers in the Lincoln County Courthouse, 225 W Olive Street</summary>
+    <link href="https://www.oregonmetro.gov/events/metro-technical-advisory-committee-meeting-2027-02-17"/>
+    <summary>Metro (regional government) · 2027-02-17 09:00 (PT) · Event meeting format Online</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:01f56afaca5f:new</id>
@@ -152,6 +145,13 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13584"/>
     <summary>Washington County · 2027-02-17 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:141c6485f83e:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-02-17)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=979"/>
+    <summary>Lincoln County · 2027-02-17 (PT) · The Board of Commissioners Chambers in the Lincoln County Courthouse, 225 W Olive Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:ba89269c5f66:new</id>
@@ -215,6 +215,13 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=486"/>
     <summary>Polk County · 2026-12-22 09:00 (PT) · Main Conference Room, 850 Main St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:978a70089802:new</id>
+    <title>New meeting: Fern Ridge School District Board of Directors (2026-12-21 18:15)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1535?meeting=753591"/>
+    <summary>Fern Ridge School District · 2026-12-21 18:15 (PT) · District Administration Office, 88834 Territorial Road · On the agenda: Enrollment Report; General Fund Revenue and Expenditure Report - Board Action; Integrated Pest Management Plan - Board Approval</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
@@ -1398,12 +1405,5 @@
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://www.troutdaleoregon.gov/Calendar.aspx?EID=706"/>
     <summary>City of Troutdale · 2027-01-20 19:00 (PT) · Troutdale Police Community Center - Kellogg Room, 234 SW Kendall Ct</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:179fe20ece53:new</id>
-    <title>New meeting: Trails Advisory Committee Meeting (2027-01-20 17:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1636/overview"/>
-    <summary>City of Ashland · 2027-01-20 17:00 (PT) · 1195 E Main Street, Ashland</summary>
   </entry>
 </feed>

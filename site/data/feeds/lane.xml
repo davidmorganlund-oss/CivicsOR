@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-19T00:05:13-08:00</updated>
+  <updated>2026-12-19T00:08:52-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:18d5cccdcf39:new</id>
@@ -26,6 +26,13 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1241"/>
     <summary>City of Veneta · 2027-02-17 15:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:978a70089802:new</id>
+    <title>New meeting: Fern Ridge School District Board of Directors (2026-12-21 18:15)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1535?meeting=753591"/>
+    <summary>Fern Ridge School District · 2026-12-21 18:15 (PT) · District Administration Office, 88834 Territorial Road · On the agenda: Enrollment Report; General Fund Revenue and Expenditure Report - Board Action; Integrated Pest Management Plan - Board Approval</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:1815d77a0513:new</id>

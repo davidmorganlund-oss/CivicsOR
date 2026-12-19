@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:07:43-08:00",
+ "generated": "2026-12-19T00:11:40-08:00",
  "legislators": {
   "senate": {
    "27": [
@@ -52,7 +52,7 @@
    ],
    "1": [
     {
-     "name": "David Smith",
+     "name": "David Brock Smith",
      "party": "Republican",
      "phone": "(503) 986-1701",
      "email": "sen.davidbrocksmith@oregonlegislature.gov"
@@ -100,7 +100,7 @@
    ],
    "7": [
     {
-     "name": "James Manning",
+     "name": "James Manning Jr.",
      "party": "Democrat",
      "phone": "(503) 986-1707",
      "email": "sen.jamesmanning@oregonlegislature.gov"
@@ -374,7 +374,7 @@
    ],
    "55": [
     {
-     "name": "Werner Reschke",
+     "name": "E. Werner Reschke",
      "party": "Republican",
      "phone": "(503) 986-1455",
      "email": "rep.ewernerreschke@oregonlegislature.gov"
@@ -390,7 +390,7 @@
    ],
    "53": [
     {
-     "name": "Em Levy",
+     "name": "Emerson Levy",
      "party": "Democrat",
      "phone": "(503) 986-1453",
      "email": "rep.emersonlevy@oregonlegislature.gov"
@@ -414,7 +414,7 @@
    ],
    "57": [
     {
-     "name": "Greg Smith",
+     "name": "Gregory Smith",
      "party": "Republican",
      "phone": "(503) 986-1457",
      "email": "rep.gregsmith@oregonlegislature.gov"
@@ -446,7 +446,7 @@
    ],
    "52": [
     {
-     "name": "Jeff Helfrich",
+     "name": "Jeffrey Helfrich",
      "party": "Republican",
      "phone": "(503) 986-1726",
      "email": "rep.jeffhelfrich@oregonlegislature.gov"
@@ -638,7 +638,7 @@
    ],
    "15": [
     {
-     "name": "Shelly Davis",
+     "name": "Shelly Boshart Davis",
      "party": "Republican",
      "phone": "(503) 986-1415",
      "email": "rep.shellyboshartdavis@oregonlegislature.gov"
@@ -694,7 +694,7 @@
    ],
    "59": [
     {
-     "name": "Vikki Breese Iverson",
+     "name": "Vikki Breese-Iverson",
      "party": "Republican",
      "phone": "(503) 986-1459",
      "email": "rep.vikkibreeseiverson@oregonlegislature.gov"

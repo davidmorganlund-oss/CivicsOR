@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:05:13-08:00",
+ "generated": "2026-12-19T00:08:52-08:00",
  "events": [
   {
    "id": "f97bf3e4583d",
@@ -123,6 +123,31 @@
    ],
    "highlights_more": 3,
    "agenda_text": "PROCLAMATION : Human Rights Day \u00b7 Adopt Revisions to the City Emergency Operations Plan \u00b7 RESOLUTION - Relating to Wastewater Service Charges (2027-2028); Repeal of Resolution R2024-3520 \u00b7 Keizer Public Art Commission Request to Add Potential Public Art Location \u00b7 Sister City Agreement between Keizer, Oregon and Iyo, Ehime Prefecture, Japan \u00b7 Sunsetting of the Community Diversity Engagement Committee (CDEC) - Item Added on 12/18/2026"
+  },
+  {
+   "id": "978a70089802",
+   "title": "Fern Ridge School District Board of Directors",
+   "host": "Fern Ridge School District",
+   "source": "fern-ridge-sd",
+   "area": "Veneta",
+   "county": "Lane",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-21T18:15:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Administration Office, 88834 Territorial Road",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1535?meeting=753591",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Enrollment Report",
+    "General Fund Revenue and Expenditure Report - Board Action",
+    "Integrated Pest Management Plan - Board Approval"
+   ],
+   "highlights_more": 3,
+   "agenda_text": "Enrollment Report \u00b7 General Fund Revenue and Expenditure Report - Board Action \u00b7 Integrated Pest Management Plan - Board Approval \u00b7 Presentation of Slate of Candidates scheduling \u00b7 None at this time \u00b7 Non-Licensed Personnel Report"
   },
   {
    "id": "e97f2cf2317d",
