@@ -5,7 +5,8 @@
 # Remove an entry once the Blue Book says the same thing.
 #
 # members:  fields to set on a sitting member, matched by the Blue Book's
-#           spelling; "name" fixes a misspelling
+#           spelling; "name" fixes a misspelling; "departed: true" drops a
+#           member who has left
 # incoming: people elected who take office later, shown under the board
 # until:    the last day the entry applies (YYYY-MM-DD); after it the entry
 #           is skipped, so a correction for the weeks before new members take
@@ -35,6 +36,55 @@ Multnomah:
       district: "2"
       takes_office: January 2027
       source: https://rcvresults.multco.us/Reports/c188c2c1-8aa1-4ea2-9c14-2492349cf0d0/Multnomah_County_Commissioner,_District_2
+
+Washington:
+  until: 2027-01-02   # the new chair is sworn in Jan. 3, 2027
+  source: https://www.washingtoncountyor.gov/home/news/2026/09/21/board-chair-kathryn-harrington-announces-resignation
+  read: 2026-12-19
+  why: >-
+    Washington County's announcement (Sept. 21, 2026): Chair Kathryn
+    Harrington resigned, her last day October 2; Vice Chair Jerry Willey
+    presides until the chair elected in November is sworn in on January 3,
+    2027. The county's elections page lists the chair seat as vacant.
+    Certified results: Nafisa Fai won the chair (Nov. 3, 2026), Kipperlyn
+    Sinclair District 4 (Nov. 3) and Felicita Monteblanco District 2 (won
+    outright May 19, 2026).
+  members:
+    Kathryn Harrington:
+      departed: true
+    Jerry Willey:
+      title: Vice Chair
+      next: Presides as vice chair until the new chair takes office on January 3, 2027
+  incoming:
+    - name: Nafisa Fai
+      seat: County Chair
+      seat_es: presidenta del condado
+      takes_office: January 2027
+      source: https://www.washingtoncountyor.gov/elections/documents/november-3-2026-general-election-accumulative-summary-certified/download?inline
+    - name: Felicita Monteblanco
+      district: "2"
+      takes_office: January 2027
+      source: https://www.washingtoncountyor.gov/elections/documents/may-19-2026-primary-election-accumulative-summary-certified/download?inline
+    - name: Kipperlyn Sinclair
+      district: "4"
+      takes_office: January 2027
+      source: https://www.washingtoncountyor.gov/elections/documents/november-3-2026-general-election-accumulative-summary-certified/download?inline
+
+Lane:
+  until: 2027-01-04   # the board picks its 2027 chair at its first January meeting
+  source: https://www.lanecountyor.gov/news/archived_news/PR_010626_ChairViceChair
+  read: 2026-12-19
+  why: >-
+    Lane County's release of January 6, 2026: Commissioner Ryan Ceniga
+    (District 1) serves as chair in 2026 and Commissioner Heather Buch
+    (District 5) as vice chair. The Blue Book still lists Pat Farr as chair.
+  members:
+    Pat Farr:
+      title: null
+    Ryan Ceniga:
+      title: Chair
+    Heather Buch:
+      title: Vice Chair
 
 # Misspellings in the Blue Book's county pages (read 2026-12-19), fixed when
 # the January refresh takes those lists. Each spelling is from the county.

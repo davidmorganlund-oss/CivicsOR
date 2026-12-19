@@ -176,10 +176,15 @@ def apply_corrections(counties: dict, corrections: dict, districts: dict, today=
             continue
         by_name = {m["name"]: m for m in c["members"]}
         for name, fields in (fix.get("members") or {}).items():
+            if fields.get("departed"):
+                # Left the board before the Blue Book caught up: drop them
+                # (already gone is fine, so the fix can be applied twice).
+                c["members"] = [m for m in c["members"] if m["name"] != name]
+                continue
             if name not in by_name:
                 problems.append(f"correction for {county}: {name} is not on the Blue Book list")
                 continue
-            by_name[name].update({k: str(v) for k, v in fields.items()})
+            by_name[name].update({k: (None if v is None else str(v)) for k, v in fields.items()})
         if fix.get("incoming"):
             c["incoming"] = [{k: str(v) for k, v in p.items()} for p in fix["incoming"]]
         if fix.get("source"):

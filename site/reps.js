@@ -78,7 +78,7 @@
       courtWhat: 'A county court is a county judge and two commissioners. The judge chairs it.',
       title: { Judge: 'County Judge', Chair: 'Chair', 'Vice Chair': 'Vice Chair', 'Vice-Chair': 'Vice Chair', President: 'President', 'Pres.': 'President' },
       termEnds: function (y) { return 'Term ends January ' + y; },
-      incoming: function (name, d, when) { return name + ' was elected ' + (d ? 'for District ' + d : 'to the board') + ' and takes office in ' + when + '.'; },
+      incoming: function (name, d, when, seat) { return name + ' was elected ' + (seat ? seat : d ? 'for District ' + d : 'to the board') + ' and takes office in ' + when + '.'; },
       incomingSource: 'Election results',
       bbCounty: 'county page', bbCity: 'city page', bbSource: 'Source: Oregon Blue Book, ',
       seatsOnBallot: 'Seats with a term ending in 2027 were on the November 2026 ballot. Whoever won takes office in January 2027, and the Blue Book can take a few weeks to catch up.',
@@ -144,7 +144,7 @@
       courtWhat: 'Una corte del condado está formada por un juez del condado y dos comisionados. El juez la preside.',
       title: { Judge: 'Juez del condado', Chair: 'Presidencia', 'Vice Chair': 'Vicepresidencia', 'Vice-Chair': 'Vicepresidencia', President: 'Presidencia', 'Pres.': 'Presidencia' },
       termEnds: function (y) { return 'Su período termina en enero de ' + y; },
-      incoming: function (name, d, when) { return name + ' fue elegido/a ' + (d ? 'por el Distrito ' + d : 'para la junta') + ' y asume el cargo en ' + when.replace('January', 'enero de') + '.'; },
+      incoming: function (name, d, when, seat) { return name + ' fue elegido/a ' + (seat ? seat : d ? 'por el Distrito ' + d : 'para la junta') + ' y asume el cargo en ' + when.replace('January', 'enero de') + '.'; },
       incomingSource: 'Resultados electorales (en inglés)',
       bbCounty: 'página del condado', bbCity: 'página de la ciudad', bbSource: 'Fuente: Oregon Blue Book (en inglés), ',
       seatsOnBallot: 'Los cargos cuyo período termina en 2027 estuvieron en la boleta de noviembre de 2026. Quien ganó asume el cargo en enero de 2027, y el Blue Book puede tardar unas semanas en actualizarse.',
@@ -470,7 +470,7 @@
     }), '');
     // Newly elected members who take office later, from an official results page.
     (c.incoming || []).forEach(function (p) {
-      var line = el('p', 'muted', S.incoming(p.name, p.district, p.takes_office));
+      var line = el('p', 'muted', S.incoming(p.name, p.district, p.takes_office, LANG === 'es' ? p.seat_es : p.seat));
       if (safeUrl(p.source)) { line.appendChild(document.createTextNode(' ')); line.appendChild(link(p.source, S.incomingSource)); }
       card.appendChild(line);
     });

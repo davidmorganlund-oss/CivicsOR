@@ -117,3 +117,16 @@ def test_correction_with_starts_waits():
     fix = {"Yamhill": {"starts": "2027-01-11", "members": {"Kit Johntson": {"name": "Kit Johnston"}}}}
     assert apply_corrections(counties, fix, {}, today=date(2026, 12, 21))["problems"] == []
     assert apply_corrections(counties, fix, {}, today=date(2027, 1, 11))["problems"]
+
+
+def test_departed_member_is_dropped_and_titles_can_be_cleared():
+    from bluebook_officials import apply_corrections
+    counties = {"Washington": {"body": "Board of Commissioners", "members": [
+        {"name": "Kathryn Harrington", "title": "Chair", "district": None, "term_ends": "2027"},
+        {"name": "Jerry Willey", "title": None, "district": None, "term_ends": "2027"},
+        {"name": "Pat Farr", "title": "Chair", "district": None, "term_ends": "2029"}]}}
+    fix = {"Washington": {"members": {"Kathryn Harrington": {"departed": True},
+                                      "Jerry Willey": {"title": "Vice Chair"}, "Pat Farr": {"title": None}}}}
+    assert apply_corrections(counties, fix, {})["problems"] == []
+    assert [(m["name"], m["title"]) for m in counties["Washington"]["members"]] == [("Jerry Willey", "Vice Chair"), ("Pat Farr", None)]
+    assert apply_corrections(counties, fix, {})["problems"] == []   # applying twice is fine
