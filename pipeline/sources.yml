@@ -200,7 +200,7 @@ sources:
   - {id: yamhill-county, name: Yamhill County, type: civicplus, site: 'https://www.yamhillcounty.gov', categories: [46, 48, 31, 42, 47, 30], county: Yamhill, area: countywide, drop_uncategorized: true, homepage: 'https://www.yamhillcounty.gov/Calendar.aspx'}
   - {id: sisters-sd-6, name: Sisters School District 6, type: ics, county: Deschutes, area: countywide, url: 'https://district.ssd6.org/events/?ical=1', include: \bboard\b|budget committee|public hearing, homepage: 'https://district.ssd6.org/events/', category: school}
   - {id: riddle-sd-70, name: Riddle School District 70, type: apptegy, org: 6435, county: Douglas, area: countywide, homepage: 'https://www.riddleschooldistrict.com/', include: \bboard\b|budget committee|public hearing, category: school}
-  - {id: lyons, name: City of Lyons, type: ics, county: Linn, area: Lyons, url: 'https://www.cityoflyons.org/events/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.cityoflyons.org/events/'}
+  - {id: lyons, name: City of Lyons, type: ics, county: Linn, area: Lyons, url: 'https://www.cityoflyons.org/events/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.cityoflyons.org/agendas-minutes/city-council/'}
   - {id: klamath-falls, name: City of Klamath Falls, type: civicplus, site: 'https://www.klamathfalls.city', categories: [23], county: Klamath, area: Klamath Falls, drop_uncategorized: true, homepage: 'https://www.klamathfalls.city/Calendar.aspx'}
   - {id: seaside, name: City of Seaside, type: civicplus, site: 'https://www.cityofseaside.us', categories: [25, 23, 24], county: Clatsop, area: Seaside, drop_uncategorized: true, homepage: 'https://www.cityofseaside.us/Calendar.aspx'}
   - {id: lane-transit-district, name: Lane Transit District, type: ics, county: Lane, area: countywide, url: 'https://www.ltd.org/events/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.ltd.org/events/', default_category: council}
@@ -387,10 +387,10 @@ sources:
     type: schedule
     county: Washington
     area: Tualatin
-    homepage: https://www.tualatinoregon.gov/citycouncil/council-meetings
+    homepage: https://tualatinoregon.gov/meetings/
     meetings:
-      - {title: City Council meeting, when: "2nd, 4th Monday", time: "19:00", location: "Tualatin City Services Building, 10699 SW Herman Rd.", category: council, url: "https://www.tualatinoregon.gov/citycouncil/council-meetings"}
-      - {title: City Council work session, when: "2nd, 4th Monday", time: "17:00", location: "Tualatin City Services Building, 10699 SW Herman Rd.", category: council, url: "https://www.tualatinoregon.gov/citycouncil/council-meetings"}
+      - {title: City Council meeting, when: "2nd, 4th Monday", time: "19:00", location: "Tualatin City Services Building, 10699 SW Herman Rd.", category: council, url: "https://tualatinoregon.gov/meetings/"}
+      - {title: City Council work session, when: "2nd, 4th Monday", time: "17:00", location: "Tualatin City Services Building, 10699 SW Herman Rd.", category: council, url: "https://tualatinoregon.gov/meetings/"}
   - id: forest-grove
     name: City of Forest Grove
     type: schedule
@@ -470,9 +470,9 @@ sources:
     type: schedule
     county: Umatilla
     area: Pendleton
-    homepage: https://pendletonor.gov/meetings
+    homepage: https://www.pendletonor.gov/
     meetings:
-      - {title: City Council meeting, when: "1st, 3rd Tuesday", time: "19:00", location: "Pendleton City Hall, Council Chambers, 500 SW Dorion Ave.", category: council, url: "https://pendletonor.gov/meetings"}
+      - {title: City Council meeting, when: "1st, 3rd Tuesday", time: "19:00", location: "Pendleton City Hall, Council Chambers, 500 SW Dorion Ave.", category: council, url: "https://www.pendletonor.gov/"}
   - id: the-dalles
     name: City of The Dalles
     type: schedule
@@ -506,7 +506,7 @@ sources:
   # Library districts are elected local governments; city libraries have
   # advisory boards. Calendars that list board meetings are read directly;
   # the rest come from the schedule each board publishes.
-  - {id: jackson-county-library-district, name: Jackson County Library District, type: libcal, host: jcls.libcal.com, civic_only: true, county: Jackson, area: countywide, category: library, homepage: 'https://jcls.org/about/board-of-directors'}
+  - {id: jackson-county-library-district, name: Jackson County Library District, type: libcal, host: jcls.libcal.com, civic_only: true, county: Jackson, area: countywide, category: library, homepage: 'https://jcls.org/about/'}
   - {id: cedar-mill-bethany-libraries, name: Cedar Mill & Bethany Community Libraries, type: libcal, host: cedarmillbethany.libcal.com, civic_only: true, county: Washington, area: countywide, category: library, homepage: 'https://cedarmillbethany.libcal.com/calendar'}
   - {id: cornelius-library, name: Cornelius Public Library, type: libcal, host: cornelius-or.libcal.com, civic_only: true, county: Washington, area: Cornelius, category: library, homepage: 'https://cornelius-or.libcal.com/calendar'}
   - {id: albany-library, name: Albany Public Library, type: libcal, host: cityofalbany.libcal.com, civic_only: true, county: Linn, area: Albany, category: library, homepage: 'https://cityofalbany.libcal.com/calendar'}
@@ -623,9 +623,9 @@ sources:
     county: Columbia
     area: St. Helens
     category: library
-    homepage: https://www.sthelensoregon.gov/bc-lb
+    homepage: https://www.sthelensoregon.gov/library
     meetings:
-      - {title: Library Board meeting, when: '2nd Monday', time: "19:15", location: "See the agenda; recent meetings have been on Zoom", url: "https://www.sthelensoregon.gov/bc-lb"}
+      - {title: Library Board meeting, when: '2nd Monday', time: "19:15", location: "See the agenda; recent meetings have been on Zoom", url: "https://www.sthelensoregon.gov/library"}
 
   - id: beaverton-library-board
     name: Beaverton City Library Advisory Board
