@@ -28,7 +28,7 @@
       noneLoaded: 'No events are loaded yet. The calendar fills in after its first nightly run.',
       noneSearch: function (q) { return 'No upcoming meetings mention “' + q + '” here. Agendas post a few days ahead, so check back, or try a broader word or all of Oregon.'; },
       allState: 'All of Oregon', pickYourCounty: 'Pick your county', county: function (c) { return c + ' County'; }, linksOnly: ' (links only)',
-      coverage: function (n) { return 'Meetings from ' + n + ' of Oregon’s 36 counties so far, and links for the rest.'; },
+      coverage: function (n) { return n >= 36 ? 'Meetings from all 36 Oregon counties.' : 'Meetings from ' + n + ' of Oregon’s 36 counties so far, and links for the rest.'; },
       cantRead: function (c) { return 'We can’t read ' + c + ' County’s meeting calendar yet'; },
       cantReadText: 'The county posts its board’s meetings and agendas on its own website. Until we can add them here, that’s the place to check. Oregon’s Public Meetings Law requires notice of every meeting, with a list of the main subjects it expects to take up.',
       countyMeetings: function (c) { return c + ' County meetings and agendas'; },
@@ -45,6 +45,7 @@
       picksRange: function (a, b) { return 'A few highlights, ' + a + ' to ' + b; },
       picksNote: 'A few meetings worth knowing about across Oregon this week. Pick your county above to see everything near you.',
       seeAll: 'See every meeting across Oregon',
+      homeGroup: 'Portland area', otherGroup: 'Other counties',
       moreIn: function (where) { return 'More meetings in ' + where; },
       portalsOne: 'This one posts its meetings and agendas only on its own site, which asks automated readers like ours not to copy them. Check there:',
       portalsMany: 'These post their meetings and agendas only on their own sites, which ask automated readers like ours not to copy them. Check there:'
@@ -86,6 +87,7 @@
       picksRange: function (a, b) { return 'Algunas reuniones destacadas, del ' + a + ' al ' + b; },
       picksNote: 'Algunas reuniones que vale la pena conocer en Oregon esta semana. Elija su condado arriba para ver todo lo que hay cerca de usted.',
       seeAll: 'Ver todas las reuniones de Oregon',
+      homeGroup: 'Área de Portland', otherGroup: 'Otros condados',
       moreIn: function (where) { return 'Más reuniones en ' + where; },
       portalsOne: 'Este publica sus reuniones y agendas solo en su propio sitio, que pide a lectores automáticos como el nuestro que no las copien. Consulte ahí (en inglés):',
       portalsMany: 'Estos publican sus reuniones y agendas solo en sus propios sitios, que piden a lectores automáticos como el nuestro que no las copien. Consulte ahí (en inglés):'
@@ -298,6 +300,11 @@
     return art;
   }
 
+  // The site's home region: listed first in the county menu and favored in
+  // the week's highlights.
+  var HOME = ['Multnomah', 'Washington', 'Clackamas'];
+  function isHome(e) { return HOME.indexOf(e.county) !== -1 || (e.counties || []).some(function (c) { return HOME.indexOf(c) !== -1; }); }
+
   // With no county picked and nothing searched, the list opens on a handful of
   // this week's meetings from across the state instead of all of them: ones
   // with agenda items or public hearings first, no more than one per host,
@@ -307,7 +314,7 @@
     var score = function (e) {
       return (e.highlights && e.highlights.length ? 4 : 0) + (e.category === 'hearing' ? 3 : 0) +
         (safeUrl(e.agenda_url) ? 1 : 0) + (e.category === 'council' || e.category === 'school' || e.category === 'legislature' ? 1 : 0) -
-        (e.regular ? 2 : 0) - (e.all_day ? 1 : 0);
+        (e.regular ? 2 : 0) - (e.all_day ? 1 : 0) + (isHome(e) ? 3 : 0);
     };
     var pool = state.events.filter(function (e) {
       var key = e.start.slice(0, 10);
@@ -468,9 +475,16 @@
     sel.textContent = '';
     sel.appendChild(new Option(S.allState, ''));
     labelAll();
-    all.sort().forEach(function (c) {
-      sel.appendChild(new Option(S.county(c) + (counties[c] ? '' : S.linksOnly), c, false, c === state.county));
-    });
+    var option = function (c) { return new Option(S.county(c) + (counties[c] ? '' : S.linksOnly), c, false, c === state.county); };
+    var home = HOME.filter(function (c) { return all.indexOf(c) !== -1; });
+    var group = function (label, list) {
+      var g = document.createElement('optgroup');
+      g.label = label;
+      list.forEach(function (c) { g.appendChild(option(c)); });
+      sel.appendChild(g);
+    };
+    if (home.length) group(S.homeGroup, home);
+    group(home.length ? S.otherGroup : '', all.filter(function (c) { return home.indexOf(c) === -1; }).sort());
     if (all.indexOf(state.county) === -1) state.county = '';
     sel.value = state.county;
     state.connected = counties;

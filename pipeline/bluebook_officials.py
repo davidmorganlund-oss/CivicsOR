@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 LOCAL = ROOT / "site" / "data" / "local.json"
 COUNTY_OUT = ROOT / "site" / "data" / "county_officials.json"
+CORRECTIONS = ROOT / "pipeline" / "officials_corrections.yml"
 MAYOR_OUT = ROOT / "site" / "data" / "mayors.json"
 UA = {"User-Agent": "Mozilla/5.0 (CivicsOR civic lookup; +https://civicsor.org)"}
 SITE = "https://sos.oregon.gov"
@@ -136,6 +137,57 @@ def mayor_of(item):
     return city, url, name
 
 
+def district_numbers(local_counties: dict) -> dict:
+    """{county: {member name: district}} from local.json's commissioner_districts
+    (the county's own list of who represents each district)."""
+    out = {}
+    for county, info in (local_counties or {}).items():
+        roster = (info or {}).get("commissioner_districts") or {}
+        for num, people in roster.items():
+            if not str(num).isdigit():
+                continue
+            for p in people or []:
+                if p.get("name"):
+                    out.setdefault(county, {})[p["name"]] = str(num)
+    return out
+
+
+def apply_corrections(counties: dict, corrections: dict, districts: dict) -> dict:
+    """Add district numbers and the checked corrections to the Blue Book's lists.
+    Corrections name members exactly; one that matches nobody is reported and
+    skipped, so a renamed or departed member can't be invented."""
+    problems = []
+    for county, c in counties.items():
+        for m in c.get("members", []):
+            if m["name"] in districts.get(county, {}):
+                # The county's own list: an elected district, not a seat number.
+                m["district"], m["elected_by"] = districts[county][m["name"]], "district"
+    for county, fix in (corrections or {}).items():
+        c = counties.get(county)
+        if not c or not c.get("members"):
+            problems.append(f"correction for {county}: no Blue Book list to correct")
+            continue
+        by_name = {m["name"]: m for m in c["members"]}
+        for name, fields in (fix.get("members") or {}).items():
+            if name not in by_name:
+                problems.append(f"correction for {county}: {name} is not on the Blue Book list")
+                continue
+            by_name[name].update({k: str(v) for k, v in fields.items()})
+        if fix.get("incoming"):
+            c["incoming"] = [{k: str(v) for k, v in p.items()} for p in fix["incoming"]]
+        if fix.get("source"):
+            c["corrected_from"] = fix["source"]
+    return {"problems": problems}
+
+
+def load_corrections() -> dict:
+    import yaml
+    try:
+        return yaml.safe_load(CORRECTIONS.read_text()) or {}
+    except FileNotFoundError:
+        return {}
+
+
 def load(path, key):
     try:
         return json.loads(path.read_text())[key]
@@ -171,6 +223,8 @@ def main() -> int:
                     mayors[city] = old_mayors[city]
             elif name:
                 mayors[city] = {"name": name, "source": url}
+    local_counties = json.loads(LOCAL.read_text())["counties"]
+    problems += apply_corrections(counties, load_corrections(), district_numbers(local_counties))["problems"]
     for p in problems:
         print("  " + p)
     print(f"Blue Book: {len(counties)} counties, {sum(bool(c['members']) for c in counties.values())} with commissioners; "
