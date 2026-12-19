@@ -539,7 +539,7 @@
     "office": "Deschutes County Sheriff's Office Emergency Management",
     "url": "https://sheriff.deschutes.org/services/emergency-management/",
     "alerts": "Deschutes Alerts",
-    "alerts_url": "https://member.everbridge.net/892807736723736/login",
+    "alerts_url": "https://sheriff.deschutescounty.gov/services/emergency-management/alerts/",
     "zones": "Current evacuations map",
     "zones_es": "Mapa de evacuaciones actuales",
     "zones_url": "https://experience.arcgis.com/experience/6f8868c4477e462b8a653a89260268fc"
@@ -650,7 +650,7 @@
     "office": "Douglas County Emergency Management Department",
     "url": "https://douglascountyor.gov/856/Emergency-Management",
     "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/802098027429896/login"
+    "alerts_url": "https://www.dcso.com/254/Emergency-Notification-System"
    }
   },
   "Gilliam": {
@@ -691,7 +691,7 @@
     "office": "Gilliam County Sheriff's Office Emergency Management",
     "url": "https://www.gilliamcountyor.gov/government/offices/sheriff/emergency_management.php",
     "alerts": "Frontier Regional 911 alerts",
-    "alerts_url": "https://member.everbridge.net/892807736724035/login"
+    "alerts_url": "https://www.gilliamcountyor.gov/services/frontier_regional_911.php"
    }
   },
   "Grant": {
@@ -995,7 +995,7 @@
    ],
    "emergency": {
     "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/730354893717522/login"
+    "alerts_url": "https://www.klamathcounty.org/1368/Preparedness"
    }
   },
   "Lake": {
@@ -1148,7 +1148,7 @@
     "office": "Lane County Emergency Management",
     "url": "https://www.lanecountyor.gov/government/county_departments/emergency_management",
     "alerts": "Lane Alerts",
-    "alerts_url": "https://member.everbridge.net/337829242601799/login",
+    "alerts_url": "https://www.lanecountyor.gov/EmergencyAlerts",
     "zones": "Tsunami evacuation zones (coast)",
     "zones_es": "Zonas de evacuación por tsunami (costa)",
     "zones_url": "https://nvs.nanoos.org/TsunamiEvac"
@@ -1468,7 +1468,7 @@
     "office": "Marion County Emergency Management",
     "url": "https://co.marion.or.us/PW/EmergencyManagement",
     "alerts": "Marion-Polk Alerts",
-    "alerts_url": "https://member.everbridge.net/892807736721950/login"
+    "alerts_url": "https://co.marion.or.us/PW/EmergencyManagement"
    }
   },
   "Morrow": {
@@ -1675,7 +1675,7 @@
     "office": "Sherman County Emergency Services",
     "url": "https://www.shermancountyor.gov/204/Emergency-Services",
     "alerts": "Frontline Regional Alerts",
-    "alerts_url": "https://member.everbridge.net/892807736724035/login"
+    "alerts_url": "https://www.gilliamcountyor.gov/services/frontier_regional_911.php"
    }
   },
   "Tillamook": {
@@ -1725,7 +1725,7 @@
     "office": "Tillamook County Emergency Management",
     "url": "https://www.tillamookcounty.gov/972/Emergency-Management",
     "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/453003085611895/login",
+    "alerts_url": "https://www.tillamookcounty.gov/972/Emergency-Management",
     "zones": "Tsunami evacuation zones",
     "zones_es": "Zonas de evacuación por tsunami",
     "zones_url": "https://nvs.nanoos.org/TsunamiEvac"
@@ -1856,7 +1856,7 @@
     "office": "Umatilla County Sheriff's Office Emergency Management",
     "url": "https://co.umatilla.or.us/departments/sheriffs-office/emergency-management",
     "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/2590041373147145/login",
+    "alerts_url": "https://co.umatilla.or.us/departments/sheriffs-office/emergency-management",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
     "zones_url": "https://www.genasysprotect.com/en?lat=45.6881&lng=-118.4046&z=10.7"
@@ -2020,7 +2020,7 @@
     "office": "Wasco County Emergency Management",
     "url": "https://www.wascocountyor.gov/departments/emergency_management/index.php",
     "alerts": "Citizen Alert",
-    "alerts_url": "https://member.everbridge.net/453003085612392/login"
+    "alerts_url": "https://www.wascocountyor.gov/departments/emergency_management/emergency_info.php"
    }
   },
   "Washington": {
@@ -2163,7 +2163,7 @@
     "office": "Wheeler County Emergency Management",
     "url": "https://www.wheelercountyoregon.com/emergency-management",
     "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/892807736724035/login",
+    "alerts_url": "https://www.gilliamcountyor.gov/services/frontier_regional_911.php",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
     "zones_url": "https://www.genasysprotect.com/"
