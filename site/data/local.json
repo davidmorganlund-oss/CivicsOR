@@ -554,7 +554,7 @@
     },
     {
      "name": "Days Creek School District 15",
-     "site": "https://www.dayscreekschools.com/"
+     "site": "https://www.dayscreek.k12.or.us/"
     },
     {
      "name": "Douglas County SD 4",
@@ -703,7 +703,7 @@
     },
     {
      "name": "John Day SD 3",
-     "site": "https://grantsd3.schoolinsites.com"
+     "site": "https://www.grantschooldistrict.org/"
     },
     {
      "name": "Long Creek School District",
@@ -715,7 +715,7 @@
     },
     {
      "name": "Prairie City SD 4",
-     "site": "https://www.prairiecitysd.org/"
+     "site": "https://www.pcsd4.com/"
     }
    ],
    "districts": [
@@ -2038,7 +2038,7 @@
     },
     {
      "name": "Forest Grove SD 15",
-     "site": "https://www.fgsd.k12.or.us/"
+     "site": "https://www.fgsdk12.org/"
     },
     {
      "name": "Gaston SD 511J",
@@ -2329,7 +2329,7 @@
   },
   "Bonanza": {
    "county": "Klamath",
-   "site": "http://www.townofbonanza.com/"
+   "bluebook": "https://sos.oregon.gov/blue-book/government/Pages/bonanza.aspx"
   },
   "Brookings": {
    "county": "Curry",
@@ -2619,7 +2619,7 @@
   },
   "Hines": {
    "county": "Harney",
-   "site": "https://www.cityofhines.com/"
+   "site": "https://www.cityofhines.gov/"
   },
   "Hood River": {
    "county": "Hood River",
