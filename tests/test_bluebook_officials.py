@@ -130,3 +130,18 @@ def test_departed_member_is_dropped_and_titles_can_be_cleared():
     assert apply_corrections(counties, fix, {})["problems"] == []
     assert [(m["name"], m["title"]) for m in counties["Washington"]["members"]] == [("Jerry Willey", "Vice Chair"), ("Pat Farr", None)]
     assert apply_corrections(counties, fix, {})["problems"] == []   # applying twice is fine
+
+
+def test_a_county_can_carry_a_list_of_corrections():
+    from datetime import date
+    from bluebook_officials import apply_corrections
+    counties = board()
+    name = counties["Multnomah"]["members"][0]["name"]
+    fixes = {"Multnomah": [
+        {"starts": "2027-01-11", "members": {name: {"name": "Later Spelling"}}},
+        {"until": "2027-01-10", "incoming": [{"name": "New Member", "district": "2", "takes_office": "January 2027"}]},
+    ]}
+    out = apply_corrections(counties, fixes, {}, today=date(2026, 12, 19))
+    assert out["problems"] == []
+    assert counties["Multnomah"]["incoming"][0]["name"] == "New Member"
+    assert counties["Multnomah"]["members"][0]["name"] == name

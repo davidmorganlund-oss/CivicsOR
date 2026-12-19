@@ -85,22 +85,33 @@
      "term_ends": "2027"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/clackamas.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/clackamas.aspx",
+   "incoming": [
+    {
+     "name": "Sonya Fischer",
+     "seat": "to Position 5",
+     "seat_es": "para la posición 5",
+     "takes_office": "January 2027",
+     "source": "https://docs.clackamas.us/documents/drupal/4065baba-ddab-421d-8f87-05b524e2385f"
+    }
+   ],
+   "corrected_from": "https://docs.clackamas.us/documents/drupal/4065baba-ddab-421d-8f87-05b524e2385f"
   },
   "Clatsop": {
    "body": "Board of Commissioners",
    "members": [
     {
      "name": "Mark Kujala",
-     "title": null,
+     "title": "Chair",
      "district": null,
      "term_ends": "2027"
     },
     {
      "name": "Courtney Bangs",
-     "title": null,
+     "title": "Vice Chair",
      "district": null,
-     "term_ends": "2029"
+     "term_ends": "2029",
+     "next": "Elected to the state Senate; the board appoints a District 4 successor on January 13, 2027"
     },
     {
      "name": "Anthony Huacuja",
@@ -121,7 +132,22 @@
      "term_ends": "2027"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/clatsop.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/clatsop.aspx",
+   "incoming": [
+    {
+     "name": "Mike Brosius",
+     "district": "3",
+     "takes_office": "January 2027",
+     "source": "https://www.clatsopcounty.gov/DocumentCenter/View/4388/May-19-2026-Primary-Election---Final-Official-Results-Summary"
+    },
+    {
+     "name": "Rand Dufka",
+     "district": "5",
+     "takes_office": "January 2027",
+     "source": "https://www.clatsopcounty.gov/DocumentCenter/View/4388/May-19-2026-Primary-Election---Final-Official-Results-Summary"
+    }
+   ],
+   "corrected_from": "https://www.clatsopcounty.gov/DocumentCenter/View/4388/May-19-2026-Primary-Election---Final-Official-Results-Summary"
   },
   "Columbia": {
    "body": "Board of Commissioners",
@@ -241,7 +267,38 @@
      "term_ends": "2029"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/deschutes.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/deschutes.aspx",
+   "incoming": [
+    {
+     "name": "Jamie Collins",
+     "seat": "to Position 1",
+     "seat_es": "para la posición 1",
+     "takes_office": "January 2027",
+     "source": "https://webapps.deschutes.org/Elections/Home/Results/102"
+    },
+    {
+     "name": "Amy Sabbadini",
+     "seat": "to Position 3",
+     "seat_es": "para la posición 3",
+     "takes_office": "January 2027",
+     "source": "https://webapps.deschutes.org/Elections/Home/Results/103"
+    },
+    {
+     "name": "Rick Russell",
+     "seat": "to the new Position 4",
+     "seat_es": "para la nueva posición 4",
+     "takes_office": "January 2027",
+     "source": "https://webapps.deschutes.org/Elections/Home/Results/102"
+    },
+    {
+     "name": "Morgan Schmidt",
+     "seat": "to the new Position 5",
+     "seat_es": "para la nueva posición 5",
+     "takes_office": "January 2027",
+     "source": "https://webapps.deschutes.org/Elections/Home/Results/103"
+    }
+   ],
+   "corrected_from": "https://webapps.deschutes.org/Elections/Home/Results/103"
   },
   "Douglas": {
    "body": "Board of Commissioners",
@@ -361,24 +418,25 @@
    "members": [
     {
      "name": "Colleen Roberts",
-     "title": "Chair",
+     "title": null,
      "district": null,
      "term_ends": "2027"
     },
     {
      "name": "Rick Dyer",
-     "title": null,
+     "title": "Chair",
      "district": null,
      "term_ends": "2027"
     },
     {
      "name": "Randy Sparacino",
-     "title": null,
+     "title": "Vice Chair",
      "district": null,
      "term_ends": "2029"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/jackson.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/jackson.aspx",
+   "corrected_from": "https://jacksoncountyor.gov/government/board_of_commissioners/index.php"
   },
   "Jefferson": {
    "body": "Board of Commissioners",
@@ -569,7 +627,24 @@
      "term_ends": "2027"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/marion.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/marion.aspx",
+   "incoming": [
+    {
+     "name": "Sara Duncan",
+     "seat": "to Position 1",
+     "seat_es": "para la posición 1",
+     "takes_office": "January 2027",
+     "source": "https://www.co.marion.or.us/CO/elections/Results/Documents/20261103/Cumulative%20Results-12-11-2026%2005-14-02%20PM.pdf"
+    },
+    {
+     "name": "Maria Hinojos Pressey",
+     "seat": "to Position 2",
+     "seat_es": "para la posición 2",
+     "takes_office": "January 2027",
+     "source": "https://www.co.marion.or.us/CO/elections/Results/Documents/20261103/Cumulative%20Results-12-11-2026%2005-14-02%20PM.pdf"
+    }
+   ],
+   "corrected_from": "https://www.co.marion.or.us/CO/elections/Results/Documents/20261103/Cumulative%20Results-12-11-2026%2005-14-02%20PM.pdf"
   },
   "Morrow": {
    "body": "Board of Commissioners",
@@ -847,7 +922,7 @@
     {
      "name": "Nafisa Fai",
      "seat": "County Chair",
-     "seat_es": "presidenta del condado",
+     "seat_es": "para la presidencia del condado",
      "takes_office": "January 2027",
      "source": "https://www.washingtoncountyor.gov/elections/documents/november-3-2026-general-election-accumulative-summary-certified/download?inline"
     },
