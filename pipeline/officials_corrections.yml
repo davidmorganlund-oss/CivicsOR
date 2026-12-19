@@ -1,0 +1,30 @@
+# Corrections to the Oregon Blue Book's county officials, applied every time
+# pipeline/bluebook_officials.py rebuilds site/data/county_officials.json.
+# The Blue Book can lag an election by months, so a fact here must come from
+# an official government source, named in "source", with the day it was read.
+# Remove an entry once the Blue Book says the same thing.
+#
+# members:  fields to set on a sitting member, matched by name
+# incoming: people elected who take office later, shown under the board
+#
+# District numbers for counties that elect commissioners by district come from
+# site/data/local.json ("commissioner_districts"), not from here.
+
+Multnomah:
+  source: https://rcvresults.multco.us/Reports/c188c2c1-8aa1-4ea2-9c14-2492349cf0d0/Multnomah_County_Commissioner,_District_2
+  read: 2026-12-19
+  why: >-
+    Multnomah County Elections' final results (November 30, 2026): Shannon
+    Singleton was elected County Chair and Bri Williams was elected
+    Commissioner for District 2, the seat Singleton holds. The District 2 seat
+    was on the November 2026 ballot, so Singleton's District 2 term ends in
+    January 2027, not 2029 as the Blue Book lists it.
+  members:
+    Shannon Singleton:
+      term_ends: "2027"
+      next: Elected County Chair in November 2026; takes office as chair in January 2027
+  incoming:
+    - name: Bri Williams
+      district: "2"
+      takes_office: January 2027
+      source: https://rcvresults.multco.us/Reports/c188c2c1-8aa1-4ea2-9c14-2492349cf0d0/Multnomah_County_Commissioner,_District_2

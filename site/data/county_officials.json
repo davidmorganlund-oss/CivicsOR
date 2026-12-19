@@ -606,29 +606,43 @@
     {
      "name": "Julia Brim-Edwards",
      "title": null,
-     "district": null,
-     "term_ends": "2029"
+     "district": "3",
+     "term_ends": "2029",
+     "elected_by": "district"
     },
     {
      "name": "Vince Jones-Dixon",
      "title": null,
-     "district": null,
-     "term_ends": "2029"
+     "district": "4",
+     "term_ends": "2029",
+     "elected_by": "district"
     },
     {
      "name": "Meghan Moyer",
      "title": null,
-     "district": null,
-     "term_ends": "2029"
+     "district": "1",
+     "term_ends": "2029",
+     "elected_by": "district"
     },
     {
      "name": "Shannon Singleton",
      "title": null,
-     "district": null,
-     "term_ends": "2029"
+     "district": "2",
+     "term_ends": "2027",
+     "elected_by": "district",
+     "next": "Elected County Chair in November 2026; takes office as chair in January 2027"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/multnomah.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/multnomah.aspx",
+   "incoming": [
+    {
+     "name": "Bri Williams",
+     "district": "2",
+     "takes_office": "January 2027",
+     "source": "https://rcvresults.multco.us/Reports/c188c2c1-8aa1-4ea2-9c14-2492349cf0d0/Multnomah_County_Commissioner,_District_2"
+    }
+   ],
+   "corrected_from": "https://rcvresults.multco.us/Reports/c188c2c1-8aa1-4ea2-9c14-2492349cf0d0/Multnomah_County_Commissioner,_District_2"
   },
   "Polk": {
    "body": "Board of Commissioners",

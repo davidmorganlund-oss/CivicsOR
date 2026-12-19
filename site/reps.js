@@ -50,17 +50,19 @@
       dNone: 'We could not look up special districts for this address.',
       council: 'City council', councilName: function (n) { return 'Portland City Council District ' + n; },
       commission: 'County commission', commissionName: function (n) { return 'Multnomah County Commissioner District ' + n; },
-      dPartial: 'Part of the district lookup did not respond, so this list may be missing some districts. Try again in a few minutes.',
+      dPartial: function (parts) { return 'These maps did not answer, even on a second try, so this list is missing them: ' + parts.join(', ') + '. Try again in a few minutes.'; },
+      partFire: 'fire districts', partEdu: 'education and community college districts', partSwcd: 'soil and water conservation districts',
+      partCommission: 'your Multnomah County commissioner district', partCouncil: 'your Portland City Council district',
       dSource: 'Fire districts come from the Oregon State Fire Marshal’s maps, education districts from the state’s education boundary maps, and conservation districts from the Oregon Department of Agriculture.',
       dSourcePdx: ' Portland council districts come from the City of Portland’s district map.',
-      dSourceMult: ' Multnomah County commissioner districts come from the county’s elections map.',
+      dSourceMult: ' Multnomah County commissioner districts come from the county’s own district map.',
       missCommission: 'county commissioner districts', missCouncil: 'city council districts', missPrecincts: 'voting precincts',
       notListed: 'Not listed here: ',
       notListedEnd: ' and library, park, water, sanitary, transit, port and Metro districts. Your county elections office can tell you which of those you live in.',
       lookupFail: function (what) { return 'We could not look up your ' + what + ' right now. Try again in a few minutes.'; },
       seeMembers: function (who) { return 'See the ' + who + ' page for the members of this district.'; },
       membersAsListed: 'Members as listed by the ',
-      seat: ' · Seat ', website: 'Website', official: 'Official website',
+      seat: ' · Seat ', districtSeat: ' · District ', website: 'Website', official: 'Official website',
       emHeading: 'Emergency management', emAlerts: 'Sign up for emergency alerts', emZones: 'Find your evacuation zone', em911: 'In a life-threatening emergency, call 911.', emEn: '',
       boards: 'Boards and committees', commissionersLink: 'Commissioners (they appoint board members)', meetings: 'Meetings and agendas',
       mayor: 'Mayor', councilAgendas: 'City Council agendas', councilMembers: 'City council members',
@@ -76,6 +78,8 @@
       courtWhat: 'A county court is a county judge and two commissioners. The judge chairs it.',
       title: { Judge: 'County Judge', Chair: 'Chair', 'Vice Chair': 'Vice Chair', 'Vice-Chair': 'Vice Chair', President: 'President', 'Pres.': 'President' },
       termEnds: function (y) { return 'Term ends January ' + y; },
+      incoming: function (name, d, when) { return name + ' was elected ' + (d ? 'for District ' + d : 'to the board') + ' and takes office in ' + when + '.'; },
+      incomingSource: 'Election results',
       bbCounty: 'county page', bbCity: 'city page', bbSource: 'Source: Oregon Blue Book, ',
       seatsOnBallot: 'Seats with a term ending in 2027 were on the November 2026 ballot. Whoever won takes office in January 2027, and the Blue Book can take a few weeks to catch up.',
       mayorNewTerm: 'Mayors elected in November usually take office at the first council meeting in January. Check the city’s website if this looks out of date.',
@@ -112,17 +116,19 @@
       dNone: 'No pudimos buscar los distritos especiales de esta dirección.',
       council: 'Concejo municipal', councilName: function (n) { return 'Distrito ' + n + ' del Concejo Municipal de Portland'; },
       commission: 'Comisión del condado', commissionName: function (n) { return 'Distrito ' + n + ' de Comisionados del Condado de Multnomah'; },
-      dPartial: 'Una parte de la búsqueda de distritos no respondió, así que puede que falten algunos distritos en esta lista. Intente de nuevo en unos minutos.',
+      dPartial: function (parts) { return 'Estos mapas no respondieron, ni en un segundo intento, así que faltan en esta lista: ' + parts.join(', ') + '. Intente de nuevo en unos minutos.'; },
+      partFire: 'distritos de bomberos', partEdu: 'distritos de educación y de colegio comunitario', partSwcd: 'distritos de conservación de suelos y agua',
+      partCommission: 'su distrito de comisionados del condado de Multnomah', partCouncil: 'su distrito del Concejo Municipal de Portland',
       dSource: 'Los distritos de bomberos vienen de los mapas de la Oficina del Jefe de Bomberos del Estado de Oregon, los distritos de educación de los mapas de límites educativos del estado, y los distritos de conservación del Departamento de Agricultura de Oregon.',
       dSourcePdx: ' Los distritos del concejo de Portland vienen del mapa de distritos de la Ciudad de Portland.',
-      dSourceMult: ' Los distritos de comisionados del condado de Multnomah vienen del mapa electoral del condado.',
+      dSourceMult: ' Los distritos de comisionados del condado de Multnomah vienen del propio mapa de distritos del condado.',
       missCommission: 'distritos de comisionados del condado', missCouncil: 'distritos del concejo municipal', missPrecincts: 'precintos electorales',
       notListed: 'No aparecen aquí: ',
       notListedEnd: ' ni los distritos de bibliotecas, parques, agua, saneamiento, transporte público, puertos y Metro. La oficina de elecciones de su condado puede decirle en cuáles vive.',
       lookupFail: function (what) { return 'No pudimos buscar su ' + what + ' en este momento. Intente de nuevo en unos minutos.'; },
       seeMembers: function (who) { return 'Vea la página de ' + who + ' (en inglés) para los miembros de este distrito.'; },
       membersAsListed: 'Miembros según la página de ',
-      seat: ' · Puesto ', website: 'Sitio web', official: 'Sitio web oficial (en inglés)',
+      seat: ' · Puesto ', districtSeat: ' · Distrito ', website: 'Sitio web', official: 'Sitio web oficial (en inglés)',
       emHeading: 'Manejo de emergencias', emAlerts: 'Inscríbase para recibir alertas de emergencia', emZones: 'Encuentre su zona de evacuación', em911: 'En una emergencia que ponga en peligro la vida, llame al 911.', emEn: ' (en inglés)',
       boards: 'Juntas y comités (en inglés)', commissionersLink: 'Comisionados (nombran a los miembros de las juntas) (en inglés)', meetings: 'Reuniones y agendas (en inglés)',
       mayor: 'Alcalde o alcaldesa', councilAgendas: 'Agendas del Concejo Municipal (en inglés)', councilMembers: 'Miembros del concejo municipal (en inglés)',
@@ -138,6 +144,8 @@
       courtWhat: 'Una corte del condado está formada por un juez del condado y dos comisionados. El juez la preside.',
       title: { Judge: 'Juez del condado', Chair: 'Presidencia', 'Vice Chair': 'Vicepresidencia', 'Vice-Chair': 'Vicepresidencia', President: 'Presidencia', 'Pres.': 'Presidencia' },
       termEnds: function (y) { return 'Su período termina en enero de ' + y; },
+      incoming: function (name, d, when) { return name + ' fue elegido/a ' + (d ? 'por el Distrito ' + d : 'para la junta') + ' y asume el cargo en ' + when.replace('January', 'enero de') + '.'; },
+      incomingSource: 'Resultados electorales (en inglés)',
       bbCounty: 'página del condado', bbCity: 'página de la ciudad', bbSource: 'Fuente: Oregon Blue Book (en inglés), ',
       seatsOnBallot: 'Los cargos cuyo período termina en 2027 estuvieron en la boleta de noviembre de 2026. Quien ganó asume el cargo en enero de 2027, y el Blue Book puede tardar unas semanas en actualizarse.',
       mayorNewTerm: 'Los alcaldes elegidos en noviembre suelen asumir el cargo en la primera reunión del concejo en enero. Consulte el sitio web de la ciudad si esto parece desactualizado.',
@@ -298,8 +306,14 @@
       if (here.council) add({ label: S.council, name: S.councilName(here.council) });
       if (here.commission) add({ label: S.commission, name: S.commissionName(here.commission) });
       [r.fire, r.education, r.swcd].forEach(function (found) { (found || []).forEach(add); });
-      status.textContent = (!r.fire || !r.education || !r.swcd || here.council === null || here.commission === null)
-        ? S.dPartial
+      var failed = [];
+      if (!r.fire) failed.push(S.partFire);
+      if (!r.education) failed.push(S.partEdu);
+      if (!r.swcd) failed.push(S.partSwcd);
+      if (here.commission === null) failed.push(S.partCommission);
+      if (here.council === null) failed.push(S.partCouncil);
+      status.textContent = failed.length
+        ? S.dPartial(failed)
         : S.dSource + (here.council ? S.dSourcePdx : '') + (here.commission ? S.dSourceMult : '');
       var missing = [];
       if (!here.commission) missing.push(S.missCommission);
@@ -343,7 +357,7 @@
   function person(p) {
     var li = el('li', 'person');
     li.appendChild(el('strong', null, p.name));
-    if (p.seat) li.appendChild(el('span', 'muted', S.seat + p.seat));
+    if (p.seat) li.appendChild(el('span', 'muted', (p.byDistrict ? S.districtSeat : S.seat) + p.seat));
     if (p.party) li.appendChild(el('span', 'muted', ' · ' + (S.party[p.party] || p.party)));
     if (p.note) li.appendChild(el('span', 'muted', ' · ' + p.note));
     var contact = el('div', 'contact');
@@ -451,8 +465,15 @@
       var bits = [];
       if (m.title && S.title[m.title]) bits.push(S.title[m.title]);
       if (m.term_ends) bits.push(S.termEnds(m.term_ends));
-      return { name: m.name, seat: m.district || '', note: bits.join(' · ') };
+      if (m.next && LANG === 'en') bits.push(m.next);
+      return { name: m.name, seat: m.district || '', byDistrict: m.elected_by === 'district', note: bits.join(' · ') };
     }), '');
+    // Newly elected members who take office later, from an official results page.
+    (c.incoming || []).forEach(function (p) {
+      var line = el('p', 'muted', S.incoming(p.name, p.district, p.takes_office));
+      if (safeUrl(p.source)) { line.appendChild(document.createTextNode(' ')); line.appendChild(link(p.source, S.incomingSource)); }
+      card.appendChild(line);
+    });
     if (c.body === 'County Court') card.appendChild(el('p', 'muted', S.courtWhat));
     if (onBallot && new Date() < NEW_LOCAL_TERMS_UNTIL) card.appendChild(el('p', 'muted', S.seatsOnBallot));
     sourceLine(card, c.source_url, S.bbCounty);

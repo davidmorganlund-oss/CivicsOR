@@ -9,7 +9,8 @@
    All three answer JSONP, so this works from a static site with no key.
    For addresses in Portland and Multnomah County, two local maps add the
    City Council district (City of Portland open data) and the County
-   Commissioner district (Multnomah County's elections map). */
+   Commissioner district (Multnomah County's own map on ArcGIS Online).
+   A map that doesn't answer is asked once more before it counts as missing. */
 (function (root) {
   'use strict';
 
@@ -18,8 +19,12 @@
   var SWCD = 'https://maps.oda.oregon.gov/arcgis/rest/services/Framework/ODA_AdminBounds_SoilWaterConservationDistrict_Zones/MapServer/0/query';
   // Portland City Council districts (four since 2025), from Portland Maps open data.
   var PDX_COUNCIL = 'https://www.portlandmaps.com/od/rest/services/COP_OpenData_Boundary/MapServer/1413/query';
-  // Multnomah County Commissioner districts, from the county's elections map.
-  var MULTCO_COMMISSION = 'https://www3.multco.us/gisagspublic/rest/services/Elections/Congress_State_Jurisdictional_Boundaries/MapServer/4/query';
+  // Multnomah County Commissioner districts (drawn after the 2020 Census),
+  // published by the county's GIS team on ArcGIS Online. The county's older
+  // map server (www3.multco.us) stopped answering in December 2026; it stays
+  // as a second try.
+  var MULTCO_COMMISSION = 'https://services5.arcgis.com/x7DNZL1YqNQVNykA/arcgis/rest/services/Commissioner_Districts_2020/FeatureServer/0/query';
+  var MULTCO_COMMISSION_OLD = 'https://www3.multco.us/gisagspublic/rest/services/Elections/Congress_State_Jurisdictional_Boundaries/MapServer/4/query';
 
   // Short forms the Fire Marshal's data uses in agency names.
   var WORDS = {
@@ -171,21 +176,41 @@
     return m ? String(Number(m[1])) : '';
   }
   function fromCouncil(response) { return districtNumber(response, 'DISTRICT'); }
-  function fromCommission(response) { return districtNumber(response, 'DIST_ID'); }
+  function fromCommission(response) {
+    var a = features(response)[0] || {};
+    return districtNumber(response, a.DISTRICT != null ? 'DISTRICT' : 'DIST_ID');
+  }
 
   function query(base, x, y, fields) {
     return base + '?geometry=' + encodeURIComponent(x + ',' + y) + '&geometryType=esriGeometryPoint&inSR=4326' +
       '&spatialRel=esriSpatialRelIntersects&outFields=' + fields + '&returnGeometry=false&f=json';
   }
 
+  // Ask a map, and once more if it doesn't answer or answers with an error.
+  function ask(url, read) {
+    var once = function () {
+      return jsonp(url).then(function (response) {
+        if (response && response.error) throw new Error('service error');
+        return read(response);
+      });
+    };
+    return once().catch(function () { return once(); });
+  }
+
   // Each source can fail on its own; a null result means that one didn't answer.
   function lookup(x, y) {
     var safe = function (p) { return p.catch(function () { return null; }); };
     return Promise.all([
-      safe(jsonp(query(FIRE, x, y, 'Agency_Name,Category')).then(fromFire)),
-      safe(jsonp(query(EDU, x, y, 'ESD_Name,CC_Taxing_District_Name')).then(fromEducation)),
-      safe(jsonp(query(SWCD, x, y, 'SWCD_Name,Zone')).then(fromSwcd))
+      safe(ask(query(FIRE, x, y, 'Agency_Name,Category'), fromFire)),
+      safe(ask(query(EDU, x, y, 'ESD_Name,CC_Taxing_District_Name'), fromEducation)),
+      safe(ask(query(SWCD, x, y, 'SWCD_Name,Zone'), fromSwcd))
     ]).then(function (r) { return { fire: r[0], education: r[1], swcd: r[2] }; });
+  }
+
+  function commission(x, y) {
+    return ask(query(MULTCO_COMMISSION, x, y, 'DISTRICT'), fromCommission).catch(function () {
+      return jsonp(query(MULTCO_COMMISSION_OLD, x, y, 'DIST_ID')).then(fromCommission);
+    });
   }
 
   // Portland and Multnomah County only: which council and commissioner
@@ -195,8 +220,8 @@
     var safe = function (p) { return p.catch(function () { return null; }); };
     var skip = Promise.resolve(undefined);
     return Promise.all([
-      where.city === 'Portland' ? safe(jsonp(query(PDX_COUNCIL, x, y, 'DISTRICT')).then(fromCouncil)) : skip,
-      where.county === 'Multnomah' ? safe(jsonp(query(MULTCO_COMMISSION, x, y, 'DIST_ID')).then(fromCommission)) : skip
+      where.city === 'Portland' ? safe(ask(query(PDX_COUNCIL, x, y, 'DISTRICT'), fromCouncil)) : skip,
+      where.county === 'Multnomah' ? safe(commission(x, y)) : skip
     ]).then(function (r) { return { council: r[0], commission: r[1] }; });
   }
 
