@@ -4,13 +4,20 @@
 # an official government source, named in "source", with the day it was read.
 # Remove an entry once the Blue Book says the same thing.
 #
-# members:  fields to set on a sitting member, matched by name
+# members:  fields to set on a sitting member, matched by the Blue Book's
+#           spelling; "name" fixes a misspelling
 # incoming: people elected who take office later, shown under the board
+# until:    the last day the entry applies (YYYY-MM-DD); after it the entry
+#           is skipped, so a correction for the weeks before new members take
+#           office can't mislabel them once the Blue Book lists them
+# starts:   the first day the entry applies, for a fix to a list the site
+#           takes later (the January refresh)
 #
 # District numbers for counties that elect commissioners by district come from
 # site/data/local.json ("commissioner_districts"), not from here.
 
 Multnomah:
+  until: 2027-01-10   # the new board takes office Jan. 4; the Blue Book already lists it
   source: https://rcvresults.multco.us/Reports/c188c2c1-8aa1-4ea2-9c14-2492349cf0d0/Multnomah_County_Commissioner,_District_2
   read: 2026-12-19
   why: >-
@@ -28,3 +35,23 @@ Multnomah:
       district: "2"
       takes_office: January 2027
       source: https://rcvresults.multco.us/Reports/c188c2c1-8aa1-4ea2-9c14-2492349cf0d0/Multnomah_County_Commissioner,_District_2
+
+# Misspellings in the Blue Book's county pages (read 2026-12-19), fixed when
+# the January refresh takes those lists. Each spelling is from the county.
+Clackamas:
+  starts: 2027-01-11   # the first refresh after the hold takes the new board
+  source: https://www.clackamas.us/elections/may-19-2026-primary-election
+  read: 2026-12-19
+  why: Clackamas County Elections' candidate filings spell her name Sonya Fischer; the Blue Book has "Sonya Fisher".
+  members:
+    Sonya Fisher:
+      name: Sonya Fischer
+
+Yamhill:
+  starts: 2027-01-11
+  source: https://yamhillcounty.gov/directory.aspx?EID=57
+  read: 2026-12-19
+  why: Yamhill County's staff directory lists Commissioner Kit Johnston; the Blue Book has "Kit Johntson".
+  members:
+    Kit Johntson:
+      name: Kit Johnston

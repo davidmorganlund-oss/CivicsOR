@@ -18,7 +18,7 @@ import json
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -152,7 +152,7 @@ def district_numbers(local_counties: dict) -> dict:
     return out
 
 
-def apply_corrections(counties: dict, corrections: dict, districts: dict) -> dict:
+def apply_corrections(counties: dict, corrections: dict, districts: dict, today=None) -> dict:
     """Add district numbers and the checked corrections to the Blue Book's lists.
     Corrections name members exactly; one that matches nobody is reported and
     skipped, so a renamed or departed member can't be invented."""
@@ -163,6 +163,13 @@ def apply_corrections(counties: dict, corrections: dict, districts: dict) -> dic
                 # The county's own list: an elected district, not a seat number.
                 m["district"], m["elected_by"] = districts[county][m["name"]], "district"
     for county, fix in (corrections or {}).items():
+        # A correction for the gap before new members take office ends on its
+        # "until" day, when the Blue Book's own list becomes the right one.
+        # "starts" holds a fix for a list the Blue Book will publish later
+        # (a misspelling in the incoming members).
+        day = (today or date.today()).isoformat()
+        if fix.get("until") and str(fix["until"]) < day or fix.get("starts") and str(fix["starts"]) > day:
+            continue
         c = counties.get(county)
         if not c or not c.get("members"):
             problems.append(f"correction for {county}: no Blue Book list to correct")
@@ -195,7 +202,29 @@ def load(path, key):
         return {}
 
 
+def held(day) -> str:
+    """Oregon's newly elected county commissioners and most mayors take office
+    on the first Monday of January (or January 1) after a November election in
+    an even year. The Blue Book lists the winners as soon as results are
+    certified, weeks before they take office, so a refresh in that gap would
+    show winners as serving and drop members who still are. From November 1
+    of an even year until the second Monday of January, keep the last good
+    files. Returns why, or '' when a refresh may go ahead."""
+    if day.year % 2 == 0 and day.month in (11, 12):
+        return "between the November election and January swearing-in"
+    if day.year % 2 == 1 and day.month == 1:
+        first_monday = 1 + (7 - date(day.year, 1, 1).weekday()) % 7
+        if day.day < first_monday + 7:
+            return "new members take office the first Monday of January; waiting a week for the Blue Book to settle"
+    return ""
+
+
 def main() -> int:
+    today_pt = datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    reason = held(today_pt)
+    if reason and COUNTY_OUT.exists() and MAYOR_OUT.exists():
+        print(f"Blue Book refresh held ({reason}); keeping the current county and mayor files.")
+        return 0
     names = sorted(json.loads(LOCAL.read_text())["counties"])
     old_counties, old_mayors = load(COUNTY_OUT, "counties"), load(MAYOR_OUT, "mayors")
     counties, mayors, cities, problems = {}, {}, [], []

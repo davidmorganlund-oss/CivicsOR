@@ -66,8 +66,54 @@ def test_correction_for_unknown_member_is_skipped():
 
 
 def test_corrections_file_matches_the_live_list():
-    """Every correction in the repository's file names someone on today's list."""
+    """Every correction that applied on the day the list was built names
+    someone on it. (The day matters: a correction can start or end on a set
+    day, and the nightly tests run before the Monday refresh.)"""
     import json
+    from datetime import date
     from bluebook_officials import apply_corrections, load_corrections, COUNTY_OUT
-    counties = json.loads(COUNTY_OUT.read_text())["counties"]
-    assert apply_corrections(counties, load_corrections(), {})["problems"] == []
+    data = json.loads(COUNTY_OUT.read_text())
+    built = date.fromisoformat(data["as_of"])
+    assert apply_corrections(data["counties"], load_corrections(), {}, today=built)["problems"] == []
+
+
+def test_refresh_is_held_from_november_to_the_second_monday_of_january():
+    from datetime import date
+    from bluebook_officials import held
+    assert held(date(2026, 10, 31)) == ""
+    assert held(date(2026, 11, 1)) and held(date(2026, 12, 21))
+    assert held(date(2027, 1, 4)) and held(date(2027, 1, 10))   # first Monday is Jan 4
+    assert held(date(2027, 1, 11)) == ""
+    assert held(date(2027, 11, 15)) == ""                        # no county election in odd years
+    assert held(date(2029, 1, 7)) and held(date(2029, 1, 14)) == ""  # first Monday Jan 1, 2029
+
+
+def test_correction_with_until_stops_applying():
+    from datetime import date
+    from bluebook_officials import apply_corrections
+    fixes = {"Multnomah": {"until": "2027-01-10", "members": {"Shannon Singleton": {"term_ends": "2027"}},
+                           "incoming": [{"name": "Bri Williams", "district": "2"}]}}
+    before = board()
+    apply_corrections(before, fixes, {}, today=date(2027, 1, 10))
+    assert before["Multnomah"]["members"][2]["term_ends"] == "2027" and before["Multnomah"]["incoming"]
+    after = board()
+    apply_corrections(after, fixes, {}, today=date(2027, 1, 11))
+    assert after["Multnomah"]["members"][2]["term_ends"] == "2029" and "incoming" not in after["Multnomah"]
+
+
+def test_correction_fixes_a_misspelled_name():
+    from bluebook_officials import apply_corrections
+    counties = {"Yamhill": {"body": "Board of Commissioners", "members": [
+        {"name": "Kit Johntson", "title": None, "district": None, "term_ends": "2031"}]}}
+    r = apply_corrections(counties, {"Yamhill": {"members": {"Kit Johntson": {"name": "Kit Johnston"}}}}, {})
+    assert counties["Yamhill"]["members"][0]["name"] == "Kit Johnston" and not r["problems"]
+
+
+def test_correction_with_starts_waits():
+    from datetime import date
+    from bluebook_officials import apply_corrections
+    counties = {"Yamhill": {"body": "Board of Commissioners", "members": [
+        {"name": "Kit Johnston", "title": None, "district": None, "term_ends": "2027"}]}}
+    fix = {"Yamhill": {"starts": "2027-01-11", "members": {"Kit Johntson": {"name": "Kit Johnston"}}}}
+    assert apply_corrections(counties, fix, {}, today=date(2026, 12, 21))["problems"] == []
+    assert apply_corrections(counties, fix, {}, today=date(2027, 1, 11))["problems"]
