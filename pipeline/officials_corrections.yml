@@ -58,7 +58,7 @@ Washington:
   incoming:
     - name: Nafisa Fai
       seat: County Chair
-      seat_es: presidenta del condado
+      seat_es: para la presidencia del condado
       takes_office: January 2027
       source: https://www.washingtoncountyor.gov/elections/documents/november-3-2026-general-election-accumulative-summary-certified/download?inline
     - name: Felicita Monteblanco
@@ -86,16 +86,126 @@ Lane:
     Heather Buch:
       title: Vice Chair
 
+# Members elected in May or November 2026 who take office in January 2027,
+# from each county's official results (read 2026-12-19). These end on
+# Jan 10, the day before the January refresh takes the Blue Book's new lists.
+Marion:
+  until: 2027-01-10
+  source: https://www.co.marion.or.us/CO/elections/Results/Documents/20261103/Cumulative%20Results-12-11-2026%2005-14-02%20PM.pdf
+  read: 2026-12-19
+  why: >-
+    Marion County's official results (Dec 11, 2026, after the automatic
+    recount): Sara Duncan 70,027 to Kevin Cameron 69,849 for Position 1;
+    Maria Hinojos Pressey 69,885 to Colm Willis 69,470 for Position 2.
+  incoming:
+    - name: Sara Duncan
+      seat: to Position 1
+      seat_es: para la posición 1
+      takes_office: January 2027
+      source: https://www.co.marion.or.us/CO/elections/Results/Documents/20261103/Cumulative%20Results-12-11-2026%2005-14-02%20PM.pdf
+    - name: Maria Hinojos Pressey
+      seat: to Position 2
+      seat_es: para la posición 2
+      takes_office: January 2027
+      source: https://www.co.marion.or.us/CO/elections/Results/Documents/20261103/Cumulative%20Results-12-11-2026%2005-14-02%20PM.pdf
+
+Deschutes:
+  until: 2027-01-10
+  source: https://webapps.deschutes.org/Elections/Home/Results/103
+  read: 2026-12-19
+  why: >-
+    Deschutes County's results: May 19, 2026, Jamie Collins won Position 1
+    (54.62%) and Rick Russell won the new Position 4 (56.80%); Nov 3, 2026,
+    Amy Sabbadini won Position 3 (51.35%) and Morgan Schmidt the new
+    Position 5 (57.00%). The board grows to five members. The county's
+    results app still labels the November count unofficial (final update
+    Nov 30, 2026).
+  incoming:
+    - name: Jamie Collins
+      seat: to Position 1
+      seat_es: para la posición 1
+      takes_office: January 2027
+      source: https://webapps.deschutes.org/Elections/Home/Results/102
+    - name: Amy Sabbadini
+      seat: to Position 3
+      seat_es: para la posición 3
+      takes_office: January 2027
+      source: https://webapps.deschutes.org/Elections/Home/Results/103
+    - name: Rick Russell
+      seat: to the new Position 4
+      seat_es: para la nueva posición 4
+      takes_office: January 2027
+      source: https://webapps.deschutes.org/Elections/Home/Results/102
+    - name: Morgan Schmidt
+      seat: to the new Position 5
+      seat_es: para la nueva posición 5
+      takes_office: January 2027
+      source: https://webapps.deschutes.org/Elections/Home/Results/103
+
+Clatsop:
+  until: 2027-01-10
+  source: https://www.clatsopcounty.gov/DocumentCenter/View/4388/May-19-2026-Primary-Election---Final-Official-Results-Summary
+  read: 2026-12-19
+  why: >-
+    Clatsop County's official May 19, 2026 results: Mike Brosius won
+    District 3 and Rand Dufka District 5. The county's Dec 10, 2026 release
+    says Commissioner Courtney Bangs is resigning after her election to
+    State Senate District 16 and that the board will appoint a District 4
+    successor on Jan 13, 2027. Titles from the county's board page.
+  members:
+    Mark Kujala:
+      title: Chair
+    Courtney Bangs:
+      title: Vice Chair
+      next: Elected to the state Senate; the board appoints a District 4 successor on January 13, 2027
+  incoming:
+    - name: Mike Brosius
+      district: "3"
+      takes_office: January 2027
+      source: https://www.clatsopcounty.gov/DocumentCenter/View/4388/May-19-2026-Primary-Election---Final-Official-Results-Summary
+    - name: Rand Dufka
+      district: "5"
+      takes_office: January 2027
+      source: https://www.clatsopcounty.gov/DocumentCenter/View/4388/May-19-2026-Primary-Election---Final-Official-Results-Summary
+
+Jackson:
+  until: 2027-01-10
+  source: https://jacksoncountyor.gov/government/board_of_commissioners/index.php
+  read: 2026-12-19
+  why: >-
+    Jackson County's board page lists Rick Dyer as Chair and Randy
+    Sparacino as Vice-Chair for 2026; the Blue Book lists Colleen Roberts
+    as Chair. Dyer and Roberts were both re-elected Nov 3, 2026.
+  members:
+    Colleen Roberts:
+      title: null
+    Rick Dyer:
+      title: Chair
+    Randy Sparacino:
+      title: Vice Chair
+
 # Misspellings in the Blue Book's county pages (read 2026-12-19), fixed when
 # the January refresh takes those lists. Each spelling is from the county.
 Clackamas:
-  starts: 2027-01-11   # the first refresh after the hold takes the new board
-  source: https://www.clackamas.us/elections/may-19-2026-primary-election
-  read: 2026-12-19
-  why: Clackamas County Elections' candidate filings spell her name Sonya Fischer; the Blue Book has "Sonya Fisher".
-  members:
-    Sonya Fisher:
-      name: Sonya Fischer
+  - starts: 2027-01-11   # the first refresh after the hold takes the new board
+    source: https://www.clackamas.us/elections/may-19-2026-primary-election
+    read: 2026-12-19
+    why: Clackamas County Elections' candidate filings spell her name Sonya Fischer; the Blue Book has "Sonya Fisher".
+    members:
+      Sonya Fisher:
+        name: Sonya Fischer
+  - until: 2027-01-10
+    source: https://docs.clackamas.us/documents/drupal/4065baba-ddab-421d-8f87-05b524e2385f
+    read: 2026-12-19
+    why: >-
+      Clackamas County's official May 19, 2026 results: Sonya Fischer
+      58,582 (51.96%) to Ben West 53,945 (47.84%) for Position 5.
+    incoming:
+      - name: Sonya Fischer
+        seat: to Position 5
+        seat_es: para la posición 5
+        takes_office: January 2027
+        source: https://docs.clackamas.us/documents/drupal/4065baba-ddab-421d-8f87-05b524e2385f
 
 Yamhill:
   starts: 2027-01-11

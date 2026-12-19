@@ -162,7 +162,11 @@ def apply_corrections(counties: dict, corrections: dict, districts: dict, today=
             if m["name"] in districts.get(county, {}):
                 # The county's own list: an elected district, not a seat number.
                 m["district"], m["elected_by"] = districts[county][m["name"]], "district"
-    for county, fix in (corrections or {}).items():
+    # A county can carry one entry or a list of entries (for example a
+    # misspelling fixed from January and incoming members shown until then).
+    entries = [(county, f) for county, fix in (corrections or {}).items()
+               for f in (fix if isinstance(fix, list) else [fix])]
+    for county, fix in entries:
         # A correction for the gap before new members take office ends on its
         # "until" day, when the Blue Book's own list becomes the right one.
         # "starts" holds a fix for a list the Blue Book will publish later
