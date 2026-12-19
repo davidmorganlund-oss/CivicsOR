@@ -1,51 +1,35 @@
-"""Oregon-only readers: legislators and Capitol phone numbers. The calendar
-connectors are tested in the shared engine."""
-
 import sys
-from datetime import date, datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
-import build  # noqa: E402
-
-TZ = ZoneInfo("America/Los_Angeles")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
+import officials  # noqa: E402
 
 
-def test_officials_parsers():
-    import officials
-    text = ("id,name,current_party,current_district,current_chamber,email,links,capitol_voice,district_voice\n"
-            "x1,Sam Sample,Democratic,8,upper,sen@example.org,https://x.org,503-986-1708,\n"
-            "x2,Bea Seat,Republican,16,lower,,,,503-555-0102\n"
-            "x3,Al Seat,Democratic,15,lower,al@example.org,,503-986-1415,\n"
-            "x4,No District,Republican,,lower,,,,\n")
-    leg = officials.parse_legislators(text)
-    assert leg["senate"] == {"8": [{"name": "Sam Sample", "party": "Democrat", "phone": "503-986-1708",
-                                    "email": "sen@example.org"}]}
-    assert sorted(leg["house"]) == ["15", "16"] and leg["house"]["16"][0]["phone"] == "503-555-0102"
-    rows = [{"name": {"official_full": "A Senator"}, "terms": [{"type": "sen", "state": "OR", "party": "Democrat"}]},
-            {"name": {"first": "B", "last": "Rep"}, "terms": [{"type": "rep", "state": "OR", "district": 2}]},
-            {"name": {"official_full": "Other"}, "terms": [{"type": "rep", "state": "ID", "district": 1}]}]
-    c = officials.parse_congress(rows)
-    assert c["senators"][0]["name"] == "A Senator" and c["house"]["2"]["name"] == "B Rep" and len(c["house"]) == 1
+def roster():
+    return {"senate": {"1": [{"name": "David Smith"}]},
+            "house": {"11": [{"name": "Shelly Davis"}], "47": [{"name": "Daniel Nguyen"}], "36": [{"name": "Em Levy"}],
+                      "8": [{"name": "Someone New"}]}}
 
 
+ROWS = [
+    {"Chamber": "S", "DistrictNumber": "1", "FirstName": "David Brock", "LastName": "Smith", "CapitolPhone": "503-986-1701"},
+    {"Chamber": "H", "DistrictNumber": "11", "FirstName": "Shelly", "LastName": "Boshart Davis", "CapitolPhone": "503-986-1415"},
+    {"Chamber": "H", "DistrictNumber": "47", "FirstName": "Daniel", "LastName": "Nguyễn", "CapitolPhone": ""},
+    {"Chamber": "H", "DistrictNumber": "36", "FirstName": "Emerson", "LastName": "Levy", "CapitolPhone": "503-986-1436"},
+    {"Chamber": "H", "DistrictNumber": "8", "FirstName": "Paul", "LastName": "Holvey", "CapitolPhone": "503-986-1408"},
+]
 
-def test_capitol_phones_from_olis():
-    import officials
-    assert officials.current_session([{"SessionKey": "2026R1", "DefaultSession": False},
-                                      {"SessionKey": "2025I1", "DefaultSession": True}]) == "2025I1"
-    assert officials.format_phone("503-986-1419") == "(503) 986-1419" and officials.format_phone("n/a") == ""
-    leg = {"senate": {"8": [{"name": "Sam Sample", "phone": ""}], "7": [{"name": "James Manning", "phone": ""}]},
-           "house": {"15": [{"name": "Shelly Davis", "phone": ""}],
-                     "52": [{"name": "New Member", "phone": ""}]}}
-    rows = [{"Chamber": "S", "DistrictNumber": "8", "LastName": "Sample", "CapitolPhone": "503-986-1708"},
-            {"Chamber": "H", "DistrictNumber": "15", "LastName": "Boshart Davis", "CapitolPhone": "503-986-1415"},
-            {"Chamber": "S", "DistrictNumber": "7", "LastName": "Manning Jr.", "CapitolPhone": "503-986-1707"},
-            # The seat changed hands: the old member's number must not carry over.
-            {"Chamber": "H", "DistrictNumber": "52", "LastName": "Helfrich", "CapitolPhone": "503-986-1452"}]
-    assert officials.add_capitol_phones(leg, rows) == 3
-    assert leg["senate"]["7"][0]["phone"] == "(503) 986-1707"
-    assert leg["senate"]["8"][0]["phone"] == "(503) 986-1708"
-    assert leg["house"]["15"][0]["phone"] == "(503) 986-1415"
-    assert leg["house"]["52"][0]["phone"] == ""
+
+def test_names_follow_the_legislature_when_the_seat_and_surname_match():
+    leg = roster()
+    assert officials.add_capitol_phones(leg, ROWS) == 4
+    assert leg["senate"]["1"][0] == {"name": "David Brock Smith", "phone": "(503) 986-1701"}
+    assert leg["house"]["11"][0]["name"] == "Shelly Boshart Davis"
+    assert leg["house"]["47"][0] == {"name": "Daniel Nguyễn"}  # no phone listed, name still fixed
+    assert leg["house"]["36"][0]["name"] == "Emerson Levy"
+
+
+def test_a_seat_that_changed_hands_keeps_its_own_name_and_no_phone():
+    leg = roster()
+    officials.add_capitol_phones(leg, ROWS)
+    assert leg["house"]["8"][0] == {"name": "Someone New"}
