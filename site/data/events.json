@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:46:24-08:00",
+ "generated": "2026-12-19T11:55:00-08:00",
  "events": [
   {
    "id": "f97bf3e4583d",
@@ -3341,6 +3341,24 @@
    "cancelled": false
   },
   {
+   "id": "fd78a46ec329",
+   "title": "RSD Board Meeting",
+   "host": "Riverdale School District 51J",
+   "source": "riverdale-sd-51j",
+   "area": "countywide",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-01-11T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Riverdale Grade School Library",
+   "url": "https://riverdaleschool.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=815",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "892b12c25304",
    "title": "Regular Board meeting",
    "host": "Tigard-Tualatin School District",
@@ -4779,8 +4797,8 @@
    "cancelled": false
   },
   {
-   "id": "c65b2835891b",
-   "title": "City Council meeting",
+   "id": "968b12704628",
+   "title": "City Council Regular Meeting",
    "host": "City of Lebanon",
    "source": "lebanon",
    "area": "Lebanon",
@@ -4790,12 +4808,11 @@
    "start": "2027-01-13T18:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Santiam Travel Station, 750 S. 3rd St.",
-   "url": "https://lebanonoregon.gov/citycouncil/page/understanding-city-council-meetings",
+   "location": "",
+   "url": "https://lebanonor.portal.civicclerk.com/event/36/overview",
    "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false,
-   "regular": true
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "b2259bd6d26e",
@@ -6280,6 +6297,24 @@
    "cancelled": false
   },
   {
+   "id": "84b6ff0dee62",
+   "title": "Senior & Disabled Services Advisory Committee Meeting",
+   "host": "City of Lebanon",
+   "source": "lebanon",
+   "area": "Lebanon",
+   "county": "Linn",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-20T10:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Senior Center, 80 Tangent Street, Lebanon",
+   "url": "https://lebanonor.portal.civicclerk.com/event/55/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "ca446f9172a2",
    "title": "BCC Work Session",
    "host": "Clatsop County",
@@ -6552,6 +6587,24 @@
    "all_day": false,
    "location": "Council Chambers, 101 NW A St.",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5602",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "7d4bc8bf1405",
+   "title": "Planning Commission Meeting",
+   "host": "City of Lebanon",
+   "source": "lebanon",
+   "area": "Lebanon",
+   "county": "Linn",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-20T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "55 Academy Street, Lebanon",
+   "url": "https://lebanonor.portal.civicclerk.com/event/60/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -6865,7 +6918,7 @@
    "start": "2027-01-21T07:30:00-08:00",
    "end": "2027-01-21T09:30:00-08:00",
    "all_day": false,
-   "location": "Event meeting format Online Pagination Current page 1 Page 2 Page 3 Page 4 Page 5 \u2026 Last page 12 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"KMe5VZI6SD_64rTkVq1B6A\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed3041228e2bc64dd8703\"}}",
+   "location": "Event meeting format Online Pagination Current page 1 Page 2 Page 3 Page 4 Page 5 \u2026 Last page 12 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"Jz1Og0aiQ2DXOwzuvVbPzQ\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed3041228e2bc64dd8703\"}}",
    "url": "https://www.oregonmetro.gov/events/joint-policy-advisory-committee-transportation-meeting-2027-01-21",
    "agenda_url": "",
    "note": "Online and in person",
@@ -7500,6 +7553,24 @@
    "all_day": false,
    "location": "325 Maple St, Junction City, OR 97448, USA",
    "url": "https://calendar.google.com/calendar/embed?src=jcsdweb%40junctioncity.k12.or.us",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "bf521ab9f789",
+   "title": "RSD Board Meeting",
+   "host": "Riverdale School District 51J",
+   "source": "riverdale-sd-51j",
+   "area": "countywide",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-01-25T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Riverdale Grade School Library",
+   "url": "https://riverdaleschool.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=816",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -10833,6 +10904,24 @@
    "cancelled": false
   },
   {
+   "id": "0f648986a2c6",
+   "title": "RSD Board Meeting",
+   "host": "Riverdale School District 51J",
+   "source": "riverdale-sd-51j",
+   "area": "countywide",
+   "county": "Multnomah",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-02-08T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Riverdale Grade School Library",
+   "url": "https://riverdaleschool.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=817",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "0981ad2d49c1",
    "title": "Regular Board meeting",
    "host": "Tigard-Tualatin School District",
@@ -11185,6 +11274,24 @@
    "url": "https://www.oregonmetro.gov/events/transit-oriented-development-steering-committee-meeting-2027-02-09",
    "agenda_url": "",
    "note": "Online and in person",
+   "cancelled": false
+  },
+  {
+   "id": "37f2556ac218",
+   "title": "Library Advisory Committee Meeting",
+   "host": "City of Lebanon",
+   "source": "lebanon",
+   "area": "Lebanon",
+   "county": "Linn",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-09T16:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Lebanon Public Library, 55 Academy Street, Lebanon",
+   "url": "https://lebanonor.portal.civicclerk.com/event/48/overview",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -11952,8 +12059,8 @@
    "cancelled": false
   },
   {
-   "id": "38fbde8dfe53",
-   "title": "City Council meeting",
+   "id": "66582408c56f",
+   "title": "City Council Regular Meeting",
    "host": "City of Lebanon",
    "source": "lebanon",
    "area": "Lebanon",
@@ -11963,12 +12070,11 @@
    "start": "2027-02-10T18:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Santiam Travel Station, 750 S. 3rd St.",
-   "url": "https://lebanonoregon.gov/citycouncil/page/understanding-city-council-meetings",
+   "location": "",
+   "url": "https://lebanonor.portal.civicclerk.com/event/37/overview",
    "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false,
-   "regular": true
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "aff8aa887179",
@@ -12262,7 +12368,7 @@
    "start": "2027-02-11T16:00:00-08:00",
    "end": "2027-02-11T18:00:00-08:00",
    "all_day": false,
-   "location": "Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Current page 2 Page 3 Page 4 Page 5 \u2026 Last page 12 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"page\":\"1\",\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"eMO5XmYVyUtChVenIv7vsQ\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed3041228e2bc64dd8703\"}}",
+   "location": "Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Current page 2 Page 3 Page 4 Page 5 \u2026 Last page 12 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"page\":\"1\",\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"k2gUVyvc18UTD2DlnI5TLA\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed3041228e2bc64dd8703\"}}",
    "url": "https://www.oregonmetro.gov/events/future-vision-commission-meeting-2027-02-11",
    "agenda_url": "",
    "note": "Online and in person",
@@ -13388,6 +13494,24 @@
    "all_day": false,
    "location": "Council Chambers, 101 NW A St.",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5603",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "ae3980fe30ac",
+   "title": "Planning Commission Meeting",
+   "host": "City of Lebanon",
+   "source": "lebanon",
+   "area": "Lebanon",
+   "county": "Linn",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-17T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "55 Academy Street, Lebanon",
+   "url": "https://lebanonor.portal.civicclerk.com/event/61/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false

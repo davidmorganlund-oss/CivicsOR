@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-19T11:46:24-08:00</updated>
+  <updated>2026-12-19T11:55:00-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:ae3980fe30ac:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://lebanonor.portal.civicclerk.com/event/61/overview"/>
+    <summary>City of Lebanon · 2027-02-17 18:00 (PT) · 55 Academy Street, Lebanon</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:66582408c56f:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-10 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://lebanonor.portal.civicclerk.com/event/37/overview"/>
+    <summary>City of Lebanon · 2027-02-10 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:37f2556ac218:new</id>
+    <title>New meeting: Library Advisory Committee Meeting (2027-02-09 16:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://lebanonor.portal.civicclerk.com/event/48/overview"/>
+    <summary>City of Lebanon · 2027-02-09 16:30 (PT) · Lebanon Public Library, 55 Academy Street, Lebanon</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7d4bc8bf1405:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-20 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://lebanonor.portal.civicclerk.com/event/60/overview"/>
+    <summary>City of Lebanon · 2027-01-20 18:00 (PT) · 55 Academy Street, Lebanon</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:84b6ff0dee62:new</id>
+    <title>New meeting: Senior &amp; Disabled Services Advisory Committee Meeting (2027-01-20 10:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://lebanonor.portal.civicclerk.com/event/55/overview"/>
+    <summary>City of Lebanon · 2027-01-20 10:00 (PT) · Senior Center, 80 Tangent Street, Lebanon</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:968b12704628:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-13 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://lebanonor.portal.civicclerk.com/event/36/overview"/>
+    <summary>City of Lebanon · 2027-01-13 18:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:bded869f30c8:new</id>
     <title>New meeting: Library Board Meeting (2027-02-11 19:00)</title>
