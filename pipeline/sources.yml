@@ -32,16 +32,22 @@ sources:
   # ---------- Portland metro: regional ----------
   # Metro, the elected regional government for the urban parts of Multnomah,
   # Washington and Clackamas counties (land use, garbage and recycling, parks,
-  # the Oregon Zoo, supportive housing services). Legistar.
+  # the Oregon Zoo, supportive housing services). Every public meeting is on
+  # oregonmetro.gov/events under Meetings; Legistar has only the Council,
+  # JPACT and MPAC once an agenda is set, and its copy (with the agenda) is
+  # kept where both list a meeting. (Until December 2026 this read Legistar
+  # alone, which showed nothing over the holidays.)
   - id: metro
     name: Metro (regional government)
-    type: legistar
+    type: metro_events
     client: oregonmetro
+    url: https://www.oregonmetro.gov/events
+    default_location: "Metro Regional Center, 600 NE Grand Ave., Portland"
     county: Multnomah
     counties: [Multnomah, Washington, Clackamas]
     area: countywide
     default_category: council
-    homepage: https://oregonmetro.legistar.com/Calendar.aspx
+    homepage: https://www.oregonmetro.gov/events
 
   # ---------- Multnomah County ----------
   # Portland's council (12 members elected from four districts, since 2025).
