@@ -435,14 +435,7 @@ sources:
     homepage: https://www.sherwoodoregon.gov/citycouncil
     meetings:
       - {title: City Council meeting, when: "1st, 3rd Tuesday", time: "19:00", location: "Sherwood City Hall, 22560 SW Pine St.", category: council, url: "https://www.sherwoodoregon.gov/citycouncil"}
-  - id: lebanon
-    name: City of Lebanon
-    type: schedule
-    county: Linn
-    area: Lebanon
-    homepage: https://lebanonoregon.gov/citycouncil/page/understanding-city-council-meetings
-    meetings:
-      - {title: City Council meeting, when: '2nd Wednesday', time: "18:00", location: "Santiam Travel Station, 750 S. 3rd St.", category: council, url: "https://lebanonoregon.gov/citycouncil/page/understanding-city-council-meetings"}
+  - {id: lebanon, name: City of Lebanon, type: civicclerk, tenant: lebanonor, county: Linn, area: Lebanon, homepage: 'https://lebanonor.portal.civicclerk.com/'}
   - id: hermiston
     name: City of Hermiston
     type: schedule
