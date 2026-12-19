@@ -2086,7 +2086,7 @@
     {
      "name": "Cornelius Public Library",
      "kind": "library",
-     "site": "http://www.ci.cornelius.or.us/library"
+     "site": "https://www.corneliusor.gov/191/Library"
     },
     {
      "name": "Forest Grove City Library",
@@ -2385,7 +2385,7 @@
   },
   "Clatskanie": {
    "county": "Columbia",
-   "site": "http://www.cityofclatskanie.com/"
+   "site": "https://sos.oregon.gov/blue-book/government/pages/clatskanie.aspx"
   },
   "Coburg": {
    "county": "Lane",
