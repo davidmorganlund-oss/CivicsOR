@@ -4,7 +4,7 @@ PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Hood River County
 BEGIN:VEVENT
 UID:1ee46fa46ef6@civicsor
-DTSTAMP:20261219T195621Z
+DTSTAMP:20261219T195842Z
 DTSTART:20270120T030000Z
 DTEND:20270120T040000Z
 SUMMARY:Library District Board meeting (Hood River County Library District)
@@ -13,7 +13,7 @@ URL:https://www.hoodriverlibrary.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:adaea1cbb429@civicsor
-DTSTAMP:20261219T195621Z
+DTSTAMP:20261219T195842Z
 DTSTART:20270217T030000Z
 DTEND:20270217T040000Z
 SUMMARY:Library District Board meeting (Hood River County Library District)
