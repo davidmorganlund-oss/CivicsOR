@@ -271,7 +271,7 @@ site.page("about.html", body=f'''
 <p><strong>Always confirm with the host before you go.</strong> Agendas, times and rooms change, sometimes the same day.</p>
 
 <h2>What's not here yet</h2>
-<p>Some public bodies only post PDFs, or don't post a calendar online at all. CivicsOR reads public meeting notices once a night with a reader that identifies itself, and keeps its requests light. Where a calendar can't be read, the site links to the body's own meeting page instead. The <a href="coverage.html">coverage page</a> lists what's included county by county. The calendar, the address lookup and five of the guides are also <a href="es/" hreflang="es" lang="es">en español</a>; more Spanish pages are planned.</p>
+<p>Some public bodies only post PDFs, or don't post a calendar online at all. CivicsOR reads public meeting notices once a night with a reader that identifies itself, and keeps its requests light. Where a calendar can't be read, the site links to the body's own meeting page instead. The <a href="coverage.html">coverage page</a> lists what's included county by county. The calendar, the address lookup and every guide are also <a href="es/" hreflang="es" lang="es">en español</a>.</p>
 
 <h2>Found a mistake or a missing meeting?</h2>
 <p><a class="link" href="mailto:{REPORT}?subject=CivicsOR%20correction">Report a correction</a></p>
@@ -291,6 +291,14 @@ site.page("about.html", body=f'''
           alt="es/about.html",
           skip=("#about", "Skip to the page"),
           foot="CivicsOR reads public calendars every night and links every meeting back to its host.")
+
+# Spanish guides go first: es/legislature.html and es/federal.html link the
+# Spanish guide when its file exists, and the English one otherwise.
+ES = SITE / "es"
+(ES / "guides").mkdir(parents=True, exist_ok=True)
+for slug, g in guides_or_es.G.items():
+    assert slug in ALL, slug  # every Spanish guide has an English twin
+    site.guide(slug, g, lang="es", alt="../../guides/" + slug + ".html")
 
 site.legislature()
 site.coverage()
@@ -336,11 +344,7 @@ print("privacy pages written")
 # ---------- Spanish (site/es/) ----------
 # Same structure as the English pages. Pages in site/es/ use up="" for links
 # inside /es/ and "../" (or "../../" for guides) for styles, scripts and data.
-ES = SITE / "es"
-(ES / "guides").mkdir(parents=True, exist_ok=True)
-for slug, g in guides_or_es.G.items():
-    assert slug in ALL, slug  # every Spanish guide has an English twin
-    site.guide(slug, g, lang="es", alt="../../guides/" + slug + ".html")
+# (The Spanish guides themselves are written above, before site.legislature().)
 
 ES_SECTIONS = [
     ("Empiece aquí", [
@@ -349,9 +353,39 @@ ES_SECTIONS = [
         ("guides/voting-in-oregon.html", None, "Quién puede votar, cómo registrarse, cómo devolver su boleta a tiempo y cómo votar después de una condena."),
     ]),
     ("Su ciudad y su condado", [
+        ("guides/local-government.html", None, "Condados, ciudades, Metro, distritos especiales y el sistema de uso de suelo de Oregon."),
         ("guides/speak-at-a-public-meeting.html", None, "Lo que la Ley de Reuniones Públicas de Oregon le garantiza, lo que no, y cómo aprovechar dos minutos."),
+        ("guides/public-meetings-law.html", None, "El aviso, las sesiones a puerta cerrada, las actas y qué hacer cuando una junta no cumple las reglas."),
         ("guides/public-records-requests.html", None, "Cómo pedir correos, contratos e informes, cuánto cuesta, los plazos y qué hacer si le dicen que no."),
+        ("guides/your-neighborhood.html", None, "Las asociaciones de vecinos, los programas de participación de los condados y cómo recibir avisos de decisiones de uso de suelo cerca de usted."),
         ("guides/your-school-board.html", None, "Qué deciden las juntas escolares, las elecciones de mayo y cómo hacerse escuchar o postularse."),
+        ("guides/local-ballot-measures.html", None, "Bonos, impuestos locales, la doble mayoría y cómo leer su folleto del votante."),
+    ]),
+    ("El Estado de Oregon", [
+        ("guides/legislature.html", None, "Quiénes la forman, las sesiones largas y cortas, cómo avanza un proyecto de ley y dónde cuenta su voz."),
+        ("guides/weigh-in-on-a-state-bill.html", None, "Testificar en persona o a distancia, el testimonio por escrito y los plazos que toman a la gente por sorpresa."),
+        ("guides/state-budgets.html", None, "El presupuesto estatal de dos años, el reembolso kicker y los comités de presupuesto locales donde participan residentes."),
+        ("guides/state-agencies.html", None, "El Oregon Bulletin, cómo comentar sobre los reglamentos propuestos y cómo pedir ayuda con una agencia."),
+        ("guides/state-initiatives.html", None, "Iniciativas, referendos y remisiones, las reglas de las firmas y la Revisión Ciudadana de Iniciativas."),
+        ("guides/constitution.html", None, "Qué hace la constitución de Oregon y cómo la cambian los votantes."),
+        ("guides/courts.html", None, "Cómo se organizan las cortes, los jueces electos, el servicio de jurado y cómo observar un caso."),
+        ("guides/boards-and-commissions.html", None, "Cómo solicitar un puesto en juntas estatales y locales, y qué implica servir."),
+    ]),
+    ("Elecciones y campañas", [
+        ("guides/running-for-office.html", None, "Qué cargos se eligen y cuándo, cómo inscribirse y las fechas límite."),
+        ("guides/campaign-finance.html", None, "Cómo buscar el dinero de las campañas en ORESTAR, y los nuevos límites a las contribuciones en Oregon."),
+        ("guides/federal-offices.html", None, "El Congreso y la Presidencia: quién puede postularse y cómo organiza Oregon esas elecciones."),
+    ]),
+    ("Federal", [
+        ("guides/federal-agencies.html", None, "Ayuda con trámites, decisiones sobre tierras públicas, comentarios sobre reglas y solicitudes de FOIA."),
+        ("guides/federal-budget.html", None, "Cómo escribe el Congreso el presupuesto y dónde puede opinar."),
+    ]),
+    ("Habilidades", [
+        ("guides/two-minute-pitch.html", None, "Una forma sencilla de presentar su caso en el tiempo que le dan."),
+        ("guides/read-a-bill-or-agenda.html", None, "Los números de los proyectos de ley, la negrita y los corchetes, las agendas de consentimiento y los paquetes de documentos."),
+        ("guides/problem-to-policy.html", None, "Cómo encontrar el nivel de gobierno correcto y darle forma a una petición concreta."),
+        ("guides/media-literacy.html", "Alfabetización mediática", "Hábitos rápidos para distinguir la buena información de la mala."),
+        ("guides/volunteer-and-public-service.html", None, "Voluntariado, cómo donar con cuidado y trabajos en el servicio público."),
     ]),
 ]
 es_blocks, es_listed = [], set()
@@ -375,7 +409,6 @@ site.page("es/engage.html", body=f'''
 
 <main class="wrap" id="guides" style="padding-block: 32px 64px; display: flex; flex-direction: column; gap: 20px">
 {chr(10).join(chr(10) + b if i else b for i, b in enumerate(es_blocks))}
-  <p class="muted">Estas son las primeras guías en español. Las demás, sobre la Legislatura, el gobierno local, las iniciativas, las cortes y más, todavía están en inglés: <a href="../engage.html" hreflang="en">todas las guías (en inglés)</a>.</p>
 </main>
 
 ''',
@@ -510,14 +543,14 @@ ABOUT_ES = """
 <p>Algunas entidades publican un calendario fijo ("el segundo y el cuarto martes a las 10 a. m.") en lugar de un calendario de reuniones. Esas reuniones se marcan como <strong>Reunión habitual</strong>, porque se pueden cancelar o mover sin que nos llegue el cambio, así que confirme antes de ir. Cuando un calendario fijo cae en un día feriado del estado, no mostramos esa fecha.</p>
 
 <h2>Qué tan actualizado está</h2>
-<p>Las reuniones se actualizan cada noche. Si no podemos abrir un calendario, seguimos mostrando lo que tenía la última vez y lo seguimos intentando. La <a href="../coverage.html" hreflang="en">página de cobertura (en inglés)</a> muestra cada calendario que leemos y cuándo lo leímos bien por última vez.</p>
+<p>Las reuniones se actualizan cada noche. Si no podemos abrir un calendario, seguimos mostrando lo que tenía la última vez y lo seguimos intentando. La <a href="coverage.html">página de cobertura</a> muestra cada calendario que leemos y cuándo lo leímos bien por última vez.</p>
 <p><strong>Siempre confirme con la entidad antes de ir.</strong> Las agendas, los horarios y las salas cambian, a veces el mismo día. Los nombres de las reuniones y las agendas vienen de cada entidad y están en inglés.</p>
 
 <h2>Lo que todavía no está aquí</h2>
-<p>Algunas entidades públicas solo publican archivos PDF, o no publican ningún calendario en línea. CivicsOR lee los avisos de reuniones públicas una vez por noche con un lector que se identifica, y hace pocas solicitudes. Donde no se puede leer un calendario, el sitio tiene un enlace a la página de reuniones de esa entidad. La <a href="../coverage.html" hreflang="en">página de cobertura (en inglés)</a> muestra lo que se incluye, condado por condado.</p>
+<p>Algunas entidades públicas solo publican archivos PDF, o no publican ningún calendario en línea. CivicsOR lee los avisos de reuniones públicas una vez por noche con un lector que se identifica, y hace pocas solicitudes. Donde no se puede leer un calendario, el sitio tiene un enlace a la página de reuniones de esa entidad. La <a href="coverage.html">página de cobertura</a> muestra lo que se incluye, condado por condado.</p>
 
 <h2>Sobre esta traducción</h2>
-<p>En español están el calendario, la búsqueda de representantes, esta página, la página de privacidad y cinco guías: <a href="guides/contact-your-representatives.html">cómo comunicarse con quienes le representan</a>, <a href="guides/voting-in-oregon.html">votar en Oregon</a>, <a href="guides/speak-at-a-public-meeting.html">cómo hablar en una reunión pública</a>, <a href="guides/public-records-requests.html">cómo pedir registros públicos</a> y <a href="guides/your-school-board.html">su junta escolar</a>. Las demás guías y las páginas de la Legislatura y de cobertura todavía están en inglés.</p>
+<p>En español están el calendario, la búsqueda de representantes, las páginas de la Legislatura, del Congreso y de cobertura, esta página, la página de privacidad y <a href="engage.html">todas las guías</a>. Los nombres de las reuniones, las agendas y la mayoría de las fuentes oficiales que citamos están en inglés.</p>
 
 <h2>¿Encontró un error o falta una reunión?</h2>
 <p><a class="link" href="mailto:{REPORT}?subject=CivicsOR%3A%20correcci%C3%B3n">Reportar una corrección</a></p>
