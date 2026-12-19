@@ -5,7 +5,6 @@ budget, and volunteering. Each lists the sources its facts come from."""
 
 G = {}
 
-SOS_ELECT = "https://sos.oregon.gov/elections/Pages/default.aspx"
 ORESTAR = "https://secure.sos.state.or.us/orestar/GotoSearchByName.do"
 RUN = "https://sos.oregon.gov/elections/Pages/runforoffice.aspx"
 COURTS = "https://www.courts.oregon.gov/"

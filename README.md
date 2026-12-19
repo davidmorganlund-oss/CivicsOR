@@ -94,7 +94,8 @@ no longer applies sites' robots.txt rules (see OPERATIONS.md); the check remains
 
 Same as CivicsID: static site, everything from outside treated as untrusted and
 inserted as text, links checked, a Content-Security-Policy on every page, pinned
-Actions and packages. Tests in `tests/test_normalize.py`.
+Actions and packages. Feed and escaping tests live in the shared engine (`tests/or/`
+there); this repo's `tests/` cover the Oregon roster and portal links.
 
 The representatives page's policy also allows `services.arcgis.com` and
 `maps.oda.oregon.gov`, where the State Fire Marshal, the state's education
