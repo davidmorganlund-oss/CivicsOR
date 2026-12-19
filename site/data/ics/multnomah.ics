@@ -4,7 +4,7 @@ PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Multnomah County
 BEGIN:VEVENT
 UID:1ed5678c2fac@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270105T173000Z
 DTEND:20270105T203000Z
 SUMMARY:CANCELLED: Community and Public Safety Committee Meeting (City of P
@@ -17,7 +17,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:fe17234e5d5a@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270105T220000Z
 DTEND:20270106T010000Z
 SUMMARY:Housing and Permitting Committee Meeting (City of Portland)
@@ -28,7 +28,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/5/housing-
 END:VEVENT
 BEGIN:VEVENT
 UID:9654248bca2c@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -37,7 +37,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:683044f62614@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -47,7 +47,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ee3c1fb4d629@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270106T173000Z
 DTEND:20270106T203000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -58,7 +58,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/6/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:a20ce31bce15@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270107T020000Z
 DTEND:20270107T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -67,7 +67,7 @@ URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2769
 END:VEVENT
 BEGIN:VEVENT
 UID:87f3773920ac@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270107T173000Z
 DTEND:20270107T203000Z
 SUMMARY:Finance and Governance Committee of the Whole Meeting (City of Port
@@ -79,7 +79,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/7/finance-
 END:VEVENT
 BEGIN:VEVENT
 UID:03cf5628b266@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270107T220000Z
 DTEND:20270108T010000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -90,7 +90,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/7/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:e1482b614221@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270108T153000Z
 DTEND:20270108T170000Z
 SUMMARY:2027 Legislative Breakfast (City of Portland)
@@ -100,7 +100,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/8/2027-leg
 END:VEVENT
 BEGIN:VEVENT
 UID:a4e03dfe027b@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270108T170000Z
 DTEND:20270108T200000Z
 SUMMARY:Transportation Policy Alternatives Committee meeting (Metro (region
@@ -111,7 +111,7 @@ URL:https://www.oregonmetro.gov/events/transportation-policy-alternatives-c
 END:VEVENT
 BEGIN:VEVENT
 UID:202d7e9ca9fb@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270112T173000Z
 DTEND:20270112T203000Z
 SUMMARY:Public Works Committee Meeting (City of Portland)
@@ -122,7 +122,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/12/public-
 END:VEVENT
 BEGIN:VEVENT
 UID:11ed9d687d40@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270112T220000Z
 DTEND:20270113T010000Z
 SUMMARY:City Life Committee Meeting (City of Portland)
@@ -133,7 +133,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/12/city-li
 END:VEVENT
 BEGIN:VEVENT
 UID:6707ad366eec@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270112T230000Z
 DTEND:20270113T010000Z
 SUMMARY:Transit-Oriented Development Steering Committee meeting (Metro (reg
@@ -144,7 +144,7 @@ URL:https://www.oregonmetro.gov/events/transit-oriented-development-steerin
 END:VEVENT
 BEGIN:VEVENT
 UID:9fea167573f7@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270113T013000Z
 DTEND:20270113T023000Z
 SUMMARY:Library Advisory Board meeting (Multnomah County Library Advisory B
@@ -154,7 +154,7 @@ URL:https://multcolib.org/governance/library-advisory-board
 END:VEVENT
 BEGIN:VEVENT
 UID:0191a7b948cc@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Board meeting (Portland Public Schools)
@@ -163,7 +163,7 @@ URL:https://www.pps.net/board/board-of-education/board-main-page
 END:VEVENT
 BEGIN:VEVENT
 UID:f4957471840b@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270113T173000Z
 DTEND:20270114T010000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -174,7 +174,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/13/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:46b626f1cf5c@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270113T180000Z
 DTEND:20270113T200000Z
 SUMMARY:Quarterly Trails Forum (Metro (regional government))
@@ -183,7 +183,7 @@ URL:https://www.oregonmetro.gov/events/quarterly-trails-forum-2027-01-13
 END:VEVENT
 BEGIN:VEVENT
 UID:c5ac56ab8f52@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270113T210000Z
 DTEND:20270113T223000Z
 SUMMARY:CANCELLED: TransPort subcommittee meeting of the Transportation Pol
@@ -195,7 +195,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:4124c24c4657@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270113T223000Z
 DTEND:20270113T231500Z
 SUMMARY:Oregon Zoo Bond Oversight Subcommittee meeting (Metro (regional gov
@@ -206,7 +206,7 @@ URL:https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-subcommitt
 END:VEVENT
 BEGIN:VEVENT
 UID:a502d8d6e249@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -217,7 +217,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:c579dbe06adb@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270114T023000Z
 DTEND:20270114T033000Z
 SUMMARY:School Board meeting (Centennial School District)
@@ -226,7 +226,7 @@ URL:https://www.csd28j.org/boardmeetings
 END:VEVENT
 BEGIN:VEVENT
 UID:9a3dee94cbaa@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270114T173000Z
 DTEND:20270114T203000Z
 SUMMARY:Finance and Governance Committee of the Whole Meeting (City of Port
@@ -238,7 +238,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/14/finance
 END:VEVENT
 BEGIN:VEVENT
 UID:62d367a4f274@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270114T223000Z
 DTEND:20270115T003000Z
 SUMMARY:City Council Executive Session (City of Portland)
@@ -248,7 +248,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/14/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:6f61aa08f23f@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270115T000000Z
 DTEND:20270115T020000Z
 SUMMARY:CANCELLED: Future Vision Commission meeting (Metro (regional govern
@@ -260,7 +260,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:6c3987a4cee9@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270115T020000Z
 DTEND:20270115T050000Z
 SUMMARY:David Douglas School Board Meeting (David Douglas School District)
@@ -270,7 +270,7 @@ URL:https://www.ddouglas.k12.or.us/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:6950f510b0a6@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270119T173000Z
 DTEND:20270119T203000Z
 SUMMARY:Community and Public Safety Committee Meeting (City of Portland)
@@ -281,7 +281,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/19/communi
 END:VEVENT
 BEGIN:VEVENT
 UID:e378c514fa4b@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270119T220000Z
 DTEND:20270120T010000Z
 SUMMARY:Housing and Permitting Committee Meeting (City of Portland)
@@ -292,7 +292,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/19/housing
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6e01a5ab2c@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -301,7 +301,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:8ddb5321cda4@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T010000Z
 DTEND:20270120T023000Z
 SUMMARY:Public Engagement Review Committee meeting (Metro (regional governm
@@ -312,7 +312,7 @@ URL:https://www.oregonmetro.gov/events/public-engagement-review-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:5accacb02051@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -322,7 +322,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:420f78203568@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:Board regular meeting (online) (Multnomah Education Service Distric
@@ -332,7 +332,7 @@ URL:https://www.multnomahesd.org/about-us/board/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:bc6211bdea70@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T170000Z
 DTEND:20270120T200000Z
 SUMMARY:Metro Technical Advisory Committee meeting (Metro (regional governm
@@ -343,7 +343,7 @@ URL:https://www.oregonmetro.gov/events/metro-technical-advisory-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f997d1a0cf@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T170000Z
 DTEND:20270120T180000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -354,7 +354,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:ba9d3bb87e68@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T220000Z
 DTEND:20270121T010000Z
 SUMMARY:Finance and Governance Committee of the Whole Meeting (City of Port
@@ -366,7 +366,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/20/finance
 END:VEVENT
 BEGIN:VEVENT
 UID:b7cbb9daf252@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270120T230000Z
 DTEND:20270121T010000Z
 SUMMARY:Oregon Zoo Bond Oversight Committee meeting (Metro (regional govern
@@ -377,7 +377,7 @@ URL:https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-
 END:VEVENT
 BEGIN:VEVENT
 UID:8a965fcaa2d6@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270121T020000Z
 DTEND:20270121T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -386,7 +386,7 @@ URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2781
 END:VEVENT
 BEGIN:VEVENT
 UID:ec07ac5601ec@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270121T020000Z
 DTEND:20270121T050000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -397,7 +397,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/20/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:a9ad13345728@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:Parks Advisory Committee (City of Troutdale)
@@ -407,7 +407,7 @@ URL:https://www.troutdaleoregon.gov/Calendar.aspx?EID=706
 END:VEVENT
 BEGIN:VEVENT
 UID:b1528fafbbfd@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:School Board business meeting (Corbett School District)
@@ -416,7 +416,7 @@ URL:https://corbett.k12.or.us/school-board/
 END:VEVENT
 BEGIN:VEVENT
 UID:7db640a90094@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270121T153000Z
 DTEND:20270121T173000Z
 SUMMARY:Joint Policy Advisory Committee on Transportation meeting (Metro (r
@@ -468,7 +468,7 @@ URL:https://www.oregonmetro.gov/events/joint-policy-advisory-committee-tran
 END:VEVENT
 BEGIN:VEVENT
 UID:a98ad2038013@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270121T190000Z
 DTEND:20270121T210000Z
 SUMMARY:City Council Work Session (City of Portland)
@@ -479,7 +479,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/21/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:1d9bfaccb03c@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270121T220000Z
 DTEND:20270122T010000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -490,7 +490,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/21/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:fece49e9cdfe@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
 SUMMARY:Committee on Racial Equity meeting (Metro (regional government))
@@ -500,7 +500,7 @@ URL:https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:e0c48e658b23@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270125T230000Z
 DTEND:20270126T013000Z
 SUMMARY:Affordable Housing Bond Oversight Committee meeting (Metro (regiona
@@ -511,7 +511,7 @@ URL:https://www.oregonmetro.gov/events/affordable-housing-bond-oversight-co
 END:VEVENT
 BEGIN:VEVENT
 UID:6b06ba25f0d3@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270126T173000Z
 DTEND:20270126T203000Z
 SUMMARY:Public Works Committee Meeting (City of Portland)
@@ -522,7 +522,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/26/public-
 END:VEVENT
 BEGIN:VEVENT
 UID:e9a37563aa51@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270126T220000Z
 DTEND:20270127T010000Z
 SUMMARY:City Life Committee Meeting (City of Portland)
@@ -533,7 +533,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/26/city-li
 END:VEVENT
 BEGIN:VEVENT
 UID:02a3d129bd21@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:Board work session (Portland Public Schools)
@@ -542,7 +542,7 @@ URL:https://www.pps.net/board/board-of-education/board-main-page
 END:VEVENT
 BEGIN:VEVENT
 UID:ccd7d880180a@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270127T173000Z
 DTEND:20270127T203000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -553,7 +553,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/27/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:60981c4bea7d@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270127T220000Z
 DTEND:20270128T010000Z
 SUMMARY:CANCELLED: City Council Work Session (City of Portland)
@@ -565,7 +565,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:09ef23a9b32c@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270128T010000Z
 DTEND:20270128T030000Z
 SUMMARY:Metro Policy Advisory Committee meeting (Metro (regional government
@@ -576,7 +576,7 @@ URL:https://www.oregonmetro.gov/events/metro-policy-advisory-committee-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac72555b6f4@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:School Board business meeting (Reynolds School District)
@@ -586,7 +586,7 @@ URL:https://www.reynolds.k12.or.us/schoolboard
 END:VEVENT
 BEGIN:VEVENT
 UID:aafa3650d0b7@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270128T023000Z
 DTEND:20270128T033000Z
 SUMMARY:Board work session (online) (Centennial School District)
@@ -595,7 +595,7 @@ URL:https://www.csd28j.org/boardmeetings
 END:VEVENT
 BEGIN:VEVENT
 UID:0e6c6cac1716@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:Special Board Meeting/Workshop (David Douglas School District)
 LOCATION:David Douglas School District Office\, 11300 NE Halsey St\, Portla
@@ -604,7 +604,7 @@ URL:https://www.ddouglas.k12.or.us/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ff0bfed5d6@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270128T173000Z
 DTEND:20270128T203000Z
 SUMMARY:Finance and Governance Committee of the Whole Meeting (City of Port
@@ -616,7 +616,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/28/finance
 END:VEVENT
 BEGIN:VEVENT
 UID:1ee8b9aaf099@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270128T210000Z
 DTEND:20270129T010000Z
 SUMMARY:Nature in Neighborhoods community grants review committee meeting (
@@ -627,7 +627,7 @@ URL:https://www.oregonmetro.gov/events/nature-neighborhoods-community-grant
 END:VEVENT
 BEGIN:VEVENT
 UID:4bc3be458263@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270128T220000Z
 DTEND:20270129T010000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -638,7 +638,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/1/28/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ec4a4d1d27@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270128T220000Z
 DTEND:20270129T000000Z
 SUMMARY:Regional Waste Advisory Committee meeting (Metro (regional governme
@@ -649,7 +649,7 @@ URL:https://www.oregonmetro.gov/events/regional-waste-advisory-committee-me
 END:VEVENT
 BEGIN:VEVENT
 UID:3fdb30a7a52c@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270202T220000Z
 DTEND:20270203T010000Z
 SUMMARY:City Council Work Session (City of Portland)
@@ -660,7 +660,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/2/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:4f4fec61b76a@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270203T000000Z
 DTEND:20270203T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -669,7 +669,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:5bca0dc5cec0@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -679,7 +679,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:8ed51ebe8b8e@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:Board meeting (Portland Public Schools)
@@ -688,7 +688,7 @@ URL:https://www.pps.net/board/board-of-education/board-main-page
 END:VEVENT
 BEGIN:VEVENT
 UID:76d7707fdb0a@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270203T173000Z
 DTEND:20270203T203000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -699,7 +699,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/3/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:437209ac241c@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270203T203000Z
 DTEND:20270203T223000Z
 SUMMARY:Metropolitan Exposition Recreation Commission meeting (Metro (regio
@@ -710,7 +710,7 @@ URL:https://www.oregonmetro.gov/events/metropolitan-exposition-recreation-c
 END:VEVENT
 BEGIN:VEVENT
 UID:22c4a7ae3bb6@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270203T220000Z
 DTEND:20270204T010000Z
 SUMMARY:City Council Work Session (City of Portland)
@@ -721,7 +721,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/3/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:43cf57f4daf0@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270204T020000Z
 DTEND:20270204T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -730,7 +730,7 @@ URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2770
 END:VEVENT
 BEGIN:VEVENT
 UID:592e1a412541@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270204T173000Z
 DTEND:20270204T203000Z
 SUMMARY:City Council Work Session (City of Portland)
@@ -741,7 +741,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/4/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:01c7b0dd1be7@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270204T220000Z
 DTEND:20270205T010000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -752,7 +752,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/4/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:b231a166dd65@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270205T170000Z
 DTEND:20270205T200000Z
 SUMMARY:Transportation Policy Alternatives Committee meeting (Metro (region
@@ -763,7 +763,7 @@ URL:https://www.oregonmetro.gov/events/transportation-policy-alternatives-c
 END:VEVENT
 BEGIN:VEVENT
 UID:fd31ba2fd136@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270208T220000Z
 DTEND:20270208T230000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -774,7 +774,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:b3cc3e256c99@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270209T220000Z
 DTEND:20270210T010000Z
 SUMMARY:City Council Work Session (City of Portland)
@@ -785,7 +785,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/9/city-cou
 END:VEVENT
 BEGIN:VEVENT
 UID:a926db716072@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270209T230000Z
 DTEND:20270210T010000Z
 SUMMARY:Transit-Oriented Development Steering Committee meeting (Metro (reg
@@ -796,7 +796,7 @@ URL:https://www.oregonmetro.gov/events/transit-oriented-development-steerin
 END:VEVENT
 BEGIN:VEVENT
 UID:ce6ebfcb4fda@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270210T013000Z
 DTEND:20270210T023000Z
 SUMMARY:Library Advisory Board meeting (Multnomah County Library Advisory B
@@ -806,7 +806,7 @@ URL:https://multcolib.org/governance/library-advisory-board
 END:VEVENT
 BEGIN:VEVENT
 UID:85ea4fe149fe@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270210T173000Z
 DTEND:20270210T213000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -817,7 +817,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/10/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:a5bb090b23b3@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270210T210000Z
 DTEND:20270210T223000Z
 SUMMARY:TransPort subcommittee meeting of the Transportation Policy Alterna
@@ -828,7 +828,7 @@ URL:https://www.oregonmetro.gov/events/transport-subcommittee-meeting-trans
 END:VEVENT
 BEGIN:VEVENT
 UID:200f3da51769@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270210T220000Z
 DTEND:20270211T010000Z
 SUMMARY:City Council Work Session (City of Portland)
@@ -839,7 +839,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/10/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:d3fdc380bb8d@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270210T230000Z
 DTEND:20270211T020000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -850,7 +850,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:a667a627a642@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270211T023000Z
 DTEND:20270211T033000Z
 SUMMARY:School Board meeting (Centennial School District)
@@ -859,7 +859,7 @@ URL:https://www.csd28j.org/boardmeetings
 END:VEVENT
 BEGIN:VEVENT
 UID:3c8641fec4c2@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270211T223000Z
 DTEND:20270212T003000Z
 SUMMARY:City Council Executive Session (City of Portland)
@@ -869,7 +869,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/11/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:5cd35a795c47@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270212T000000Z
 DTEND:20270212T020000Z
 SUMMARY:Future Vision Commission meeting (Metro (regional government))
@@ -921,7 +921,7 @@ URL:https://www.oregonmetro.gov/events/future-vision-commission-meeting-202
 END:VEVENT
 BEGIN:VEVENT
 UID:9ae5925555c3@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270212T020000Z
 DTEND:20270212T050000Z
 SUMMARY:David Douglas School Board Meeting (David Douglas School District)
@@ -931,7 +931,7 @@ URL:https://www.ddouglas.k12.or.us/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:b10b269528d8@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270217T000000Z
 DTEND:20270217T010000Z
 SUMMARY:City Council work session (City of Gresham)
@@ -940,7 +940,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:76018eb6ee9e@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council business meeting (City of Gresham)
@@ -950,7 +950,7 @@ URL:https://www.greshamoregon.gov/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:e28ec3af6c64@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:Board regular meeting (online) (Multnomah Education Service Distric
@@ -960,7 +960,7 @@ URL:https://www.multnomahesd.org/about-us/board/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:daed498cb493@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:Board work session (Portland Public Schools)
@@ -969,7 +969,7 @@ URL:https://www.pps.net/board/board-of-education/board-main-page
 END:VEVENT
 BEGIN:VEVENT
 UID:93feb0bb0c12@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270217T170000Z
 DTEND:20270217T200000Z
 SUMMARY:Metro Technical Advisory Committee meeting (Metro (regional governm
@@ -980,7 +980,7 @@ URL:https://www.oregonmetro.gov/events/metro-technical-advisory-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:0d707663cb54@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270218T020000Z
 DTEND:20270218T051500Z
 SUMMARY:City Council (City of Fairview)
@@ -989,7 +989,7 @@ URL:https://www.fairvieworegon.gov/Calendar.aspx?EID=2782
 END:VEVENT
 BEGIN:VEVENT
 UID:21b4d212b74d@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270218T020000Z
 DTEND:20270218T050000Z
 SUMMARY:City Council Meeting (City of Portland)
@@ -1000,7 +1000,7 @@ URL:https://www.portland.gov/auditor/council-clerk/events/2027/2/17/city-co
 END:VEVENT
 BEGIN:VEVENT
 UID:a5f701ea5e30@civicsor
-DTSTAMP:20261219T085421Z
+DTSTAMP:20261219T090501Z
 DTSTART:20270218T030000Z
 DTEND:20270218T040000Z
 SUMMARY:School Board business meeting (Corbett School District)
