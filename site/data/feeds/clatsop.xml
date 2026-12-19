@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T23:23:41-08:00</updated>
+  <updated>2026-12-19T00:05:13-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:82f7009c4c14:new</id>
+    <title>New meeting: BCC Work Session (2027-02-17 10:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=448"/>
+    <summary>Clatsop County · 2027-02-17 10:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:247308643288:new</id>
     <title>New meeting: Regular Meeting of the School Board (2027-02-16 18:00)</title>

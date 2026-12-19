@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T23:23:41-08:00</updated>
+  <updated>2026-12-19T00:05:13-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:18d5cccdcf39:new</id>
+    <title>New meeting: Board Work Session (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
+    <summary>Eugene School District 4J · 2027-02-17 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bc4a8e2cd40c:new</id>
+    <title>New meeting: February Board Meeting (2027-02-17 17:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/february-board-meeting/"/>
+    <summary>Lane Transit District · 2027-02-17 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:17bc1944a42f:new</id>
+    <title>New meeting: Economic Development Committee Meeting (2027-02-17 15:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1241"/>
+    <summary>City of Veneta · 2027-02-17 15:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:1815d77a0513:new</id>
     <title>New meeting: Legislative Committee Meeting (2027-01-04 12:00)</title>

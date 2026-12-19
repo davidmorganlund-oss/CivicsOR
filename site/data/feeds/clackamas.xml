@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T23:23:41-08:00</updated>
+  <updated>2026-12-19T00:05:13-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:69e2e3818453:new</id>
+    <title>New meeting: City Commission Regular Meeting (third Wednesdays) (2027-02-17 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3584/overview"/>
+    <summary>City of Oregon City · 2027-02-17 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:93feb0bb0c12:new</id>
+    <title>New meeting: Metro Technical Advisory Committee meeting (2027-02-17 09:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/metro-technical-advisory-committee-meeting-2027-02-17"/>
+    <summary>Metro (regional government) · 2027-02-17 09:00 (PT) · Event meeting format Online</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:5cd35a795c47:new</id>
     <title>New meeting: Future Vision Commission meeting (2027-02-11 16:00)</title>

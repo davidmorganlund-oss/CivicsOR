@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T23:23:41-08:00</updated>
+  <updated>2026-12-19T00:05:13-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:37ebb029459c:new</id>
+    <title>New meeting: City Council Meeting (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/123/overview"/>
+    <summary>City of Toledo · 2027-02-17 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:30416d16da57:new</id>
+    <title>New meeting: City Council Meeting (2027-02-17 13:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/1024/overview"/>
+    <summary>City of Yachats · 2027-02-17 13:00 (PT) · 441 Hwy 101 N., Civic Meeting Room 1, Yachats</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:141c6485f83e:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-02-17)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=979"/>
+    <summary>Lincoln County · 2027-02-17 (PT) · The Board of Commissioners Chambers in the Lincoln County Courthouse, 225 W Olive Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:ef385d6d61ff:new</id>
     <title>New meeting: Planning Commission Regular Meeting (2027-02-16 14:00)</title>

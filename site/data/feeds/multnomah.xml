@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T23:23:41-08:00</updated>
+  <updated>2026-12-19T00:05:13-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:0d707663cb54:new</id>
+    <title>New meeting: City Council (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.fairvieworegon.gov/Calendar.aspx?EID=2782"/>
+    <summary>City of Fairview · 2027-02-17 18:00 (PT) · Council Chambers, 1300 NE Village Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:21b4d212b74d:new</id>
+    <title>New meeting: City Council Meeting (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/17/city-council-meeting"/>
+    <summary>City of Portland · 2027-02-17 18:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:93feb0bb0c12:new</id>
+    <title>New meeting: Metro Technical Advisory Committee meeting (2027-02-17 09:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/metro-technical-advisory-committee-meeting-2027-02-17"/>
+    <summary>Metro (regional government) · 2027-02-17 09:00 (PT) · Event meeting format Online</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:9ae5925555c3:new</id>
     <title>New meeting: David Douglas School Board Meeting (2027-02-11 18:00)</title>

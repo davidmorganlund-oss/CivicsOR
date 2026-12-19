@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T23:23:41-08:00</updated>
+  <updated>2026-12-19T00:05:13-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:248b05a86fb3:new</id>
+    <title>New meeting: Board of Commissioners Meeting - Public Meeting (2027-02-17 09:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.umatillacounty.gov/"/>
+    <summary>Umatilla County · 2027-02-17 09:00 (PT) · Courthouse-1-North-Room 130</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:092e39d35c52:new</id>
     <title>New meeting: Work Session - All Comms (2027-02-15 09:00)</title>

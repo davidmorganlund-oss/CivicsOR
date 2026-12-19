@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T23:23:41-08:00</updated>
+  <updated>2026-12-19T00:05:13-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:757d7430212b:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-17 18:45)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1777"/>
+    <summary>City of Talent · 2027-02-17 18:45 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:3012792073ff:new</id>
     <title>New meeting: City Council Business Meeting (2027-02-16 18:00)</title>
