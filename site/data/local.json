@@ -97,7 +97,7 @@
     },
     {
      "name": "Gladstone SD 115",
-     "site": "http://gladstone.k12.or.us/"
+     "site": "https://gladstone.k12.or.us/"
     },
     {
      "name": "Lake Oswego SD 7J",
@@ -1668,7 +1668,7 @@
     {
      "name": "Sherman County Public/School Library",
      "kind": "library",
-     "site": "http://shermancountypsl.weebly.com/"
+     "site": "https://shermancountypsl.weebly.com/"
     }
    ],
    "emergency": {
@@ -1834,7 +1834,7 @@
     {
      "name": "Ukiah Public/School Library",
      "kind": "library",
-     "site": "http://ukiahlibrary.weebly.com/"
+     "site": "https://ukiahlibrary.weebly.com/"
     },
     {
      "name": "Umatilla County Special Library District",
@@ -2421,7 +2421,7 @@
   },
   "Cove": {
    "county": "Union",
-   "site": "http://cityofcove.org/home-page/"
+   "site": "https://cityofcove.org/home-page/"
   },
   "Creswell": {
    "county": "Lane",
@@ -2477,7 +2477,7 @@
   },
   "Eagle Point": {
    "county": "Jackson",
-   "site": "http://www.cityofeaglepoint.org/"
+   "site": "https://www.cityofeaglepoint.org/"
   },
   "Echo": {
    "county": "Umatilla",
@@ -2505,7 +2505,7 @@
   },
   "Fairview": {
    "county": "Multnomah",
-   "site": "http://www.fairvieworegon.gov/"
+   "site": "https://www.fairvieworegon.gov/"
   },
   "Falls City": {
    "county": "Polk",
@@ -2521,7 +2521,7 @@
   },
   "Fossil": {
    "county": "Wheeler",
-   "site": "http://cityoffossil.com/"
+   "site": "https://cityoffossil.com/"
   },
   "Garibaldi": {
    "county": "Tillamook",
@@ -2541,7 +2541,7 @@
   },
   "Gervais": {
    "county": "Marion",
-   "site": "http://www.gervaisoregon.org/"
+   "site": "https://www.gervaisoregon.org/"
   },
   "Gladstone": {
    "county": "Clackamas",
@@ -2791,7 +2791,7 @@
   },
   "Mill City": {
    "county": "Marion",
-   "site": "http://www.ci.mill-city.or.us/"
+   "site": "https://www.ci.mill-city.or.us/"
   },
   "Millersburg": {
    "county": "Linn",
@@ -2871,7 +2871,7 @@
   },
   "North Powder": {
    "county": "Union",
-   "site": "http://northpowderoregon.org/"
+   "site": "https://northpowderoregon.org/"
   },
   "Nyssa": {
    "county": "Malheur",
@@ -2879,7 +2879,7 @@
   },
   "Oakland": {
    "county": "Douglas",
-   "site": "http://www.oaklandoregon.org/"
+   "site": "https://www.oaklandoregon.org/"
   },
   "Oakridge": {
    "county": "Lane",
