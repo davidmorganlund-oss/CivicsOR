@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T12:25:58-08:00</updated>
+  <updated>2026-12-18T22:24:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
@@ -26,6 +26,34 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13645"/>
     <summary>Washington County · 2027-02-16 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46ccdb5c51ce:new</id>
+    <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-02-08 11:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13768"/>
+    <summary>Washington County · 2027-02-08 11:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:07ce3adef5c7:new</id>
+    <title>New meeting: Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC) (2027-02-04 13:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13781"/>
+    <summary>Washington County · 2027-02-04 13:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:59e726a33b38:new</id>
+    <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-01-11 11:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13767"/>
+    <summary>Washington County · 2027-01-11 11:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:52725769fb5b:new</id>
+    <title>New meeting: Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC) (2027-01-07 13:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13780"/>
+    <summary>Washington County · 2027-01-07 13:30 (PT) · Zoom</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:fd0607147b57:new</id>

@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T12:25:58-08:00</updated>
+  <updated>2026-12-18T22:24:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
@@ -105,11 +105,60 @@
     <summary>Washington County · 2027-02-16 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:9ae5925555c3:new</id>
+    <title>New meeting: David Douglas School Board Meeting (2027-02-11 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ddouglas.k12.or.us/events/"/>
+    <summary>David Douglas School District · 2027-02-11 18:00 (PT) · David Douglas High School - South Building, 1500 SE 130th Ave, Portland, OR 97233, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46ccdb5c51ce:new</id>
+    <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-02-08 11:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13768"/>
+    <summary>Washington County · 2027-02-08 11:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:07ce3adef5c7:new</id>
+    <title>New meeting: Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC) (2027-02-04 13:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13781"/>
+    <summary>Washington County · 2027-02-04 13:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0e6c6cac1716:new</id>
+    <title>New meeting: Special Board Meeting/Workshop (2027-01-28)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ddouglas.k12.or.us/events/"/>
+    <summary>David Douglas School District · 2027-01-28 (PT) · David Douglas School District Office, 11300 NE Halsey St, Portland, OR 97220, USA</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:60fd2e578823:new</id>
     <title>New meeting: City Council Meeting (2027-01-19 16:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://ci.irrigon.or.us/event/city-council-meeting-3/2027-01-19/"/>
     <summary>City of Irrigon · 2027-01-19 16:00 (PT) · City Hall Building, 500 NE Main Ave, Irrigon</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6c3987a4cee9:new</id>
+    <title>New meeting: David Douglas School Board Meeting (2027-01-14 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ddouglas.k12.or.us/events/"/>
+    <summary>David Douglas School District · 2027-01-14 18:00 (PT) · David Douglas High School - South Building, 1500 SE 130th Ave, Portland, OR 97233, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:579956bc43de:new</id>
+    <title>New meeting: Junta Directive Escolar (Sesión extraordinaria) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=247"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:579956bc43de:agenda</id>
+    <title>Agenda posted: Junta Directive Escolar (Sesión extraordinaria) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=247"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:d19aa3012722:new</id>
@@ -126,18 +175,18 @@
     <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:579956bc43de:new</id>
-    <title>New meeting: Junta Directive Escolar (Sesión extraordinaria) (2027-01-12 17:00)</title>
+    <id>tag:civicsor.org,2026:59e726a33b38:new</id>
+    <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-01-11 11:30)</title>
     <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=247"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13767"/>
+    <summary>Washington County · 2027-01-11 11:30 (PT) · Zoom</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:579956bc43de:agenda</id>
-    <title>Agenda posted: Junta Directive Escolar (Sesión extraordinaria) (2027-01-12 17:00)</title>
+    <id>tag:civicsor.org,2026:52725769fb5b:new</id>
+    <title>New meeting: Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC) (2027-01-07 13:30)</title>
     <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=247"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13780"/>
+    <summary>Washington County · 2027-01-07 13:30 (PT) · Zoom</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:89f59148fcc1:cancelled</id>
@@ -182,6 +231,13 @@
     <summary>City of Prineville · 2027-01-04 18:00 (PT)</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:1815d77a0513:new</id>
+    <title>New meeting: Legislative Committee Meeting (2027-01-04 12:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
+    <summary>Eugene School District 4J · 2027-01-04 12:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:71a66221cadf:agenda</id>
     <title>Agenda posted: Urban Area Planning Commission (2026-12-23 18:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
@@ -194,6 +250,13 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_12232026-149?html=true"/>
     <summary>City of La Pine · 2026-12-23 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:54e844d514d2:agenda</id>
+    <title>Agenda posted: City Council Special Meeting (2026-12-22 16:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1668/files/agenda/3857"/>
+    <summary>City of Ashland · 2026-12-22 16:30 (PT) · Council Chambers, 1175 E Main Street · On the agenda: Adoption of Findings for the Council’s approval of an appeal, reversing the Planning Commission’s denial of a request for a Water Resource…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:e663cc6fbfbb:agenda</id>
@@ -263,7 +326,7 @@
     <title>New meeting: City Council Special Meeting (2026-12-22 16:30)</title>
     <updated>2026-12-17T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1668/overview"/>
-    <summary>City of Ashland · 2026-12-22 16:30 (PT) · Council Chambers, 1175 E Main Street</summary>
+    <summary>City of Ashland · 2026-12-22 16:30 (PT) · Council Chambers, 1175 E Main Street · On the agenda: Adoption of Findings for the Council’s approval of an appeal, reversing the Planning Commission’s denial of a request for a Water Resource…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:e663cc6fbfbb:new</id>
@@ -276,7 +339,7 @@
     <id>tag:civicsor.org,2026:f54c15df6a43:agenda</id>
     <title>Agenda posted: City Council Meeting (2026-12-21 18:00)</title>
     <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3526/files/agenda/5981"/>
+    <link href="https://keizeror.portal.civicclerk.com/event/3526/files/agenda/5984"/>
     <summary>City of Keizer · 2026-12-21 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: PROCLAMATION : Human Rights Day; Adopt Revisions to the City Emergency Operations Plan; RESOLUTION - Relating to Wastewater Service Charges (2027-2028); Repeal of Resolution R2024-3520</summary>
   </entry>
   <entry>
@@ -1342,68 +1405,5 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://www.klamathfalls.city/Calendar.aspx?EID=842"/>
     <summary>City of Klamath Falls · 2027-02-01 19:00 (PT) · 500 Klamath Ave.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5ceefd60cf39:new</id>
-    <title>New meeting: City Council (2027-02-01 19:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3469/overview"/>
-    <summary>City of Wilsonville · 2027-02-01 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8a520244b799:new</id>
-    <title>New meeting: City Council meeting (Verify meetings, get virtual meeting details, and more meeting information can be found on our website at www.scappoose.gov.) (2027-02-01 19:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.scappoose.gov/Calendar.aspx?EID=391"/>
-    <summary>City of Scappoose · 2027-02-01 19:00 (PT) · City Hall, 33568 E Columbia Ave</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f60e28913428:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-01 19:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2226/overview"/>
-    <summary>City of Independence · 2027-02-01 19:00 (PT) · City Hall - Council Chambers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a83cfadd8593:new</id>
-    <title>New meeting: City Council Meeting (2027-02-01 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3470/overview"/>
-    <summary>City of Keizer · 2027-02-01 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:59785db62c54:new</id>
-    <title>New meeting: City Council Workshop (2027-02-01 11:45)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5615"/>
-    <summary>City of Grants Pass · 2027-02-01 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fcd7060b01d6:new</id>
-    <title>New meeting: Work Session - All Comms (2027-02-01 09:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.umatillacounty.gov/"/>
-    <summary>Umatilla County · 2027-02-01 09:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:66e91cdad487:new</id>
-    <title>New meeting: Junta Directive Escolar (Sesión de trabajo) (2027-01-26 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=240"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-26 18:00 (PT) · Sala de juntos, 2575 Commercial Street SE, Salem, Oregon.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:27906005e19a:new</id>
-    <title>New meeting: January Board Meeting (2027-01-20 17:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.ltd.org/event/january-board-meeting-2/"/>
-    <summary>Lane Transit District · 2027-01-20 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:129dea94af83:new</id>
-    <title>New meeting: Board of Commissioners Special Meeting (2027-01-19 15:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5571/overview"/>
-    <summary>Crook County · 2027-01-19 15:00 (PT) · 320 NE Court Street, Prineville</summary>
   </entry>
 </feed>

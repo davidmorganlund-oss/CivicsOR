@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T12:25:58-08:00</updated>
+  <updated>2026-12-18T22:24:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:71557826b283:new</id>
@@ -12,20 +12,6 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3486/overview"/>
     <summary>City of Keizer · 2027-02-16 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d19aa3012722:new</id>
-    <title>New meeting: Board Meeting (Executive Session) (2027-01-12 17:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=245"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d19aa3012722:agenda</id>
-    <title>Agenda posted: Board Meeting (Executive Session) (2027-01-12 17:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=245"/>
-    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:579956bc43de:new</id>
@@ -40,6 +26,20 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=247"/>
     <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Salón de juntas, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d19aa3012722:new</id>
+    <title>New meeting: Board Meeting (Executive Session) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=245"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d19aa3012722:agenda</id>
+    <title>Agenda posted: Board Meeting (Executive Session) (2027-01-12 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=245"/>
+    <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:0e3f30adb620:agenda</id>
@@ -87,7 +87,7 @@
     <id>tag:civicsor.org,2026:f54c15df6a43:agenda</id>
     <title>Agenda posted: City Council Meeting (2026-12-21 18:00)</title>
     <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3526/files/agenda/5981"/>
+    <link href="https://keizeror.portal.civicclerk.com/event/3526/files/agenda/5984"/>
     <summary>City of Keizer · 2026-12-21 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: PROCLAMATION : Human Rights Day; Adopt Revisions to the City Emergency Operations Plan; RESOLUTION - Relating to Wastewater Service Charges (2027-2028); Repeal of Resolution R2024-3520</summary>
   </entry>
   <entry>

@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T12:25:58-08:00</updated>
+  <updated>2026-12-18T22:24:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:9ae5925555c3:new</id>
+    <title>New meeting: David Douglas School Board Meeting (2027-02-11 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ddouglas.k12.or.us/events/"/>
+    <summary>David Douglas School District · 2027-02-11 18:00 (PT) · David Douglas High School - South Building, 1500 SE 130th Ave, Portland, OR 97233, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0e6c6cac1716:new</id>
+    <title>New meeting: Special Board Meeting/Workshop (2027-01-28)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ddouglas.k12.or.us/events/"/>
+    <summary>David Douglas School District · 2027-01-28 (PT) · David Douglas School District Office, 11300 NE Halsey St, Portland, OR 97220, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6c3987a4cee9:new</id>
+    <title>New meeting: David Douglas School Board Meeting (2027-01-14 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ddouglas.k12.or.us/events/"/>
+    <summary>David Douglas School District · 2027-01-14 18:00 (PT) · David Douglas High School - South Building, 1500 SE 130th Ave, Portland, OR 97233, USA</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a9ad13345728:new</id>
     <title>New meeting: Parks Advisory Committee (2027-01-20 19:00)</title>

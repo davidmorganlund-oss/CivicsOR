@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T12:25:58-08:00</updated>
+  <updated>2026-12-18T22:24:34-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:1815d77a0513:new</id>
+    <title>New meeting: Legislative Committee Meeting (2027-01-04 12:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
+    <summary>Eugene School District 4J · 2027-01-04 12:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:808c35f424e2:new</id>
     <title>New meeting: City Council Meeting (2027-02-01 17:30)</title>
