@@ -20,7 +20,7 @@ from framework import Site, REPORT  # noqa: E402
 site = Site()
 # The reps page also loads three state district maps and, for Portland and
 # Multnomah County addresses, the City's and County's district maps (JSONP).
-REPS_SCRIPTS = " https://services.arcgis.com https://maps.oda.oregon.gov https://www.portlandmaps.com https://www3.multco.us"
+REPS_SCRIPTS = " https://services.arcgis.com https://services5.arcgis.com https://maps.oda.oregon.gov https://www.portlandmaps.com https://www3.multco.us"
 
 
 # ---------- guides ----------
