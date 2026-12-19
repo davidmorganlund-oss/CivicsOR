@@ -12,6 +12,8 @@ import guides_or2  # noqa: E402
 import guides_or_es  # noqa: E402
 
 SITE = Path(__file__).resolve().parents[2] / "site"
+# Cities with an official website link, counted from the data so the page text never goes stale.
+CITY_COUNT = sum(1 for c in json.loads((SITE / "data" / "local.json").read_text())["cities"].values() if c.get("site"))
 # The shared page builder (head, banner, footer, guide and Engage templates,
 # search tags) lives in the Civics engine, checked out into engine/.
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "engine" / "pages"))
@@ -237,7 +239,7 @@ site.page("reps.html", body=f'''
           current="reps",
           alt="es/reps.html",
           skip=("#results", "Skip to results"),
-          foot="State legislators come from Open States, a public roster built from the Oregon Legislature's member pages, and members of Congress from a public roster. Both are refreshed nightly. County links cover all 36 counties, and city links cover the official websites of 226 cities, from the Oregon Blue Book.",
+          foot=f"State legislators come from Open States, a public roster built from the Oregon Legislature's member pages, and members of Congress from a public roster. Both are refreshed nightly. County links cover all 36 counties, and city links cover the official websites of {CITY_COUNT} cities, from the Oregon Blue Book.",
           tail=f'''
 
 <script src="local.js"></script>
@@ -492,7 +494,7 @@ site.page("es/reps.html", body=f'''
           current="reps",
           alt="../reps.html",
           skip=("#results", "Ir a los resultados"),
-          foot="Los legisladores estatales vienen de Open States, una lista pública basada en las páginas de miembros de la Legislatura de Oregon, y los miembros del Congreso de una lista pública. Ambas se actualizan cada noche. Los enlaces de condados cubren los 36 condados, y los de ciudades cubren los sitios web oficiales de 226 ciudades, según el Oregon Blue Book. Los sitios enlazados están en inglés.",
+          foot=f"Los legisladores estatales vienen de Open States, una lista pública basada en las páginas de miembros de la Legislatura de Oregon, y los miembros del Congreso de una lista pública. Ambas se actualizan cada noche. Los enlaces de condados cubren los 36 condados, y los de ciudades cubren los sitios web oficiales de {CITY_COUNT} ciudades, según el Oregon Blue Book. Los sitios enlazados están en inglés.",
           tail=f'''
 
 <script src="../local.js"></script>
