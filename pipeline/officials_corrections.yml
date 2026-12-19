@@ -208,10 +208,23 @@ Clackamas:
         source: https://docs.clackamas.us/documents/drupal/4065baba-ddab-421d-8f87-05b524e2385f
 
 Yamhill:
-  starts: 2027-01-11
-  source: https://yamhillcounty.gov/directory.aspx?EID=57
-  read: 2026-12-19
-  why: Yamhill County's staff directory lists Commissioner Kit Johnston; the Blue Book has "Kit Johntson".
-  members:
-    Kit Johntson:
-      name: Kit Johnston
+  - starts: 2027-01-11
+    source: https://yamhillcounty.gov/directory.aspx?EID=57
+    read: 2026-12-19
+    why: Yamhill County's staff directory lists Commissioner Kit Johnston; the Blue Book has "Kit Johntson".
+    members:
+      Kit Johntson:
+        name: Kit Johnston
+  - until: 2027-01-10
+    source: https://yamhillcounty.gov/DocumentCenter/View/20410
+    read: 2026-12-19
+    why: >-
+      Yamhill County's certified May 19, 2026 primary results (signed June 11,
+      2026): Jason Fields 51.19% for Commissioner Position 3, a majority, so
+      no November runoff. Kit Johnston was re-elected to Position 1.
+    incoming:
+      - name: Jason Fields
+        seat: to Position 3
+        seat_es: para la posición 3
+        takes_office: January 2027
+        source: https://yamhillcounty.gov/DocumentCenter/View/20410

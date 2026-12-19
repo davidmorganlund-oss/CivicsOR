@@ -987,7 +987,17 @@
      "term_ends": "2027"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/yamhill.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/yamhill.aspx",
+   "incoming": [
+    {
+     "name": "Jason Fields",
+     "seat": "to Position 3",
+     "seat_es": "para la posición 3",
+     "takes_office": "January 2027",
+     "source": "https://yamhillcounty.gov/DocumentCenter/View/20410"
+    }
+   ],
+   "corrected_from": "https://yamhillcounty.gov/DocumentCenter/View/20410"
   }
  }
 }

@@ -1,0 +1,22 @@
+{
+ "_note": "Mayors elected November 3, 2026, from each county's official results (read Dec 19, 2026). Shown with the current mayor until 'until', when the Blue Book and city pages should list them. Springfield had no mayor race; Prineville's result isn't confirmed from an official source yet.",
+ "until": "2027-02-01",
+ "mayors": {
+  "Lebanon": {
+   "name": "Dave Workman",
+   "source": "https://www.linncountyor.gov/media/62331"
+  },
+  "Milwaukie": {
+   "name": "Will Anderson",
+   "source": "https://docs.clackamas.us/documents/drupal/f9635d1d-d2cb-4d32-b148-3761d95ecfd5"
+  },
+  "Oregon City": {
+   "name": "Adam Marl",
+   "source": "https://docs.clackamas.us/documents/drupal/f9635d1d-d2cb-4d32-b148-3761d95ecfd5"
+  },
+  "Salem": {
+   "name": "Vanessa Nordyke",
+   "source": "https://www.co.marion.or.us/CO/elections/Results/Documents/20261103/Cumulative%20Results-12-11-2026%2005-14-02%20PM.pdf"
+  }
+ }
+}

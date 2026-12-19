@@ -81,6 +81,7 @@
       termEndsDec: function (y) { return 'Term ends December 31, ' + y; },
       incoming: function (name, d, when, seat) { return name + ' was elected ' + (seat ? seat : d ? 'for District ' + d : 'to the board') + ' and takes office in ' + when + '.'; },
       incomingSource: 'Election results',
+      mayorElect: function (name) { return name + ' won the November 2026 election for mayor.'; },
       bbCounty: 'county page', bbCity: 'city page', bbSource: 'Source: Oregon Blue Book, ',
       seatsOnBallot: 'Seats with a term ending in 2027 were on the 2026 ballot (May or November). Whoever won takes office in January 2027, and the Blue Book can take a few weeks to catch up.',
       mayorNewTerm: 'Mayors elected in November usually take office at the first council meeting in January. Check the city’s website if this looks out of date.',
@@ -149,6 +150,7 @@
       termEndsDec: function (y) { return 'Su período termina el 31 de diciembre de ' + y; },
       incoming: function (name, d, when, seat) { return name + ' fue elegido/a ' + (seat ? seat : d ? 'por el Distrito ' + d : 'para la junta') + ' y asume el cargo en ' + when.replace('January', 'enero de') + '.'; },
       incomingSource: 'Resultados electorales (en inglés)',
+      mayorElect: function (name) { return name + ' ganó la elección para la alcaldía en noviembre de 2026.'; },
       bbCounty: 'página del condado', bbCity: 'página de la ciudad', bbSource: 'Fuente: Oregon Blue Book (en inglés), ',
       seatsOnBallot: 'Los cargos cuyo período termina en 2027 estuvieron en la boleta de 2026 (mayo o noviembre). Quien ganó asume el cargo en enero de 2027, y el Blue Book puede tardar unas semanas en actualizarse.',
       mayorNewTerm: 'Los alcaldes elegidos en noviembre suelen asumir el cargo en la primera reunión del concejo en enero. Consulte el sitio web de la ciudad si esto parece desactualizado.',
@@ -201,6 +203,7 @@
   var legIncoming = null;  // data/legislature_incoming.json: members elected in November who replace someone else
   var localData = null;
   var mayors = null;
+  var mayorsIncoming = null;   // data/mayors_incoming.json: mayors-elect, from official results
   var countyOfficials = null;
 
   // Census names some cities "Mount Angel" or "Saint ..."; local.json and the
@@ -450,6 +453,15 @@
     card.appendChild(el('p', 'muted', S.em911));
   }
 
+  // A mayor-elect from the county's official results, until the date in the file.
+  function addMayorElect(card, city) {
+    var m = mayorsIncoming && mayorsIncoming.mayors && mayorsIncoming.mayors[city];
+    if (!m || !m.name || (mayorsIncoming.until && new Date() >= new Date(mayorsIncoming.until + 'T00:00:00'))) return;
+    var line = el('p', 'muted', S.mayorElect(m.name));
+    if (safeUrl(m.source)) { line.appendChild(document.createTextNode(' ')); line.appendChild(link(m.source, S.incomingSource)); }
+    card.appendChild(line);
+  }
+
   // Mayors confirmed on each city's own website (data/local.json), with a
   // link to the council members page where we found one.
   function addMayor(card, place, city) {
@@ -466,6 +478,7 @@
         c.appendChild(link(place.council, S.councilMembers));
         card.appendChild(c);
       }
+      addMayorElect(card, city);
       return true;
     }
     card.appendChild(el('h4', null, S.mayor));
@@ -480,6 +493,7 @@
       p.appendChild(link(place.council, S.councilMembers));
       card.appendChild(p);
     }
+    addMayorElect(card, city);
   }
 
   // Counties whose charter starts terms on January 1, so a term the Blue Book
@@ -649,5 +663,6 @@
   fetch(BASE + 'data/officials.json').then(function (r) { return r.json(); }).then(function (d) { officials = d; }).catch(function () {});
   fetch(BASE + 'data/mayors.json').then(function (r) { return r.json(); }).then(function (d) { mayors = d; }).catch(function () {});
   fetch(BASE + 'data/county_officials.json').then(function (r) { return r.json(); }).then(function (d) { countyOfficials = d; }).catch(function () {});
+  fetch(BASE + 'data/mayors_incoming.json').then(function (r) { return r.json(); }).then(function (d) { mayorsIncoming = d; }).catch(function () {});
   fetch(BASE + 'data/legislature_incoming.json').then(function (r) { return r.json(); }).then(function (d) { legIncoming = d; }).catch(function () {});
 })();
