@@ -462,13 +462,13 @@
    "members": [
     {
      "name": "Pat Farr",
-     "title": "Chair",
+     "title": null,
      "district": null,
      "term_ends": "2029"
     },
     {
      "name": "Ryan Ceniga",
-     "title": null,
+     "title": "Chair",
      "district": null,
      "term_ends": "2027"
     },
@@ -480,7 +480,7 @@
     },
     {
      "name": "Heather Buch",
-     "title": null,
+     "title": "Vice Chair",
      "district": null,
      "term_ends": "2027"
     },
@@ -491,7 +491,8 @@
      "term_ends": "2029"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/lane.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/lane.aspx",
+   "corrected_from": "https://www.lanecountyor.gov/news/archived_news/PR_010626_ChairViceChair"
   },
   "Lincoln": {
    "body": "Board of Commissioners",
@@ -816,12 +817,6 @@
    "body": "Board of Commissioners",
    "members": [
     {
-     "name": "Kathryn Harrington",
-     "title": "Chair",
-     "district": null,
-     "term_ends": "2027"
-    },
-    {
      "name": "Nafisa Fai",
      "title": null,
      "district": null,
@@ -841,12 +836,35 @@
     },
     {
      "name": "Jerry Willey",
-     "title": null,
+     "title": "Vice Chair",
      "district": null,
-     "term_ends": "2027"
+     "term_ends": "2027",
+     "next": "Presides as vice chair until the new chair takes office on January 3, 2027"
     }
    ],
-   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/washington.aspx"
+   "source_url": "https://sos.oregon.gov/blue-book/government/Pages/washington.aspx",
+   "incoming": [
+    {
+     "name": "Nafisa Fai",
+     "seat": "County Chair",
+     "seat_es": "presidenta del condado",
+     "takes_office": "January 2027",
+     "source": "https://www.washingtoncountyor.gov/elections/documents/november-3-2026-general-election-accumulative-summary-certified/download?inline"
+    },
+    {
+     "name": "Felicita Monteblanco",
+     "district": "2",
+     "takes_office": "January 2027",
+     "source": "https://www.washingtoncountyor.gov/elections/documents/may-19-2026-primary-election-accumulative-summary-certified/download?inline"
+    },
+    {
+     "name": "Kipperlyn Sinclair",
+     "district": "4",
+     "takes_office": "January 2027",
+     "source": "https://www.washingtoncountyor.gov/elections/documents/november-3-2026-general-election-accumulative-summary-certified/download?inline"
+    }
+   ],
+   "corrected_from": "https://www.washingtoncountyor.gov/home/news/2026/09/21/board-chair-kathryn-harrington-announces-resignation"
   },
   "Wheeler": {
    "body": "County Court",
