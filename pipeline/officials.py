@@ -81,28 +81,36 @@ def current_session(sessions: list) -> str:
 
 
 def add_capitol_phones(legislators: dict, rows: list) -> int:
-    """Fill each member's phone from the Legislature's own roster (OLIS
-    Legislators). A number is used only when the chamber, the district and
-    the last name all match, so a seat that changed hands never gets the
-    previous member's number. Returns how many numbers were filled."""
+    """Fill each member's phone, and use the member's name as the Legislature
+    writes it, from the Legislature's own roster (OLIS Legislators). A row is
+    used only when the chamber, the district and the last name all match, so
+    a seat that changed hands never gets the previous member's number or
+    name. Returns how many members were matched."""
     by_seat: dict = {}
     for r in rows:
         chamber = {"H": "house", "S": "senate"}.get((r.get("Chamber") or "").strip())
         m = re.match(r"^\s*0*(\d+)\s*$", str(r.get("DistrictNumber") or ""))
+        if not (chamber and m):
+            continue
         phone = format_phone(r.get("CapitolPhone") or "")
-        if chamber and m and phone:
-            by_seat.setdefault((chamber, m.group(1)), []).append((_surname_key(r.get("LastName")), phone))
-    filled = 0
+        official = " ".join(f"{(r.get('FirstName') or '').strip()} {(r.get('LastName') or '').strip()}".split())
+        by_seat.setdefault((chamber, m.group(1)), []).append((_surname_key(r.get("LastName")), phone, official))
+    matched = 0
     for chamber, seats in legislators.items():
         for district, people in seats.items():
             for person in people:
                 name = _surname_key(person.get("name"))
-                for last, phone in by_seat.get((chamber, district), []):
+                for last, phone, official in by_seat.get((chamber, district), []):
                     if last and name == last:
-                        person["phone"] = phone
-                        filled += 1
+                        if phone:
+                            person["phone"] = phone
+                        # "David Brock Smith", "Shelly Boshart Davis", "Daniel Nguyễn":
+                        # the Legislature's own spelling, not Open States' short form.
+                        if official:
+                            person["name"] = official
+                        matched += 1
                         break
-    return filled
+    return matched
 
 
 def parse_congress(rows: list, state: str = "OR") -> dict:
@@ -160,7 +168,7 @@ def main() -> int:
         session = current_session(sessions)
         if session:
             rows = get(f"{OLIS_API}/LegislativeSessions('{session}')/Legislators", {"$format": "json"}).json().get("value", [])
-            print(f"capitol phones: {add_capitol_phones(data['legislators'], rows)} filled from OLIS ({session})")
+            print(f"capitol roster: {add_capitol_phones(data['legislators'], rows)} members matched in OLIS ({session})")
     except Exception as exc:
         print(f"[warn] capitol phones: {type(exc).__name__}: {exc}"[:300], file=sys.stderr)
 
