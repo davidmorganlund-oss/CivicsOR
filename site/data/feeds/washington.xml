@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T22:43:34-08:00</updated>
+  <updated>2026-12-18T23:20:07-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
@@ -28,11 +28,53 @@
     <summary>Washington County · 2027-02-16 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:5cd35a795c47:new</id>
+    <title>New meeting: Future Vision Commission meeting (2027-02-11 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/future-vision-commission-meeting-2027-02-11"/>
+    <summary>Metro (regional government) · 2027-02-11 16:00 (PT) · Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Current page 2 Page 3 Page 4 Page 5 … Last page 12 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place—and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube © Oregon Metro. All rights reserved. {&quot;path&quot;:{&quot;baseUrl&quot;:&quot;\/&quot;,&quot;pathPrefix&quot;:&quot;&quot;,&quot;currentPath&quot;:&quot;node\/661&quot;,&quot;currentPathIsAdmin&quot;:false,&quot;isFront&quot;:false,&quot;currentLanguage&quot;:&quot;en&quot;,&quot;currentQuery&quot;:{&quot;page&quot;:&quot;1&quot;,&quot;type&quot;:{&quot;226&quot;:&quot;226&quot;}}},&quot;pluralDelimiter&quot;:&quot;\u0003&quot;,&quot;suppressDeprecationErrors&quot;:true,&quot;gtag&quot;:{&quot;tagId&quot;:&quot;&quot;,&quot;consentMode&quot;:false,&quot;otherIds&quot;:[],&quot;events&quot;:[],&quot;additionalConfigInfo&quot;:[]},&quot;gtm&quot;:{&quot;tagId&quot;:null,&quot;settings&quot;:{&quot;data_layer&quot;:&quot;dataLayer&quot;,&quot;include_classes&quot;:false,&quot;allowlist_classes&quot;:&quot;&quot;,&quot;blocklist_classes&quot;:&quot;&quot;,&quot;include_environment&quot;:false,&quot;environment_id&quot;:&quot;&quot;,&quot;environment_token&quot;:&quot;&quot;},&quot;tagIds&quot;:[&quot;GTM-M59SJM&quot;]},&quot;clientside_validation_jquery&quot;:{&quot;validate_all_ajax_forms&quot;:2,&quot;force_validate_on_blur&quot;:false,&quot;force_html5_validation&quot;:false,&quot;messages&quot;:{&quot;required&quot;:&quot;This field is required.&quot;,&quot;remote&quot;:&quot;Please fix this field.&quot;,&quot;email&quot;:&quot;Please enter a valid email address.&quot;,&quot;url&quot;:&quot;Please enter a valid URL.&quot;,&quot;date&quot;:&quot;Please enter a valid date.&quot;,&quot;dateISO&quot;:&quot;Please enter a valid date (ISO).&quot;,&quot;number&quot;:&quot;Please enter a valid number.&quot;,&quot;digits&quot;:&quot;Please enter only digits.&quot;,&quot;equalTo&quot;:&quot;Please enter the same value again.&quot;,&quot;maxlength&quot;:&quot;Please enter no more than {0} characters.&quot;,&quot;minlength&quot;:&quot;Please enter at least {0} characters.&quot;,&quot;rangelength&quot;:&quot;Please enter a value between {0} and {1} characters long.&quot;,&quot;range&quot;:&quot;Please enter a value between {0} and {1}.&quot;,&quot;max&quot;:&quot;Please enter a value less than or equal to {0}.&quot;,&quot;min&quot;:&quot;Please enter a value greater than or equal to {0}.&quot;,&quot;step&quot;:&quot;Please enter a multiple of {0}.&quot;}},&quot;minima&quot;:{&quot;backToTop&quot;:{&quot;pageThreshold&quot;:4,&quot;targetElementQuery&quot;:&quot;#footer&quot;},&quot;components_directory&quot;:&quot;\/libraries\/minima-components&quot;,&quot;image_path&quot;:&quot;\/\/libraries\/minima-components\/images\/&quot;},&quot;janeway&quot;:{&quot;components_directory&quot;:&quot;\/themes\/custom\/janeway\/&quot;,&quot;image_path&quot;:&quot;\/themes\/custom\/janeway\/images\/&quot;},&quot;csp&quot;:{&quot;nonce&quot;:&quot;05bsTGEyc0HjWXm7ozm_Pg&quot;},&quot;ajaxTrustedUrl&quot;:{&quot;\/events&quot;:true},&quot;ckeditor5Premium&quot;:{&quot;isMediaInstalled&quot;:true},&quot;user&quot;:{&quot;uid&quot;:0,&quot;permissionsHash&quot;:&quot;3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed3041228e2bc64dd8703&quot;}}</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d3fdc380bb8d:new</id>
+    <title>New meeting: Supportive Housing Services Regional Policy and Oversight Committee meeting (2027-02-10 15:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/supportive-housing-services-regional-policy-and-oversight-committee-meeting-2027-02-10"/>
+    <summary>Metro (regional government) · 2027-02-10 15:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a5bb090b23b3:new</id>
+    <title>New meeting: TransPort subcommittee meeting of the Transportation Policy Alternatives Committee (2027-02-10 13:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/transport-subcommittee-meeting-transportation-policy-alternatives-committee-2027-02-10"/>
+    <summary>Metro (regional government) · 2027-02-10 13:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a926db716072:new</id>
+    <title>New meeting: Transit-Oriented Development Steering Committee meeting (2027-02-09 15:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/transit-oriented-development-steering-committee-meeting-2027-02-09"/>
+    <summary>Metro (regional government) · 2027-02-09 15:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fd31ba2fd136:new</id>
+    <title>New meeting: Supportive Housing Services Regional Policy and Oversight Committee annual regional report subcommittee meeting (2027-02-08 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/supportive-housing-services-regional-policy-and-oversight-committee-annual-regional-report-1"/>
+    <summary>Metro (regional government) · 2027-02-08 14:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:46ccdb5c51ce:new</id>
     <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-02-08 11:30)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13768"/>
     <summary>Washington County · 2027-02-08 11:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b231a166dd65:new</id>
+    <title>New meeting: Transportation Policy Alternatives Committee meeting (2027-02-05 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/transportation-policy-alternatives-committee-meeting-2027-02-05"/>
+    <summary>Metro (regional government) · 2027-02-05 09:00 (PT) · Event meeting format Online</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:07ce3adef5c7:new</id>
@@ -42,11 +84,151 @@
     <summary>Washington County · 2027-02-04 13:30 (PT) · Zoom</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:437209ac241c:new</id>
+    <title>New meeting: Metropolitan Exposition Recreation Commission meeting (2027-02-03 12:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/metropolitan-exposition-recreation-commission-meeting-2027-02-03"/>
+    <summary>Metro (regional government) · 2027-02-03 12:30 (PT) · Event meeting format Online and in person Oregon Convention Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c0ec4a4d1d27:new</id>
+    <title>New meeting: Regional Waste Advisory Committee meeting (2027-01-28 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/regional-waste-advisory-committee-meeting-2027-01-28"/>
+    <summary>Metro (regional government) · 2027-01-28 14:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1ee8b9aaf099:new</id>
+    <title>New meeting: Nature in Neighborhoods community grants review committee meeting (2027-01-28 13:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/nature-neighborhoods-community-grants-review-committee-meeting-2027-01-28"/>
+    <summary>Metro (regional government) · 2027-01-28 13:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:09ef23a9b32c:new</id>
+    <title>New meeting: Metro Policy Advisory Committee meeting (2027-01-27 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/metro-policy-advisory-committee-meeting-2027-01-27"/>
+    <summary>Metro (regional government) · 2027-01-27 17:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e0c48e658b23:new</id>
+    <title>New meeting: Affordable Housing Bond Oversight Committee meeting (2027-01-25 15:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/affordable-housing-bond-oversight-committee-meeting-2027-01-25"/>
+    <summary>Metro (regional government) · 2027-01-25 15:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fece49e9cdfe:new</id>
+    <title>New meeting: Committee on Racial Equity meeting (2027-01-21 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027-01-21"/>
+    <summary>Metro (regional government) · 2027-01-21 17:30 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7db640a90094:new</id>
+    <title>New meeting: Joint Policy Advisory Committee on Transportation meeting (2027-01-21 07:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/joint-policy-advisory-committee-transportation-meeting-2027-01-21"/>
+    <summary>Metro (regional government) · 2027-01-21 07:30 (PT) · Event meeting format Online Pagination Current page 1 Page 2 Page 3 Page 4 Page 5 … Last page 12 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place—and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube © Oregon Metro. All rights reserved. {&quot;path&quot;:{&quot;baseUrl&quot;:&quot;\/&quot;,&quot;pathPrefix&quot;:&quot;&quot;,&quot;currentPath&quot;:&quot;node\/661&quot;,&quot;currentPathIsAdmin&quot;:false,&quot;isFront&quot;:false,&quot;currentLanguage&quot;:&quot;en&quot;,&quot;currentQuery&quot;:{&quot;type&quot;:{&quot;226&quot;:&quot;226&quot;}}},&quot;pluralDelimiter&quot;:&quot;\u0003&quot;,&quot;suppressDeprecationErrors&quot;:true,&quot;gtag&quot;:{&quot;tagId&quot;:&quot;&quot;,&quot;consentMode&quot;:false,&quot;otherIds&quot;:[],&quot;events&quot;:[],&quot;additionalConfigInfo&quot;:[]},&quot;gtm&quot;:{&quot;tagId&quot;:null,&quot;settings&quot;:{&quot;data_layer&quot;:&quot;dataLayer&quot;,&quot;include_classes&quot;:false,&quot;allowlist_classes&quot;:&quot;&quot;,&quot;blocklist_classes&quot;:&quot;&quot;,&quot;include_environment&quot;:false,&quot;environment_id&quot;:&quot;&quot;,&quot;environment_token&quot;:&quot;&quot;},&quot;tagIds&quot;:[&quot;GTM-M59SJM&quot;]},&quot;clientside_validation_jquery&quot;:{&quot;validate_all_ajax_forms&quot;:2,&quot;force_validate_on_blur&quot;:false,&quot;force_html5_validation&quot;:false,&quot;messages&quot;:{&quot;required&quot;:&quot;This field is required.&quot;,&quot;remote&quot;:&quot;Please fix this field.&quot;,&quot;email&quot;:&quot;Please enter a valid email address.&quot;,&quot;url&quot;:&quot;Please enter a valid URL.&quot;,&quot;date&quot;:&quot;Please enter a valid date.&quot;,&quot;dateISO&quot;:&quot;Please enter a valid date (ISO).&quot;,&quot;number&quot;:&quot;Please enter a valid number.&quot;,&quot;digits&quot;:&quot;Please enter only digits.&quot;,&quot;equalTo&quot;:&quot;Please enter the same value again.&quot;,&quot;maxlength&quot;:&quot;Please enter no more than {0} characters.&quot;,&quot;minlength&quot;:&quot;Please enter at least {0} characters.&quot;,&quot;rangelength&quot;:&quot;Please enter a value between {0} and {1} characters long.&quot;,&quot;range&quot;:&quot;Please enter a value between {0} and {1}.&quot;,&quot;max&quot;:&quot;Please enter a value less than or equal to {0}.&quot;,&quot;min&quot;:&quot;Please enter a value greater than or equal to {0}.&quot;,&quot;step&quot;:&quot;Please enter a multiple of {0}.&quot;}},&quot;minima&quot;:{&quot;backToTop&quot;:{&quot;pageThreshold&quot;:4,&quot;targetElementQuery&quot;:&quot;#footer&quot;},&quot;components_directory&quot;:&quot;\/libraries\/minima-components&quot;,&quot;image_path&quot;:&quot;\/\/libraries\/minima-components\/images\/&quot;},&quot;janeway&quot;:{&quot;components_directory&quot;:&quot;\/themes\/custom\/janeway\/&quot;,&quot;image_path&quot;:&quot;\/themes\/custom\/janeway\/images\/&quot;},&quot;csp&quot;:{&quot;nonce&quot;:&quot;4aXERgEABMawhLwU6K-62g&quot;},&quot;ajaxTrustedUrl&quot;:{&quot;\/events&quot;:true},&quot;ckeditor5Premium&quot;:{&quot;isMediaInstalled&quot;:true},&quot;user&quot;:{&quot;uid&quot;:0,&quot;permissionsHash&quot;:&quot;3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed3041228e2bc64dd8703&quot;}}</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b7cbb9daf252:new</id>
+    <title>New meeting: Oregon Zoo Bond Oversight Committee meeting (2027-01-20 15:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-meeting-2027-01-20"/>
+    <summary>Metro (regional government) · 2027-01-20 15:00 (PT) · Event meeting format Online and in person Oregon Zoo</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bc6211bdea70:new</id>
+    <title>New meeting: Metro Technical Advisory Committee meeting (2027-01-20 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/metro-technical-advisory-committee-meeting-2027-01-20"/>
+    <summary>Metro (regional government) · 2027-01-20 09:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f5f997d1a0cf:new</id>
+    <title>New meeting: Supportive Housing Services Regional Policy and Oversight Committee annual regional report subcommittee meeting (2027-01-20 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/supportive-housing-services-regional-policy-and-oversight-committee-annual-regional-report-0"/>
+    <summary>Metro (regional government) · 2027-01-20 09:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8ddb5321cda4:new</id>
+    <title>New meeting: Public Engagement Review Committee meeting (2027-01-19 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/public-engagement-review-committee-meeting-2027-01-19"/>
+    <summary>Metro (regional government) · 2027-01-19 17:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6f61aa08f23f:new</id>
+    <title>New meeting: Future Vision Commission meeting (2027-01-14 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/future-vision-commission-meeting-2027-01-14"/>
+    <summary>Metro (regional government) · 2027-01-14 16:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6f61aa08f23f:cancelled</id>
+    <title>Cancelled: Future Vision Commission meeting (2027-01-14 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/future-vision-commission-meeting-2027-01-14"/>
+    <summary>Metro (regional government) · 2027-01-14 16:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a502d8d6e249:new</id>
+    <title>New meeting: Supportive Housing Services Regional Policy and Oversight Committee meeting (2027-01-13 15:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/supportive-housing-services-regional-policy-and-oversight-committee-meeting-2027-01-13"/>
+    <summary>Metro (regional government) · 2027-01-13 15:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4124c24c4657:new</id>
+    <title>New meeting: Oregon Zoo Bond Oversight Subcommittee meeting (2027-01-13 14:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-subcommittee-meeting-2027-01-13"/>
+    <summary>Metro (regional government) · 2027-01-13 14:30 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c5ac56ab8f52:new</id>
+    <title>New meeting: TransPort subcommittee meeting of the Transportation Policy Alternatives Committee (2027-01-13 13:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/transport-subcommittee-meeting-transportation-policy-alternatives-committee-2027-01-13"/>
+    <summary>Metro (regional government) · 2027-01-13 13:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c5ac56ab8f52:cancelled</id>
+    <title>Cancelled: TransPort subcommittee meeting of the Transportation Policy Alternatives Committee (2027-01-13 13:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/transport-subcommittee-meeting-transportation-policy-alternatives-committee-2027-01-13"/>
+    <summary>Metro (regional government) · 2027-01-13 13:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46b626f1cf5c:new</id>
+    <title>New meeting: Quarterly Trails Forum (2027-01-13 10:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/quarterly-trails-forum-2027-01-13"/>
+    <summary>Metro (regional government) · 2027-01-13 10:00 (PT) · Event meeting format Online</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6707ad366eec:new</id>
+    <title>New meeting: Transit-Oriented Development Steering Committee meeting (2027-01-12 15:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/transit-oriented-development-steering-committee-meeting-2027-01-12"/>
+    <summary>Metro (regional government) · 2027-01-12 15:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:59e726a33b38:new</id>
     <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-01-11 11:30)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13767"/>
     <summary>Washington County · 2027-01-11 11:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a4e03dfe027b:new</id>
+    <title>New meeting: Transportation Policy Alternatives Committee meeting (2027-01-08 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.oregonmetro.gov/events/transportation-policy-alternatives-committee-meeting-2027-01-08"/>
+    <summary>Metro (regional government) · 2027-01-08 09:00 (PT) · Event meeting format Online</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:52725769fb5b:new</id>
