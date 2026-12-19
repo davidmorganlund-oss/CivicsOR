@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-18T22:24:34-08:00</updated>
+  <updated>2026-12-18T22:39:17-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
@@ -112,11 +112,46 @@
     <summary>David Douglas School District · 2027-02-11 18:00 (PT) · David Douglas High School - South Building, 1500 SE 130th Ave, Portland, OR 97233, USA</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:3c8641fec4c2:new</id>
+    <title>New meeting: City Council Executive Session (2027-02-11 14:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/11/city-council-executive-session-0"/>
+    <summary>City of Portland · 2027-02-11 14:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:200f3da51769:new</id>
+    <title>New meeting: City Council Work Session (2027-02-10 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/10/city-council-work-session"/>
+    <summary>City of Portland · 2027-02-10 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:85ea4fe149fe:new</id>
+    <title>New meeting: City Council Meeting (2027-02-10 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/10/city-council-meeting"/>
+    <summary>City of Portland · 2027-02-10 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b3cc3e256c99:new</id>
+    <title>New meeting: City Council Work Session (2027-02-09 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/9/city-council-work-session"/>
+    <summary>City of Portland · 2027-02-09 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:46ccdb5c51ce:new</id>
     <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-02-08 11:30)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13768"/>
     <summary>Washington County · 2027-02-08 11:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:01c7b0dd1be7:new</id>
+    <title>New meeting: City Council Meeting (2027-02-04 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/4/city-council-meeting-tentative"/>
+    <summary>City of Portland · 2027-02-04 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:07ce3adef5c7:new</id>
@@ -126,11 +161,116 @@
     <summary>Washington County · 2027-02-04 13:30 (PT) · Zoom</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:592e1a412541:new</id>
+    <title>New meeting: City Council Work Session (2027-02-04 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/4/city-council-work-session"/>
+    <summary>City of Portland · 2027-02-04 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:22c4a7ae3bb6:new</id>
+    <title>New meeting: City Council Work Session (2027-02-03 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/3/city-council-work-session"/>
+    <summary>City of Portland · 2027-02-03 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:76d7707fdb0a:new</id>
+    <title>New meeting: City Council Meeting (2027-02-03 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/3/city-council-meeting"/>
+    <summary>City of Portland · 2027-02-03 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3fdb30a7a52c:new</id>
+    <title>New meeting: City Council Work Session (2027-02-02 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/2/city-council-work-session"/>
+    <summary>City of Portland · 2027-02-02 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4bc3be458263:new</id>
+    <title>New meeting: City Council Meeting (2027-01-28 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/28/city-council-meeting-tentative"/>
+    <summary>City of Portland · 2027-01-28 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e4ff0bfed5d6:new</id>
+    <title>New meeting: Finance and Governance Committee of the Whole Meeting (2027-01-28 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/28/finance-and-governance-committee-whole-meeting"/>
+    <summary>City of Portland · 2027-01-28 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:0e6c6cac1716:new</id>
     <title>New meeting: Special Board Meeting/Workshop (2027-01-28)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.ddouglas.k12.or.us/events/"/>
     <summary>David Douglas School District · 2027-01-28 (PT) · David Douglas School District Office, 11300 NE Halsey St, Portland, OR 97220, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:60981c4bea7d:new</id>
+    <title>New meeting: City Council Work Session (2027-01-27 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/27/city-council-work-session-cancelled"/>
+    <summary>City of Portland · 2027-01-27 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:60981c4bea7d:cancelled</id>
+    <title>Cancelled: City Council Work Session (2027-01-27 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/27/city-council-work-session-cancelled"/>
+    <summary>City of Portland · 2027-01-27 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ccd7d880180a:new</id>
+    <title>New meeting: City Council Meeting (2027-01-27 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/27/city-council-meeting"/>
+    <summary>City of Portland · 2027-01-27 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e9a37563aa51:new</id>
+    <title>New meeting: City Life Committee Meeting (2027-01-26 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/26/city-life-committee-meeting"/>
+    <summary>City of Portland · 2027-01-26 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6b06ba25f0d3:new</id>
+    <title>New meeting: Public Works Committee Meeting (2027-01-26 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/26/public-works-committee-meeting"/>
+    <summary>City of Portland · 2027-01-26 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1d9bfaccb03c:new</id>
+    <title>New meeting: City Council Meeting (2027-01-21 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/21/city-council-meeting-tentative"/>
+    <summary>City of Portland · 2027-01-21 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:a98ad2038013:new</id>
+    <title>New meeting: City Council Work Session (2027-01-21 11:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/21/city-council-work-session"/>
+    <summary>City of Portland · 2027-01-21 11:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ec07ac5601ec:new</id>
+    <title>New meeting: City Council Meeting (2027-01-20 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/20/city-council-meeting"/>
+    <summary>City of Portland · 2027-01-20 18:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ba9d3bb87e68:new</id>
+    <title>New meeting: Finance and Governance Committee of the Whole Meeting (2027-01-20 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/20/finance-and-governance-committee-whole-meeting"/>
+    <summary>City of Portland · 2027-01-20 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:60fd2e578823:new</id>
@@ -140,11 +280,46 @@
     <summary>City of Irrigon · 2027-01-19 16:00 (PT) · City Hall Building, 500 NE Main Ave, Irrigon</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:e378c514fa4b:new</id>
+    <title>New meeting: Housing and Permitting Committee Meeting (2027-01-19 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/19/housing-and-permitting-committee-meeting"/>
+    <summary>City of Portland · 2027-01-19 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6950f510b0a6:new</id>
+    <title>New meeting: Community and Public Safety Committee Meeting (2027-01-19 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/19/community-and-public-safety-committee-meeting"/>
+    <summary>City of Portland · 2027-01-19 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:6c3987a4cee9:new</id>
     <title>New meeting: David Douglas School Board Meeting (2027-01-14 18:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.ddouglas.k12.or.us/events/"/>
     <summary>David Douglas School District · 2027-01-14 18:00 (PT) · David Douglas High School - South Building, 1500 SE 130th Ave, Portland, OR 97233, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:62d367a4f274:new</id>
+    <title>New meeting: City Council Executive Session (2027-01-14 14:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/14/city-council-executive-session"/>
+    <summary>City of Portland · 2027-01-14 14:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9a3dee94cbaa:new</id>
+    <title>New meeting: Finance and Governance Committee of the Whole Meeting (2027-01-14 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/14/finance-and-governance-committee-whole-meeting"/>
+    <summary>City of Portland · 2027-01-14 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:f4957471840b:new</id>
+    <title>New meeting: City Council Meeting (2027-01-13 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/13/city-council-meeting"/>
+    <summary>City of Portland · 2027-01-13 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:579956bc43de:new</id>
@@ -175,6 +350,20 @@
     <summary>Salem-Keizer Public Schools · 2027-01-12 17:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:11ed9d687d40:new</id>
+    <title>New meeting: City Life Committee Meeting (2027-01-12 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/12/city-life-committee-meeting"/>
+    <summary>City of Portland · 2027-01-12 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:202d7e9ca9fb:new</id>
+    <title>New meeting: Public Works Committee Meeting (2027-01-12 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/12/public-works-committee-meeting"/>
+    <summary>City of Portland · 2027-01-12 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:59e726a33b38:new</id>
     <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-01-11 11:30)</title>
     <updated>2026-12-18T12:00:00Z</updated>
@@ -182,11 +371,39 @@
     <summary>Washington County · 2027-01-11 11:30 (PT) · Zoom</summary>
   </entry>
   <entry>
+    <id>tag:civicsor.org,2026:e1482b614221:new</id>
+    <title>New meeting: 2027 Legislative Breakfast (2027-01-08 07:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/8/2027-legislative-breakfast"/>
+    <summary>City of Portland · 2027-01-08 07:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:03cf5628b266:new</id>
+    <title>New meeting: City Council Meeting (2027-01-07 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/7/city-council-meeting-tentative"/>
+    <summary>City of Portland · 2027-01-07 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:52725769fb5b:new</id>
     <title>New meeting: Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC) (2027-01-07 13:30)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13780"/>
     <summary>Washington County · 2027-01-07 13:30 (PT) · Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:87f3773920ac:new</id>
+    <title>New meeting: Finance and Governance Committee of the Whole Meeting (2027-01-07 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/7/finance-and-governance-committee-whole-meeting"/>
+    <summary>City of Portland · 2027-01-07 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ee3c1fb4d629:new</id>
+    <title>New meeting: City Council Meeting (2027-01-06 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/6/city-council-meeting"/>
+    <summary>City of Portland · 2027-01-06 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:89f59148fcc1:cancelled</id>
@@ -222,6 +439,27 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.cityoftalent.org/AgendaCenter/ViewFile/Agenda/_01052027-290?html=true"/>
     <summary>City of Talent · 2027-01-05 17:00 (PT) · 104 E Main St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:fe17234e5d5a:new</id>
+    <title>New meeting: Housing and Permitting Committee Meeting (2027-01-05 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/5/housing-and-permitting-committee-meeting"/>
+    <summary>City of Portland · 2027-01-05 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1ed5678c2fac:new</id>
+    <title>New meeting: Community and Public Safety Committee Meeting (2027-01-05 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/5/community-and-public-safety-committee-meeting-cancelled"/>
+    <summary>City of Portland · 2027-01-05 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1ed5678c2fac:cancelled</id>
+    <title>Cancelled: Community and Public Safety Committee Meeting (2027-01-05 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/1/5/community-and-public-safety-committee-meeting-cancelled"/>
+    <summary>City of Portland · 2027-01-05 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:8031b269aacf:agenda</id>
@@ -1167,243 +1405,5 @@
     <updated>2026-12-06T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1441/overview"/>
     <summary>City of Ashland · 2027-02-04 16:30 (PT) · 51 Winburn Way, ASHLAND</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b1ad7968ccd3:new</id>
-    <title>New meeting: Planning Commission Work Session (2027-02-04 14:00)</title>
-    <updated>2026-12-06T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/2289/overview"/>
-    <summary>City of Yachats · 2027-02-04 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3d9b3bab6df6:new</id>
-    <title>New meeting: Board of Commissioners Formal Session (2027-02-04 10:00)</title>
-    <updated>2026-12-06T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=807"/>
-    <summary>Yamhill County · 2027-02-04 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f2718561f456:new</id>
-    <title>New meeting: BCC Roundtable (2027-02-04 09:00)</title>
-    <updated>2026-12-06T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13652"/>
-    <summary>Washington County · 2027-02-04 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0315f17bc5d0:new</id>
-    <title>New meeting: City Commission Regular Meeting (first Wednesdays) (2027-02-03 19:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://oregoncityor.portal.civicclerk.com/event/3571/overview"/>
-    <summary>City of Oregon City · 2027-02-03 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7adab14a9b41:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-02-03 18:45)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1678"/>
-    <summary>City of Talent · 2027-02-03 18:45 (PT) · Community Center - Dining Room and Zoom, 104 E Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5dfe7507b267:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-03 18:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=739"/>
-    <summary>City of Madras · 2027-02-03 18:30 (PT) · City Hall, 125 SW E Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:71abcc5ede1a:new</id>
-    <title>New meeting: Planning Commission (2027-02-03 18:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13520"/>
-    <summary>Washington County · 2027-02-03 18:30 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:06fcfd3d9c9a:new</id>
-    <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5591"/>
-    <summary>City of Grants Pass · 2027-02-03 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3c49781abe28:new</id>
-    <title>New meeting: Citizenship Class (2027-02-03 18:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://cornelius-or.libcal.com/event/18052789"/>
-    <summary>Cornelius Public Library · 2027-02-03 18:00 (PT) · Walters Community Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6a52052967d5:new</id>
-    <title>New meeting: City Council Meeting (2027-02-03 18:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.cityofgearhart.com/Calendar.aspx?EID=484"/>
-    <summary>City of Gearhart · 2027-02-03 18:00 (PT) · Gearhart City Hall, 698 Pacific Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ac7500cacd8f:new</id>
-    <title>New meeting: Regular Board Meeting (2027-02-03 18:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1549"/>
-    <summary>Eugene School District 4J · 2027-02-03 18:00 (PT) · Hybrid Meeting (virtual and in-person), 200 North Monroe Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:63c7f6805f1d:new</id>
-    <title>New meeting: Citizenship Class (Mission: Citizen) (2027-02-03 17:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995f"/>
-    <summary>Washington County Cooperative Library Services · 2027-02-03 17:30 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:479a4f6dc41c:new</id>
-    <title>New meeting: Historic Preservation Advisory Commission Meeting (2027-02-03 16:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1427/overview"/>
-    <summary>City of Ashland · 2027-02-03 16:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f218db5877c8:new</id>
-    <title>New meeting: BCC Work Session (2027-02-03 10:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=343"/>
-    <summary>Clatsop County · 2027-02-03 10:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5ac2b01eb5fb:new</id>
-    <title>New meeting: Board of Commissioners Meeting (2027-02-03 10:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=927"/>
-    <summary>Lincoln County · 2027-02-03 10:00 (PT) · In the Board of Commissioners' chambers on the first floor of the Lincoln County Courthouse., Lincoln County Courthouse, 225 W Olive Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:babb5957f802:new</id>
-    <title>New meeting: Board of Commissioners Meeting - Public Meeting (2027-02-03 09:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.umatillacounty.gov/"/>
-    <summary>Umatilla County · 2027-02-03 09:00 (PT) · 214 SE 4th St, Pendleton, OR 97801, USA, Courthouse-1-North-Room 130</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5f87d688bb9a:new</id>
-    <title>New meeting: City Council Meeting (2027-02-02 19:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://boardmanor.portal.civicclerk.com/event/28/overview"/>
-    <summary>City of Boardman · 2027-02-02 19:00 (PT) · 200 City Circle Center, Boardman</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7d126d2499a9:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-02 19:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.brookings.or.us/Calendar.aspx?EID=2704"/>
-    <summary>City of Brookings · 2027-02-02 19:00 (PT) · City Hall, 898 Elk Drive</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:56fbaa4e2af2:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-02 18:30)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1226"/>
-    <summary>City of Veneta · 2027-02-02 18:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:42e5f88148a1:new</id>
-    <title>New meeting: Planning Commission Public Hearing &amp; Regular Meeting (2027-02-02 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=442"/>
-    <summary>City of Millersburg · 2027-02-02 18:00 (PT) · 4222 NE Old Salem Road</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:cdc959439a5d:new</id>
-    <title>New meeting: Planning Commission (2027-02-02 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=894"/>
-    <summary>City of Central Point · 2027-02-02 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e90501b49ff2:new</id>
-    <title>New meeting: City Council Meeting (2027-02-02 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=1733"/>
-    <summary>City of Jacksonville · 2027-02-02 18:00 (PT) · City Hall - Assembly Room, 206 N Fifth Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:154ff96e311f:new</id>
-    <title>New meeting: Together for Talent Committee Meeting (2027-02-02 17:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1321"/>
-    <summary>City of Talent · 2027-02-02 17:00 (PT) · 104 E Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3582b5c39cde:new</id>
-    <title>New meeting: Fair Board Meeting (2027-02-02 17:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=478"/>
-    <summary>Clatsop County · 2027-02-02 17:00 (PT) · Fairgrounds &amp; Expo Center</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8b23d78be93d:new</id>
-    <title>New meeting: Urban Forestry Commission Meeting (2027-02-02 17:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=937"/>
-    <summary>City of Madras · 2027-02-02 17:00 (PT) · 216 NW B Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:66d6f9a63c48:new</id>
-    <title>New meeting: Park Board Meeting (2027-02-02 16:15)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1253"/>
-    <summary>City of Veneta · 2027-02-02 16:15 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9a0c6742e042:new</id>
-    <title>New meeting: Tourism Advisory Committee (2027-02-02 16:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4686"/>
-    <summary>City of Grants Pass · 2027-02-02 16:00 (PT) · Ridge Conference Room, 101 NW A Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:242d175a5a23:new</id>
-    <title>New meeting: Board of Commissioners Special Meeting (2027-02-02 14:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5572/overview"/>
-    <summary>Crook County · 2027-02-02 14:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:79d671e5a0e2:new</id>
-    <title>New meeting: Board of County Commissioners (BCC) (2027-02-02 10:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13642"/>
-    <summary>Washington County · 2027-02-02 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a0b461574876:new</id>
-    <title>New meeting: Housing Authority Board of Directors (2027-02-02 10:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13643"/>
-    <summary>Washington County · 2027-02-02 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2411d5904962:new</id>
-    <title>New meeting: Council on KAJO (2027-02-02 09:30)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5308"/>
-    <summary>City of Grants Pass · 2027-02-02 09:30 (PT) · On the first Tuesday of each month, at 9:30 am, KAJO radio, 99.7 FM, presents an hour-long talk show with members of the City Council, who field questions and discuss important issues our community faces. Link to KAJO</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:f9822096ad46:new</id>
-    <title>New meeting: BCC Work Session (2027-02-02 09:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13641"/>
-    <summary>Washington County · 2027-02-02 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4993be67659c:new</id>
-    <title>New meeting: City Council Workshop (2027-01-19 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://boardmanor.portal.civicclerk.com/event/607/overview"/>
-    <summary>City of Boardman · 2027-01-19 18:00 (PT) · 200 City Circle Center, Boardman</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1c788a820874:new</id>
-    <title>New meeting: City Council Meeting (2027-02-01 19:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.klamathfalls.city/Calendar.aspx?EID=842"/>
-    <summary>City of Klamath Falls · 2027-02-01 19:00 (PT) · 500 Klamath Ave.</summary>
   </entry>
 </feed>
