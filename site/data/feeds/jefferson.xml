@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-19T12:16:32-08:00</updated>
+  <updated>2026-12-20T08:09:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:a4fdf14a0b0a:new</id>
+    <title>New meeting: Airport-Industrial Site Committee Meeting (2027-02-18 16:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.madras.gov/Calendar.aspx?EID=652"/>
+    <summary>City of Madras · 2027-02-18 16:00 (PT) · 2028 NW Berg Drive</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a6f05c73c0ce:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-17 18:30)</title>

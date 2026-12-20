@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-19T12:16:32-08:00</updated>
+  <updated>2026-12-20T08:09:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:9b318bf20b6d:new</id>
+    <title>New meeting: Siuslaw Public Library Board of Directors Meeting (2027-01-20 14:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.rivercal.org/event/siuslaw-public-library-board-of-directors-meeting-2-2/2027-01-20/"/>
+    <summary>Siuslaw Public Library District · 2027-01-20 14:00 (PT) · Siuslaw Public Library – Florence, 1460 9th Street, Florence, OR, 97439, United States</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:18d5cccdcf39:new</id>
     <title>New meeting: Board Work Session (2027-02-17 18:00)</title>

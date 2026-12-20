@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-19T12:16:32-08:00</updated>
+  <updated>2026-12-20T08:09:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:0ed7827cc35c:new</id>
+    <title>New meeting: Parks and Recreation Commission (2027-02-18 18:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=948"/>
+    <summary>City of Central Point · 2027-02-18 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d00d6a58ba68:new</id>
+    <title>New meeting: Public Arts Advisory Committee (2027-02-18 16:30)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1410/overview"/>
+    <summary>City of Ashland · 2027-02-18 16:30 (PT) · Siskiyou Room - 51 Winburn Way, ASHLAND</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:97d85639a137:new</id>
+    <title>New meeting: Jackson County Library District Board Meeting (2027-01-20 16:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://jcls.libcal.com/event/17461412"/>
+    <summary>Jackson County Library District · 2027-01-20 16:00 (PT) · Medford Library, Board Room</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:757d7430212b:new</id>
     <title>New meeting: City Council Regular Meeting (2027-02-17 18:45)</title>
