@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-21T12:14:57-08:00</updated>
+  <updated>2026-12-22T09:58:38-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:4d2bd84e3c10:new</id>
+    <title>New meeting: Trails Advisory Committee Meeting (2027-01-27 17:00)</title>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1669/overview"/>
+    <summary>City of Ashland · 2027-01-27 17:00 (PT) · 1195 e Main Street, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b9cf94a235f8:cancelled</id>
+    <title>Cancelled: Park Commission Study Session (2027-01-06 18:00)</title>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1608/overview"/>
+    <summary>City of Ashland · 2027-01-06 18:00 (PT) · 1175 E Main Street, Ashland</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:0ed7827cc35c:new</id>
     <title>New meeting: Parks and Recreation Commission (2027-02-18 18:00)</title>
@@ -145,13 +159,6 @@
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1246/overview"/>
     <summary>City of Ashland · 2027-02-09 19:00 (PT) · 1175 E. Main St, Ashland</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:179fe20ece53:new</id>
-    <title>New meeting: Trails Advisory Committee Meeting (2027-01-20 17:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1636/overview"/>
-    <summary>City of Ashland · 2027-01-20 17:00 (PT) · 1195 E Main Street, Ashland</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:c8fbbecf38c7:new</id>
@@ -411,12 +418,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1320"/>
     <summary>City of Talent · 2027-01-05 17:00 (PT) · 104 E Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:43f9f24a0765:new</id>
-    <title>New meeting: Council Study Session (2026-12-21 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=838"/>
-    <summary>City of Central Point · 2026-12-21 18:00 (PT)</summary>
   </entry>
 </feed>

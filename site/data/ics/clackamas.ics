@@ -3,18 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Clackamas County
 BEGIN:VEVENT
-UID:410c7c0d1956@civicsor
-DTSTAMP:20261221T201457Z
-DTSTART:20261222T030000Z
-DTEND:20261222T040000Z
-SUMMARY:CANCELLED: City Council (City of Wilsonville)
-LOCATION:City Hall\, 29799 SW Town Center Loop E\, Wilsonville
-URL:https://wilsonvilleor.portal.civicclerk.com/event/3480/overview
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:887e2bb823ba@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20261223T030000Z
 DTEND:20261223T040000Z
 SUMMARY:CANCELLED: Historic Review Board (City of Oregon City)
@@ -24,7 +14,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:22ec61907254@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20261224T010000Z
 DTEND:20261224T020000Z
 SUMMARY:Library Board meeting (Oregon City Public Library)
@@ -33,7 +23,7 @@ URL:https://www.orcity.org/726/Library-Board
 END:VEVENT
 BEGIN:VEVENT
 UID:579227619cd4@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20261224T180000Z
 DTEND:20261224T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -43,7 +33,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:cb1a9df1e217@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20261229T023000Z
 DTEND:20261229T033000Z
 SUMMARY:CANCELLED: Development Review Board B (City of Wilsonville)
@@ -53,7 +43,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:f8fef8484b57@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20261229T030000Z
 DTEND:20261229T040000Z
 SUMMARY:CANCELLED: Planning Commission Meeting (4th Monday) (City of Oregon
@@ -64,7 +54,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:86113e58aa00@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20261231T180000Z
 DTEND:20261231T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -74,7 +64,7 @@ URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
 UID:23fe64b86de7@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270105T030000Z
 DTEND:20270105T040000Z
 SUMMARY:Citizen Involvement Committee (City of Oregon City)
@@ -83,7 +73,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3656/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3cf67c211762@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270105T030000Z
 DTEND:20270105T040000Z
 SUMMARY:City Council (City of Wilsonville)
@@ -92,7 +82,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3468/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:217b30f6c7a9@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:City Council meeting (City of Lake Oswego)
 LOCATION:
@@ -100,7 +90,7 @@ URL:https://www.ci.oswego.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e23eec197b2@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
 SUMMARY:City Council work session (City of Milwaukie)
@@ -109,7 +99,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:4bfe42c65f88@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council work session (City of Happy Valley)
@@ -118,7 +108,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:792595f13a6b@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council regular session (City of Milwaukie)
@@ -127,7 +117,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:ee05e60cee18@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270106T030000Z
 DTEND:20270106T040000Z
 SUMMARY:City Council meeting (City of Happy Valley)
@@ -136,7 +126,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:b688ecf2f278@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270106T180000Z
 DTEND:20270106T190000Z
 SUMMARY:Tourism Promotion Committee (City of Wilsonville)
@@ -145,7 +135,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3564/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4d6f341f6896@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270107T030000Z
 DTEND:20270107T040000Z
 SUMMARY:City Council meeting (City of Canby)
@@ -154,7 +144,7 @@ URL:https://canbyoregon.gov/node/98
 END:VEVENT
 BEGIN:VEVENT
 UID:d7dfc5f27628@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270107T030000Z
 DTEND:20270107T040000Z
 SUMMARY:City Commission Regular Meeting (first Wednesdays) (City of Oregon 
@@ -164,7 +154,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3570/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ff1679770e24@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270107T180000Z
 DTEND:20270107T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -173,8 +163,17 @@ LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
 URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
+UID:344d718eeead@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270107T180000Z
+DTEND:20270107T210000Z
+SUMMARY:Metro Council meeting (Metro (regional government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-07
+END:VEVENT
+BEGIN:VEVENT
 UID:a4e03dfe027b@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270108T170000Z
 DTEND:20270108T200000Z
 SUMMARY:Transportation Policy Alternatives Committee meeting (Metro (region
@@ -185,7 +184,7 @@ URL:https://www.oregonmetro.gov/events/transportation-policy-alternatives-c
 END:VEVENT
 BEGIN:VEVENT
 UID:da5e64678c8a@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Development Review Board (City of Wilsonville)
@@ -194,7 +193,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3515/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:915997503d34@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270112T030000Z
 DTEND:20270112T040000Z
 SUMMARY:Planning Commission Meeting (Second Monday) (City of Oregon City)
@@ -203,7 +202,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3620/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3f2febbddea0@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270112T031500Z
 DTEND:20270112T041500Z
 SUMMARY:Youth Advisory Commission (City of Oregon City)
@@ -212,7 +211,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3657/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6707ad366eec@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270112T230000Z
 DTEND:20270113T010000Z
 SUMMARY:Transit-Oriented Development Steering Committee meeting (Metro (reg
@@ -223,7 +222,7 @@ URL:https://www.oregonmetro.gov/events/transit-oriented-development-steerin
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5c2a2754c4@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270113T011500Z
 DTEND:20270113T021500Z
 SUMMARY:City Council study session (City of Milwaukie)
@@ -232,7 +231,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:67cdfce50bfb@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Commission Work Session (City of Oregon City)
@@ -241,7 +240,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3539/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:97b52eb0d32f@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Diversity\, Equity and Inclusion (DEI) Committee (City of Wilsonvil
@@ -251,7 +250,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3543/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:46b626f1cf5c@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270113T180000Z
 DTEND:20270113T200000Z
 SUMMARY:Quarterly Trails Forum (Metro (regional government))
@@ -260,7 +259,7 @@ URL:https://www.oregonmetro.gov/events/quarterly-trails-forum-2027-01-13
 END:VEVENT
 BEGIN:VEVENT
 UID:c5ac56ab8f52@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270113T210000Z
 DTEND:20270113T223000Z
 SUMMARY:CANCELLED: TransPort subcommittee meeting of the Transportation Pol
@@ -272,7 +271,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:4124c24c4657@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270113T223000Z
 DTEND:20270113T231500Z
 SUMMARY:Oregon Zoo Bond Oversight Subcommittee meeting (Metro (regional gov
@@ -283,7 +282,7 @@ URL:https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-subcommitt
 END:VEVENT
 BEGIN:VEVENT
 UID:a502d8d6e249@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -294,7 +293,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:956226aec6fd@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Planning Commission (City of Wilsonville)
@@ -303,7 +302,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3411/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9d5310d62c78@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270114T180000Z
 DTEND:20270114T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -312,8 +311,17 @@ LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
 URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
+UID:1ec35e8f1cab@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270114T180000Z
+DTEND:20270114T210000Z
+SUMMARY:Metro Council meeting (Metro (regional government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-14
+END:VEVENT
+BEGIN:VEVENT
 UID:8ffe214e1b01@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270115T000000Z
 DTEND:20270115T010000Z
 SUMMARY:Parks and Recreation Advisory Board (City of Wilsonville)
@@ -323,7 +331,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/1780/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6f61aa08f23f@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270115T000000Z
 DTEND:20270115T020000Z
 SUMMARY:CANCELLED: Future Vision Commission meeting (Metro (regional govern
@@ -335,7 +343,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:2be7adafe5b9@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:Kitakata Sister City Advisory Board (City of Wilsonville)
@@ -345,7 +353,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3439/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d5dda7bd94fa@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:School Board meeting (North Clackamas School District)
@@ -356,7 +364,7 @@ URL:https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:143f4f523678@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:City Council meeting (City of Lake Oswego)
 LOCATION:
@@ -364,7 +372,7 @@ URL:https://www.ci.oswego.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:18b5fc5be478@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:City Council work session (City of Milwaukie)
@@ -373,7 +381,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ddb5321cda4@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270120T010000Z
 DTEND:20270120T023000Z
 SUMMARY:Public Engagement Review Committee meeting (Metro (regional governm
@@ -384,7 +392,7 @@ URL:https://www.oregonmetro.gov/events/public-engagement-review-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:39029774b79b@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council work session (City of Happy Valley)
@@ -393,7 +401,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:c985ec162ec8@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council regular session (City of Milwaukie)
@@ -402,7 +410,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:4a0f6fc1e444@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270120T030000Z
 DTEND:20270120T040000Z
 SUMMARY:City Council meeting (City of Happy Valley)
@@ -411,7 +419,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:bc6211bdea70@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270120T170000Z
 DTEND:20270120T200000Z
 SUMMARY:Metro Technical Advisory Committee meeting (Metro (regional governm
@@ -422,72 +430,13 @@ URL:https://www.oregonmetro.gov/events/metro-technical-advisory-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f997d1a0cf@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270120T170000Z
 DTEND:20270120T180000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
   annual regional report subcommittee meeting (Metro (regional government))
-LOCATION:Event meeting format Online
-URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
- -policy-and-oversight-committee-annual-regional-report-0
-END:VEVENT
-BEGIN:VEVENT
-UID:b7cbb9daf252@civicsor
-DTSTAMP:20261221T201457Z
-DTSTART:20270120T230000Z
-DTEND:20270121T010000Z
-SUMMARY:Oregon Zoo Bond Oversight Committee meeting (Metro (regional govern
- ment))
-LOCATION:Event meeting format Online and in person Oregon Zoo
-URL:https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-
- meeting-2027-01-20
-END:VEVENT
-BEGIN:VEVENT
-UID:8dae3d269524@civicsor
-DTSTAMP:20261221T201457Z
-DTSTART:20270121T010000Z
-DTEND:20270121T020000Z
-SUMMARY:Arts\, Culture\, and Heritage Commission (City of Wilsonville)
-LOCATION:City Hall\, 29799 SW Town Center Loop E\, Wilsonville
-URL:https://wilsonvilleor.portal.civicclerk.com/event/3626/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:53c997303c1c@civicsor
-DTSTAMP:20261221T201457Z
-DTSTART:20270121T020000Z
-DTEND:20270121T030000Z
-SUMMARY:Urban Renewal Commission Meeting (City of Oregon City)
-LOCATION:1234 Linn Ave\, Oregon City
-URL:https://oregoncityor.portal.civicclerk.com/event/3660/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:54e3e2e863bc@civicsor
-DTSTAMP:20261221T201457Z
-DTSTART:20270121T030000Z
-DTEND:20270121T040000Z
-SUMMARY:City Council meeting (City of Canby)
-LOCATION:
-URL:https://canbyoregon.gov/node/98
-END:VEVENT
-BEGIN:VEVENT
-UID:70630a9bc256@civicsor
-DTSTAMP:20261221T201457Z
-DTSTART:20270121T030000Z
-DTEND:20270121T040000Z
-SUMMARY:City Commission Regular Meeting (third Wednesdays) (City of Oregon 
- City)
-LOCATION:Hanlon Commission Chambers\, 1234 Linn Ave\, Oregon City
-URL:https://oregoncityor.portal.civicclerk.com/event/3583/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:7db640a90094@civicsor
-DTSTAMP:20261221T201457Z
-DTSTART:20270121T153000Z
-DTEND:20270121T173000Z
-SUMMARY:Joint Policy Advisory Committee on Transportation meeting (Metro (r
- egional government))
 LOCATION:Event meeting format Online Pagination Current page 1 Page 2 Page 
- 3 Page 4 Page 5 … Last page 12 Next Opportunities Give your input Grants
+ 3 Page 4 Page 5 … Last page 16 Next Opportunities Give your input Grants
   and funding Contracts Jobs Sign up for email updates Services Ask a garba
  ge and recycling expert Apply for a contractor's business license Buy a pa
  rks pass Buy a cemetery plot Get language assistance Get ADA assistance Me
@@ -524,16 +473,75 @@ LOCATION:Event meeting format Online Pagination Current page 1 Page 2 Page
  omponents_directory":"\\/libraries\\/minima-components"\,"image_path":"\\/
  \\/libraries\\/minima-components\\/images\\/"}\,"janeway":{"components_dir
  ectory":"\\/themes\\/custom\\/janeway\\/"\,"image_path":"\\/themes\\/custo
- m\\/janeway\\/images\\/"}\,"csp":{"nonce":"Tg60_3uANbJVLL6sdTtfQA"}\,"ajax
+ m\\/janeway\\/images\\/"}\,"csp":{"nonce":"_Qz3IrKCprxS4fkKcedYWg"}\,"ajax
  TrustedUrl":{"\\/events":true}\,"ckeditor5Premium":{"isMediaInstalled":tru
  e}\,"user":{"uid":0\,"permissionsHash":"3aebf5eeaaab6acaff9221e4fe7063fa66
  5f27edeefed3041228e2bc64dd8703"}}
+URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
+ -policy-and-oversight-committee-annual-regional-report-0
+END:VEVENT
+BEGIN:VEVENT
+UID:b7cbb9daf252@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270120T230000Z
+DTEND:20270121T010000Z
+SUMMARY:Oregon Zoo Bond Oversight Committee meeting (Metro (regional govern
+ ment))
+LOCATION:Event meeting format Online and in person Oregon Zoo
+URL:https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-
+ meeting-2027-01-20
+END:VEVENT
+BEGIN:VEVENT
+UID:8dae3d269524@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270121T010000Z
+DTEND:20270121T020000Z
+SUMMARY:Arts\, Culture\, and Heritage Commission (City of Wilsonville)
+LOCATION:City Hall\, 29799 SW Town Center Loop E\, Wilsonville
+URL:https://wilsonvilleor.portal.civicclerk.com/event/3626/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:53c997303c1c@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270121T020000Z
+DTEND:20270121T030000Z
+SUMMARY:Urban Renewal Commission Meeting (City of Oregon City)
+LOCATION:1234 Linn Ave\, Oregon City
+URL:https://oregoncityor.portal.civicclerk.com/event/3660/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:54e3e2e863bc@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270121T030000Z
+DTEND:20270121T040000Z
+SUMMARY:City Council meeting (City of Canby)
+LOCATION:
+URL:https://canbyoregon.gov/node/98
+END:VEVENT
+BEGIN:VEVENT
+UID:70630a9bc256@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270121T030000Z
+DTEND:20270121T040000Z
+SUMMARY:City Commission Regular Meeting (third Wednesdays) (City of Oregon 
+ City)
+LOCATION:Hanlon Commission Chambers\, 1234 Linn Ave\, Oregon City
+URL:https://oregoncityor.portal.civicclerk.com/event/3583/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:7db640a90094@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270121T153000Z
+DTEND:20270121T173000Z
+SUMMARY:Joint Policy Advisory Committee on Transportation meeting (Metro (r
+ egional government))
+LOCATION:Event meeting format Online
 URL:https://www.oregonmetro.gov/events/joint-policy-advisory-committee-tran
  sportation-meeting-2027-01-21
 END:VEVENT
 BEGIN:VEVENT
 UID:a9ca1dcc16d3@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270121T180000Z
 DTEND:20270121T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -542,8 +550,17 @@ LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
 URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
+UID:0297fae64778@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270121T180000Z
+DTEND:20270121T210000Z
+SUMMARY:Metro Council meeting (Metro (regional government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-21
+END:VEVENT
+BEGIN:VEVENT
 UID:fece49e9cdfe@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
 SUMMARY:Committee on Racial Equity meeting (Metro (regional government))
@@ -553,7 +570,7 @@ URL:https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:efd28e5017a0@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270122T023000Z
 DTEND:20270122T033000Z
 SUMMARY:Arts Commission (City of Oregon City)
@@ -562,7 +579,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3554/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:20bf0865d4e0@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270122T030000Z
 DTEND:20270122T040000Z
 SUMMARY:City Council (City of Wilsonville)
@@ -571,7 +588,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3481/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e0c48e658b23@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270125T230000Z
 DTEND:20270126T013000Z
 SUMMARY:Affordable Housing Bond Oversight Committee meeting (Metro (regiona
@@ -582,7 +599,7 @@ URL:https://www.oregonmetro.gov/events/affordable-housing-bond-oversight-co
 END:VEVENT
 BEGIN:VEVENT
 UID:ce0aeed6f90a@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270126T030000Z
 DTEND:20270126T040000Z
 SUMMARY:Planning Commission Meeting (4th Monday) (City of Oregon City)
@@ -591,7 +608,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3608/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6141c499546d@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270127T030000Z
 DTEND:20270127T040000Z
 SUMMARY:Historic Review Board (City of Oregon City)
@@ -600,7 +617,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3524/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:aea2155f0652@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270128T010000Z
 DTEND:20270128T020000Z
 SUMMARY:Library Board (City of Oregon City)
@@ -609,7 +626,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3659/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:09ef23a9b32c@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270128T010000Z
 DTEND:20270128T030000Z
 SUMMARY:Metro Policy Advisory Committee meeting (Metro (regional government
@@ -620,7 +637,7 @@ URL:https://www.oregonmetro.gov/events/metro-policy-advisory-committee-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:14b729021c05@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270128T010000Z
 DTEND:20270128T020000Z
 SUMMARY:Library Board meeting (Oregon City Public Library)
@@ -629,7 +646,7 @@ URL:https://www.orcity.org/726/Library-Board
 END:VEVENT
 BEGIN:VEVENT
 UID:eb1469cba982@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270128T023000Z
 DTEND:20270128T033000Z
 SUMMARY:Library Board (City of Wilsonville)
@@ -639,7 +656,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/1788/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:cb9e18a112ec@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270128T180000Z
 DTEND:20270128T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -648,8 +665,17 @@ LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
 URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
+UID:4cec2fa3d1a1@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270128T180000Z
+DTEND:20270128T210000Z
+SUMMARY:Metro Council meeting (Metro (regional government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-28
+END:VEVENT
+BEGIN:VEVENT
 UID:1ee8b9aaf099@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270128T210000Z
 DTEND:20270129T010000Z
 SUMMARY:Nature in Neighborhoods community grants review committee meeting (
@@ -660,7 +686,7 @@ URL:https://www.oregonmetro.gov/events/nature-neighborhoods-community-grant
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ec4a4d1d27@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270128T220000Z
 DTEND:20270129T000000Z
 SUMMARY:Regional Waste Advisory Committee meeting (Metro (regional governme
@@ -671,7 +697,7 @@ URL:https://www.oregonmetro.gov/events/regional-waste-advisory-committee-me
 END:VEVENT
 BEGIN:VEVENT
 UID:a73bbed93397@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:School Board meeting (North Clackamas School District)
@@ -682,7 +708,7 @@ URL:https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:5ceefd60cf39@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270202T030000Z
 DTEND:20270202T040000Z
 SUMMARY:City Council (City of Wilsonville)
@@ -691,7 +717,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3469/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8dc91efc9b22@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:City Council meeting (City of Lake Oswego)
 LOCATION:
@@ -699,7 +725,7 @@ URL:https://www.ci.oswego.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:50bba5ea87b5@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270203T000000Z
 DTEND:20270203T010000Z
 SUMMARY:City Council work session (City of Milwaukie)
@@ -708,7 +734,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8f229bb826b@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council work session (City of Happy Valley)
@@ -717,7 +743,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:e180483a4c80@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council regular session (City of Milwaukie)
@@ -726,7 +752,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:784bc53a3983@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270203T030000Z
 DTEND:20270203T040000Z
 SUMMARY:City Council meeting (City of Happy Valley)
@@ -735,7 +761,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:219d26d80c8e@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270203T183000Z
 DTEND:20270203T193000Z
 SUMMARY:Tourism Promotion Committee (City of Wilsonville)
@@ -744,7 +770,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3699/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:437209ac241c@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270203T203000Z
 DTEND:20270203T223000Z
 SUMMARY:Metropolitan Exposition Recreation Commission meeting (Metro (regio
@@ -755,7 +781,7 @@ URL:https://www.oregonmetro.gov/events/metropolitan-exposition-recreation-c
 END:VEVENT
 BEGIN:VEVENT
 UID:656165917dc2@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270204T030000Z
 DTEND:20270204T040000Z
 SUMMARY:City Council meeting (City of Canby)
@@ -764,7 +790,7 @@ URL:https://canbyoregon.gov/node/98
 END:VEVENT
 BEGIN:VEVENT
 UID:0315f17bc5d0@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270204T030000Z
 DTEND:20270204T040000Z
 SUMMARY:City Commission Regular Meeting (first Wednesdays) (City of Oregon 
@@ -774,7 +800,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3571/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c0a4d02f3441@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270204T180000Z
 DTEND:20270204T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -783,19 +809,69 @@ LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
 URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
+UID:6e1af757da34@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270204T180000Z
+DTEND:20270204T210000Z
+SUMMARY:Metro Council meeting (Metro (regional government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-02-04
+END:VEVENT
+BEGIN:VEVENT
 UID:b231a166dd65@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270205T170000Z
 DTEND:20270205T200000Z
 SUMMARY:Transportation Policy Alternatives Committee meeting (Metro (region
  al government))
-LOCATION:Event meeting format Online
+LOCATION:Event meeting format Online Pagination Previous Page 1 Current pag
+ e 2 Page 3 Page 4 Page 5 … Last page 16 Next Opportunities Give your inp
+ ut Grants and funding Contracts Jobs Sign up for email updates Services As
+ k a garbage and recycling expert Apply for a contractor's business license
+  Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assi
+ stance Metro employee hub Pay my SHS tax Leadership Metro Council Who is m
+ y councilor? Metro Auditor Committees Metro logo\, to the home page Whethe
+ r your roots in the region run generations deep or you moved to Oregon las
+ t week\, you have your own reasons for loving this place—and Metro wants
+  to keep it that way. Help shape the future of the greater Portland region
+  and discover tools\, services and places that make life better today. Con
+ tact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention
+  Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Fi
+ nd Metro on Facebook LinkedIn Instagram YouTube © Oregon Metro. All right
+ s reserved. {"path":{"baseUrl":"\\/"\,"pathPrefix":""\,"currentPath":"node
+ \\/661"\,"currentPathIsAdmin":false\,"isFront":false\,"currentLanguage":"e
+ n"\,"currentQuery":{"page":"1"\,"type":{"226":"226"}}}\,"pluralDelimiter":
+ "\\u0003"\,"suppressDeprecationErrors":true\,"gtag":{"tagId":""\,"consentM
+ ode":false\,"otherIds":[]\,"events":[]\,"additionalConfigInfo":[]}\,"gtm":
+ {"tagId":null\,"settings":{"data_layer":"dataLayer"\,"include_classes":fal
+ se\,"allowlist_classes":""\,"blocklist_classes":""\,"include_environment":
+ false\,"environment_id":""\,"environment_token":""}\,"tagIds":["GTM-M59SJM
+ "]}\,"clientside_validation_jquery":{"validate_all_ajax_forms":2\,"force_v
+ alidate_on_blur":false\,"force_html5_validation":false\,"messages":{"requi
+ red":"This field is required."\,"remote":"Please fix this field."\,"email"
+ :"Please enter a valid email address."\,"url":"Please enter a valid URL."\
+ ,"date":"Please enter a valid date."\,"dateISO":"Please enter a valid date
+  (ISO)."\,"number":"Please enter a valid number."\,"digits":"Please enter 
+ only digits."\,"equalTo":"Please enter the same value again."\,"maxlength"
+ :"Please enter no more than {0} characters."\,"minlength":"Please enter at
+  least {0} characters."\,"rangelength":"Please enter a value between {0} a
+ nd {1} characters long."\,"range":"Please enter a value between {0} and {1
+ }."\,"max":"Please enter a value less than or equal to {0}."\,"min":"Pleas
+ e enter a value greater than or equal to {0}."\,"step":"Please enter a mul
+ tiple of {0}."}}\,"minima":{"backToTop":{"pageThreshold":4\,"targetElement
+ Query":"#footer"}\,"components_directory":"\\/libraries\\/minima-component
+ s"\,"image_path":"\\/\\/libraries\\/minima-components\\/images\\/"}\,"jane
+ way":{"components_directory":"\\/themes\\/custom\\/janeway\\/"\,"image_pat
+ h":"\\/themes\\/custom\\/janeway\\/images\\/"}\,"csp":{"nonce":"boYl-ovj-d
+ qA-B8uc0V1Hg"}\,"ajaxTrustedUrl":{"\\/events":true}\,"ckeditor5Premium":{"
+ isMediaInstalled":true}\,"user":{"uid":0\,"permissionsHash":"3aebf5eeaaab6
+ acaff9221e4fe7063fa665f27edeefed3041228e2bc64dd8703"}}
 URL:https://www.oregonmetro.gov/events/transportation-policy-alternatives-c
  ommittee-meeting-2027-02-05
 END:VEVENT
 BEGIN:VEVENT
 UID:fd31ba2fd136@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270208T220000Z
 DTEND:20270208T230000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -806,7 +882,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:c63fad028b25@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270209T020000Z
 DTEND:20270209T030000Z
 SUMMARY:Development Review Board (City of Wilsonville)
@@ -815,7 +891,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3516/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c74b1956aebf@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270209T030000Z
 DTEND:20270209T040000Z
 SUMMARY:Planning Commission Meeting (Second Monday) (City of Oregon City)
@@ -824,7 +900,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3621/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a926db716072@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270209T230000Z
 DTEND:20270210T010000Z
 SUMMARY:Transit-Oriented Development Steering Committee meeting (Metro (reg
@@ -835,7 +911,7 @@ URL:https://www.oregonmetro.gov/events/transit-oriented-development-steerin
 END:VEVENT
 BEGIN:VEVENT
 UID:dde91ebab2b9@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270210T011500Z
 DTEND:20270210T021500Z
 SUMMARY:City Council study session (City of Milwaukie)
@@ -844,7 +920,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:84177a921aae@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:City Commission Work Session (City of Oregon City)
@@ -853,7 +929,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3540/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:58a80c45e363@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:Diversity\, Equity and Inclusion (DEI) Committee (City of Wilsonvil
@@ -863,7 +939,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3544/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a5bb090b23b3@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270210T210000Z
 DTEND:20270210T223000Z
 SUMMARY:TransPort subcommittee meeting of the Transportation Policy Alterna
@@ -874,7 +950,7 @@ URL:https://www.oregonmetro.gov/events/transport-subcommittee-meeting-trans
 END:VEVENT
 BEGIN:VEVENT
 UID:d3fdc380bb8d@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270210T230000Z
 DTEND:20270211T020000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -885,7 +961,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:64d0c04efa32@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270211T020000Z
 DTEND:20270211T030000Z
 SUMMARY:Planning Commission (City of Wilsonville)
@@ -894,7 +970,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3412/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a5d2804d00e5@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270211T023000Z
 DTEND:20270211T033000Z
 SUMMARY:Natural Resources Committee (City of Oregon City)
@@ -903,7 +979,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3600/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:21d0e8d01eea@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270211T180000Z
 DTEND:20270211T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -912,60 +988,27 @@ LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
 URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
+UID:8af5946bfdef@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270211T180000Z
+DTEND:20270211T210000Z
+SUMMARY:Metro Council meeting (Metro (regional government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-02-11
+END:VEVENT
+BEGIN:VEVENT
 UID:5cd35a795c47@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270212T000000Z
 DTEND:20270212T020000Z
 SUMMARY:Future Vision Commission meeting (Metro (regional government))
-LOCATION:Event meeting format Online and in person Metro Regional Center Pa
- gination Previous Page 1 Current page 2 Page 3 Page 4 Page 5 … Last page
-  12 Next Opportunities Give your input Grants and funding Contracts Jobs S
- ign up for email updates Services Ask a garbage and recycling expert Apply
-  for a contractor's business license Buy a parks pass Buy a cemetery plot 
- Get language assistance Get ADA assistance Metro employee hub Pay my SHS t
- ax Leadership Metro Council Who is my councilor? Metro Auditor Committees 
- Metro logo\, to the home page Whether your roots in the region run generat
- ions deep or you moved to Oregon last week\, you have your own reasons for
-  loving this place—and Metro wants to keep it that way. Help shape the f
- uture of the greater Portland region and discover tools\, services and pla
- ces that make life better today. Contact Metro 503-797-1700 Relay service 
- 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Cente
- r Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagra
- m YouTube © Oregon Metro. All rights reserved. {"path":{"baseUrl":"\\/"\,
- "pathPrefix":""\,"currentPath":"node\\/661"\,"currentPathIsAdmin":false\,"
- isFront":false\,"currentLanguage":"en"\,"currentQuery":{"page":"1"\,"type"
- :{"226":"226"}}}\,"pluralDelimiter":"\\u0003"\,"suppressDeprecationErrors"
- :true\,"gtag":{"tagId":""\,"consentMode":false\,"otherIds":[]\,"events":[]
- \,"additionalConfigInfo":[]}\,"gtm":{"tagId":null\,"settings":{"data_layer
- ":"dataLayer"\,"include_classes":false\,"allowlist_classes":""\,"blocklist
- _classes":""\,"include_environment":false\,"environment_id":""\,"environme
- nt_token":""}\,"tagIds":["GTM-M59SJM"]}\,"clientside_validation_jquery":{"
- validate_all_ajax_forms":2\,"force_validate_on_blur":false\,"force_html5_v
- alidation":false\,"messages":{"required":"This field is required."\,"remot
- e":"Please fix this field."\,"email":"Please enter a valid email address."
- \,"url":"Please enter a valid URL."\,"date":"Please enter a valid date."\,
- "dateISO":"Please enter a valid date (ISO)."\,"number":"Please enter a val
- id number."\,"digits":"Please enter only digits."\,"equalTo":"Please enter
-  the same value again."\,"maxlength":"Please enter no more than {0} charac
- ters."\,"minlength":"Please enter at least {0} characters."\,"rangelength"
- :"Please enter a value between {0} and {1} characters long."\,"range":"Ple
- ase enter a value between {0} and {1}."\,"max":"Please enter a value less 
- than or equal to {0}."\,"min":"Please enter a value greater than or equal 
- to {0}."\,"step":"Please enter a multiple of {0}."}}\,"minima":{"backToTop
- ":{"pageThreshold":4\,"targetElementQuery":"#footer"}\,"components_directo
- ry":"\\/libraries\\/minima-components"\,"image_path":"\\/\\/libraries\\/mi
- nima-components\\/images\\/"}\,"janeway":{"components_directory":"\\/theme
- s\\/custom\\/janeway\\/"\,"image_path":"\\/themes\\/custom\\/janeway\\/ima
- ges\\/"}\,"csp":{"nonce":"gkK7v32SiSsMZi0ib1bh6w"}\,"ajaxTrustedUrl":{"\\/
- events":true}\,"ckeditor5Premium":{"isMediaInstalled":true}\,"user":{"uid"
- :0\,"permissionsHash":"3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed304122
- 8e2bc64dd8703"}}
+LOCATION:Event meeting format Online and in person Metro Regional Center
 URL:https://www.oregonmetro.gov/events/future-vision-commission-meeting-202
  7-02-11
 END:VEVENT
 BEGIN:VEVENT
 UID:7266a2375a72@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270212T020000Z
 DTEND:20270212T030000Z
 SUMMARY:Budget Committee (City of Wilsonville)
@@ -974,7 +1017,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3560/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae287217169@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270212T020000Z
 DTEND:20270212T030000Z
 SUMMARY:School Board meeting (North Clackamas School District)
@@ -985,7 +1028,7 @@ URL:https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:0195c779b67e@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:City Council meeting (City of Lake Oswego)
 LOCATION:
@@ -993,7 +1036,7 @@ URL:https://www.ci.oswego.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:79dc9540974d@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270217T000000Z
 DTEND:20270217T010000Z
 SUMMARY:City Council work session (City of Milwaukie)
@@ -1002,7 +1045,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:dcb97d91fd7f@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council work session (City of Happy Valley)
@@ -1011,7 +1054,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:72d258d18b97@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council regular session (City of Milwaukie)
@@ -1020,7 +1063,7 @@ URL:https://www.milwaukieoregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:5173312e820f@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270217T030000Z
 DTEND:20270217T040000Z
 SUMMARY:City Council meeting (City of Happy Valley)
@@ -1029,7 +1072,7 @@ URL:https://www.happyvalleyor.gov/city-hall/city-council/
 END:VEVENT
 BEGIN:VEVENT
 UID:93feb0bb0c12@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270217T170000Z
 DTEND:20270217T200000Z
 SUMMARY:Metro Technical Advisory Committee meeting (Metro (regional governm
@@ -1040,7 +1083,7 @@ URL:https://www.oregonmetro.gov/events/metro-technical-advisory-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:fe8d35f57947@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270218T030000Z
 DTEND:20270218T040000Z
 SUMMARY:City Council meeting (City of Canby)
@@ -1049,7 +1092,7 @@ URL:https://canbyoregon.gov/node/98
 END:VEVENT
 BEGIN:VEVENT
 UID:69e2e3818453@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270218T030000Z
 DTEND:20270218T040000Z
 SUMMARY:City Commission Regular Meeting (third Wednesdays) (City of Oregon 
@@ -1059,7 +1102,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3584/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:09c9b6f1e84c@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270218T153000Z
 DTEND:20270218T173000Z
 SUMMARY:Joint Policy Advisory Committee on Transportation meeting (Metro (r
@@ -1070,7 +1113,7 @@ URL:https://www.oregonmetro.gov/events/joint-policy-advisory-committee-tran
 END:VEVENT
 BEGIN:VEVENT
 UID:c0dfc06d8229@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270218T180000Z
 DTEND:20270218T190000Z
 SUMMARY:Board of County Commissioners business meeting (Clackamas County)
@@ -1079,8 +1122,17 @@ LOCATION:BCC Hearing Room\, Room 409\, 2051 Kaen Road\, Oregon City (and on
 URL:https://www.clackamas.us/meetings/bcc/business
 END:VEVENT
 BEGIN:VEVENT
+UID:e74043dd74a2@civicsor
+DTSTAMP:20261222T175838Z
+DTSTART:20270218T180000Z
+DTEND:20270218T210000Z
+SUMMARY:Metro Council meeting (Metro (regional government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-02-18
+END:VEVENT
+BEGIN:VEVENT
 UID:6d19074ce588@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270219T013000Z
 DTEND:20270219T033000Z
 SUMMARY:Committee on Racial Equity meeting (Metro (regional government))
@@ -1090,7 +1142,7 @@ URL:https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:e8496679b688@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270219T023000Z
 DTEND:20270219T033000Z
 SUMMARY:Arts Commission (City of Oregon City)
@@ -1099,7 +1151,7 @@ URL:https://oregoncityor.portal.civicclerk.com/event/3555/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:85053145d8d6@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270219T030000Z
 DTEND:20270219T040000Z
 SUMMARY:City Council (City of Wilsonville)
@@ -1108,7 +1160,7 @@ URL:https://wilsonvilleor.portal.civicclerk.com/event/3482/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fbf66ba7ba3e@civicsor
-DTSTAMP:20261221T201457Z
+DTSTAMP:20261222T175838Z
 DTSTART:20270219T163000Z
 DTEND:20270219T203000Z
 SUMMARY:Nature in Neighborhoods capital grants review committee meeting (Me
