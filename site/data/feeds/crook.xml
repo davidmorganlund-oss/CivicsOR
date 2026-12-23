@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-22T09:58:38-08:00</updated>
+  <updated>2026-12-23T09:54:41-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:8023ec0f01f9:new</id>
@@ -38,8 +38,8 @@
     <id>tag:civicsor.org,2026:6b0f61c4c994:agenda</id>
     <title>Agenda posted: Board of Commissioners Work Session (2026-12-23 09:00)</title>
     <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/4503/files/agenda/10079"/>
-    <summary>Crook County · 2026-12-23 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Consider Approval of Order 2026–51 In the Matter of Appointments to the Crook County Fair Board; Continuation of Burn Ordinance Discussion; None scheduled</summary>
+    <link href="https://crookcoor.portal.civicclerk.com/event/4503/files/agenda/10091"/>
+    <summary>Crook County · 2026-12-23 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Continuation of Burn Ordinance Discussion; None scheduled</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:fd7750864ec2:new</id>
@@ -84,13 +84,6 @@
     <summary>City of Prineville · 2027-01-04 18:00 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:9ab414a754e2:cancelled</id>
-    <title>Cancelled: City Council Meeting (2026-12-22 18:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://www.cityofprineville.com/Calendar.aspx?EID=382"/>
-    <summary>City of Prineville · 2026-12-22 18:00 (PT)</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:242d175a5a23:new</id>
     <title>New meeting: Board of Commissioners Special Meeting (2027-02-02 14:00)</title>
     <updated>2026-12-04T12:00:00Z</updated>
@@ -131,54 +124,5 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5558/overview"/>
     <summary>Crook County · 2027-01-27 09:00 (PT) · 203 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b1f1b624cf30:new</id>
-    <title>New meeting: Board of Commissioners Regular Session Meeting (2027-01-20 09:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5556/overview"/>
-    <summary>Crook County · 2027-01-20 09:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0d88d19361dd:new</id>
-    <title>New meeting: Board of Commissioners Work Session (2027-01-13 09:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5557/overview"/>
-    <summary>Crook County · 2027-01-13 09:00 (PT) · 203 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:93c9fc9bac23:new</id>
-    <title>New meeting: Board of Commissioners Regular Session Meeting (2027-01-06 09:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5555/overview"/>
-    <summary>Crook County · 2027-01-06 09:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fe6c3a6c7f0d:new</id>
-    <title>New meeting: Planning Commission Regular Meeting (2026-12-23 16:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5517/overview"/>
-    <summary>Crook County · 2026-12-23 16:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fe6c3a6c7f0d:cancelled</id>
-    <title>Cancelled: Planning Commission Regular Meeting (2026-12-23 16:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5517/overview"/>
-    <summary>Crook County · 2026-12-23 16:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:6b0f61c4c994:new</id>
-    <title>New meeting: Board of Commissioners Work Session (2026-12-23 09:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/4503/overview"/>
-    <summary>Crook County · 2026-12-23 09:00 (PT) · 203 NE Court Street, Prineville · On the agenda: Consider Approval of Order 2026–51 In the Matter of Appointments to the Crook County Fair Board; Continuation of Burn Ordinance Discussion; None scheduled</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9ab414a754e2:new</id>
-    <title>New meeting: City Council Meeting (2026-12-22 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.cityofprineville.com/Calendar.aspx?EID=382"/>
-    <summary>City of Prineville · 2026-12-22 18:00 (PT)</summary>
   </entry>
 </feed>

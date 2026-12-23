@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-22T09:58:38-08:00</updated>
+  <updated>2026-12-23T09:54:41-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:be81f7e939ea:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2027-01-04 19:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2225/files/agenda/11827"/>
+    <summary>City of Independence · 2027-01-04 19:00 (PT) · City Hall - Council Chambers · On the agenda: Election of Chair and Vice Chair; Public Hearing: Building Height Requirements; Discussion: Home Occupation Standards</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a9e7c4342782:new</id>
     <title>New meeting: Parks Board Meeting (2027-02-18 18:00)</title>
@@ -70,13 +77,6 @@
     <summary>Polk County · 2026-12-29 09:00 (PT) · Main Conference Room, 850 Main St</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:c2f39c177ad1:new</id>
-    <title>New meeting: Tuesday Work Sessions (2026-12-22 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=486"/>
-    <summary>Polk County · 2026-12-22 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:454154901a5e:new</id>
     <title>New meeting: Museum Advisory Board Meeting (2027-02-10 17:30)</title>
     <updated>2026-12-12T12:00:00Z</updated>
@@ -112,13 +112,6 @@
     <summary>City of Independence · 2027-02-01 19:00 (PT) · City Hall - Council Chambers</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:7b68deecb73f:cancelled</id>
-    <title>Cancelled: City Council Work Session (2026-12-22 18:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2238/overview"/>
-    <summary>City of Independence · 2026-12-22 18:30 (PT) · City Hall - Council Chambers</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:e31539e4a6c6:new</id>
     <title>New meeting: City Council Work Session (2027-01-26 18:30)</title>
     <updated>2026-11-27T12:00:00Z</updated>
@@ -131,54 +124,5 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://independenceor.portal.civicclerk.com/event/2263/overview"/>
     <summary>City of Independence · 2027-01-25 17:00 (PT) · Independence Public Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e9993503f7f2:new</id>
-    <title>New meeting: Parks Board Meeting (2027-01-21 18:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2290/overview"/>
-    <summary>City of Independence · 2027-01-21 18:00 (PT) · Event Center-Heritage Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1afd36ea578a:new</id>
-    <title>New meeting: Museum Advisory Board Meeting (2027-01-13 17:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2277/overview"/>
-    <summary>City of Independence · 2027-01-13 17:30 (PT) · Museum Meeting Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b2b1b1946ab6:new</id>
-    <title>New meeting: City Council Meeting (2027-01-12 18:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/3303/overview"/>
-    <summary>City of Independence · 2027-01-12 18:30 (PT) · City Hall - Council Chambers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:23226634db26:new</id>
-    <title>New meeting: Historic Preservation Commission Meeting (2027-01-11 17:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2251/overview"/>
-    <summary>City of Independence · 2027-01-11 17:30 (PT) · City Hall - Council Chambers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:be81f7e939ea:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-01-04 19:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2225/overview"/>
-    <summary>City of Independence · 2027-01-04 19:00 (PT) · City Hall - Council Chambers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:16235f529d2e:new</id>
-    <title>New meeting: Library Board Meeting (2026-12-28 17:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2303/overview"/>
-    <summary>City of Independence · 2026-12-28 17:00 (PT) · Independence Public Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7b68deecb73f:new</id>
-    <title>New meeting: City Council Work Session (2026-12-22 18:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://independenceor.portal.civicclerk.com/event/2238/overview"/>
-    <summary>City of Independence · 2026-12-22 18:30 (PT) · City Hall - Council Chambers</summary>
   </entry>
 </feed>

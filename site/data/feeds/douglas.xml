@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-22T09:58:38-08:00</updated>
+  <updated>2026-12-23T09:54:41-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:4f8652d0b50d:new</id>
@@ -12,12 +12,5 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.riddleschooldistrict.com/"/>
     <summary>Riddle School District 70 · 2027-02-17 19:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4ae40aef28b7:new</id>
-    <title>New meeting: School Board Meeting (2027-01-20 19:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.riddleschooldistrict.com/"/>
-    <summary>Riddle School District 70 · 2027-01-20 19:00 (PT)</summary>
   </entry>
 </feed>

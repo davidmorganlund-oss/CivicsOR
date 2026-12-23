@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-22T09:58:38-08:00</updated>
+  <updated>2026-12-23T09:54:41-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3006762aafa8:new</id>
+    <title>New meeting: Planning Commission meeting (2027-02-08 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.ci.carlton.or.us/"/>
+    <summary>City of Carlton · 2027-02-08 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:575fd3d1260c:new</id>
+    <title>New meeting: City Council meeting (2027-02-02 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.ci.carlton.or.us/"/>
+    <summary>City of Carlton · 2027-02-02 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9e9feaa7fcb3:new</id>
+    <title>New meeting: Planning Commission meeting (2027-01-11 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.ci.carlton.or.us/"/>
+    <summary>City of Carlton · 2027-01-11 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:ff81d370dfc2:new</id>
+    <title>New meeting: City Council meeting (2027-01-05 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.ci.carlton.or.us/"/>
+    <summary>City of Carlton · 2027-01-05 18:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:88c05bbc95bb:new</id>
     <title>New meeting: Board of Commissioners Formal Session (2027-02-18 10:00)</title>
@@ -54,54 +82,5 @@
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc93bihmeglb881ofdqen5g%40group.calendar.google.com"/>
     <summary>McMinnville School District · 2027-01-11 18:30 (PT) · 800 NE Lafayette Avenue, McMinnville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:69205ca26f93:new</id>
-    <title>New meeting: Board of Commissioners Formal Session (2027-01-21 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=805"/>
-    <summary>Yamhill County · 2027-01-21 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:65f5d40d1680:new</id>
-    <title>New meeting: Board of Commissioners Formal Session (2027-01-14 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=804"/>
-    <summary>Yamhill County · 2027-01-14 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:1d2b205543b0:new</id>
-    <title>New meeting: Board of Commissioners Formal Session (2027-01-07 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=803"/>
-    <summary>Yamhill County · 2027-01-07 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ed11436647eb:new</id>
-    <title>New meeting: Board of Commissioners Formal Session (2026-12-31 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=802"/>
-    <summary>Yamhill County · 2026-12-31 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ed11436647eb:cancelled</id>
-    <title>Cancelled: Board of Commissioners Formal Session (2026-12-31 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=802"/>
-    <summary>Yamhill County · 2026-12-31 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:941a520c1337:new</id>
-    <title>New meeting: Board of Commissioners Formal Session (2026-12-24 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=801"/>
-    <summary>Yamhill County · 2026-12-24 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:941a520c1337:cancelled</id>
-    <title>Cancelled: Board of Commissioners Formal Session (2026-12-24 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=801"/>
-    <summary>Yamhill County · 2026-12-24 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
   </entry>
 </feed>
