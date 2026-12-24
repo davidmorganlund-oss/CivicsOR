@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-23T09:54:41-08:00</updated>
+  <updated>2026-12-24T09:43:54-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:583b62cd951f:new</id>
+    <title>New meeting: City Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1220"/>
+    <summary>City of Seaside · 2027-02-22 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9a77d34149ea:new</id>
+    <title>New meeting: City Council Work Session (2027-02-22 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1162"/>
+    <summary>City of Seaside · 2027-02-22 17:00 (PT) · 989 Broadway St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:82f7009c4c14:new</id>
     <title>New meeting: BCC Work Session (2027-02-17 10:30)</title>

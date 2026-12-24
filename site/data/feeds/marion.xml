@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-23T09:54:41-08:00</updated>
+  <updated>2026-12-24T09:43:54-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:97e9bc79706b:new</id>
+    <title>New meeting: Woodburn City Council Meeting (2027-02-22)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.woodburn-or.gov/Calendar.aspx?EID=1783"/>
+    <summary>City of Woodburn · 2027-02-22 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d55065ced6c1:cancelled</id>
+    <title>Cancelled: Volunteer Coordinating Committee Meeting ~ CANCELLED (2027-01-14 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3555/overview"/>
+    <summary>City of Keizer · 2027-01-14 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:124f16daf2d8:new</id>
     <title>New meeting: Multi-Modal Safety Committee Meeting (2027-02-18 18:00)</title>

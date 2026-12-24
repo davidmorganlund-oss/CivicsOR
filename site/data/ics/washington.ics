@@ -4,7 +4,7 @@ PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Washington County
 BEGIN:VEVENT
 UID:cf165ca68d9e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20261224T170000Z
 DTEND:20261224T180000Z
 SUMMARY:Housing Advisory Committee (HAC) (Washington County)
@@ -13,8 +13,19 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
  g=Cal&Id=13354
 END:VEVENT
 BEGIN:VEVENT
+UID:3a235297c9a7@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20261224T180000Z
+DTEND:20261224T190000Z
+SUMMARY:CANCELLED: Council meeting (Metro (regional government))
+LOCATION:
+URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3787&GID=641&
+ G=7309CF62-5730-456F-B280-2DEB3B0BE132
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:2e56517d98c2@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20261229T010000Z
 DTEND:20261229T020000Z
 SUMMARY:City Council work session (City of Tualatin)
@@ -23,7 +34,7 @@ URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:8569172e6cc5@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20261229T030000Z
 DTEND:20261229T040000Z
 SUMMARY:City Council meeting (City of Forest Grove)
@@ -32,7 +43,7 @@ URL:https://forestgrove-or.gov/365
 END:VEVENT
 BEGIN:VEVENT
 UID:271a3eefaf50@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20261229T030000Z
 DTEND:20261229T040000Z
 SUMMARY:City Council meeting (City of Tualatin)
@@ -40,8 +51,30 @@ LOCATION:Tualatin City Services Building\, 10699 SW Herman Rd.
 URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:14292e6196f4@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20261229T180000Z
+DTEND:20261229T190000Z
+SUMMARY:CANCELLED: Council work session (Metro (regional government))
+LOCATION:
+URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3775&GID=641&
+ G=7309CF62-5730-456F-B280-2DEB3B0BE132
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:9ea0cda0cc6b@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:CANCELLED: Council meeting (Metro (regional government))
+LOCATION:
+URL:https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3776&GID=641&
+ G=7309CF62-5730-456F-B280-2DEB3B0BE132
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:8efb76f880b5@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:BCC Work Session (Washington County)
@@ -51,7 +84,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:0e3a79e09621@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:Board of County Commissioners (BCC) (Washington County)
@@ -60,18 +93,8 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
  g=Cal&Id=13605
 END:VEVENT
 BEGIN:VEVENT
-UID:f2706ab50b0e@civicsor
-DTSTAMP:20261223T175441Z
-DTSTART:20270105T180000Z
-DTEND:20270105T190000Z
-SUMMARY:Housing Authority Board of Directors (Washington County)
-LOCATION:Charles D. Cameron Public Services Building\, Auditorium
-URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
- g=Cal&Id=13649
-END:VEVENT
-BEGIN:VEVENT
 UID:5b302d9cd0a8@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council meeting (City of Hillsboro)
@@ -80,7 +103,7 @@ URL:https://www.hillsboro-oregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:cf210ab85ef3@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270106T023000Z
 DTEND:20270106T033000Z
 SUMMARY:City Council meeting (City of Tigard)
@@ -89,7 +112,7 @@ URL:https://www.tigard-or.gov/your-government/council/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:2a35b4b5a30d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270106T030000Z
 DTEND:20270106T040000Z
 SUMMARY:City Council meeting (City of Sherwood)
@@ -98,7 +121,7 @@ URL:https://www.sherwoodoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:83715da62972@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270106T234500Z
 DTEND:20270107T004500Z
 SUMMARY:Urban Road Maintenance District Advisory Committee (URMDAC) (Washin
@@ -110,7 +133,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:e5188c8cceaa@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270107T003000Z
 DTEND:20270107T013000Z
 SUMMARY:Fair Board (Washington County)
@@ -120,7 +143,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:91b727cdccac@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270107T020000Z
 DTEND:20270107T040000Z
 SUMMARY:Citizenship Class (Cornelius Public Library)
@@ -129,7 +152,7 @@ URL:https://cornelius-or.libcal.com/event/18052785
 END:VEVENT
 BEGIN:VEVENT
 UID:ec1278816f90@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270107T020000Z
 DTEND:20270107T040000Z
 SUMMARY:Citizenship Class | Clase de Ciudadanía (Washington County Coopera
@@ -138,8 +161,18 @@ LOCATION:Cornelius Public Library\, 1370 N Adair St\, Cornelius
 URL:https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674d5
 END:VEVENT
 BEGIN:VEVENT
+UID:a98b461021d9@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270107T020000Z
+DTEND:20270107T030000Z
+SUMMARY:Mission Citizen: Citizenship Classes (Washington County Cooperative
+  Library Services)
+LOCATION:Tualatin Public Library\, 18878 SW Martinazzi Ave\, Tualatin
+URL:https://wccls.bibliocommons.com/events/6b2c6de43c44772f5f5871a7
+END:VEVENT
+BEGIN:VEVENT
 UID:85ffabfce00f@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270107T023000Z
 DTEND:20270107T033000Z
 SUMMARY:CANCELLED: Planning Commission (Washington County)
@@ -150,7 +183,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:7c564664d47e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270107T170000Z
 DTEND:20270107T180000Z
 SUMMARY:BCC Roundtable (Washington County)
@@ -160,7 +193,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:344d718eeead@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270107T180000Z
 DTEND:20270107T210000Z
 SUMMARY:Metro Council meeting (Metro (regional government))
@@ -169,7 +202,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-07
 END:VEVENT
 BEGIN:VEVENT
 UID:52725769fb5b@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270107T213000Z
 DTEND:20270107T223000Z
 SUMMARY:Washington County Coordinating Committee - Transportation Advisory 
@@ -180,7 +213,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:a4e03dfe027b@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270108T170000Z
 DTEND:20270108T200000Z
 SUMMARY:Transportation Policy Alternatives Committee meeting (Metro (region
@@ -191,7 +224,7 @@ URL:https://www.oregonmetro.gov/events/transportation-policy-alternatives-c
 END:VEVENT
 BEGIN:VEVENT
 UID:682414a5dd90@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
 SUMMARY:Citizenship Class (SOAR) (Washington County Cooperative Library Ser
@@ -201,7 +234,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f82
 END:VEVENT
 BEGIN:VEVENT
 UID:59e726a33b38@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270111T193000Z
 DTEND:20270111T203000Z
 SUMMARY:Washington County Coordinating Committee (WCCC) (Washington County)
@@ -211,7 +244,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:00d794ba4e44@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T010000Z
 DTEND:20270112T020000Z
 SUMMARY:City Council work session (City of Tualatin)
@@ -220,7 +253,7 @@ URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:892b12c25304@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Regular Board meeting (Tigard-Tualatin School District)
@@ -229,7 +262,7 @@ URL:https://www.ttsdschools.org/about-us/school-board/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:4f39ced23c27@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T030000Z
 DTEND:20270112T040000Z
 SUMMARY:City Council meeting (City of Forest Grove)
@@ -238,7 +271,7 @@ URL:https://forestgrove-or.gov/365
 END:VEVENT
 BEGIN:VEVENT
 UID:5676442cd7ab@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T030000Z
 DTEND:20270112T040000Z
 SUMMARY:City Council meeting (City of Tualatin)
@@ -247,7 +280,7 @@ URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:641179c99eb2@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T170000Z
 DTEND:20270112T180000Z
 SUMMARY:Clean Water Services (CWS) Board of Directors (Washington County)
@@ -257,7 +290,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:985a1f3b26a3@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T180000Z
 DTEND:20270112T210000Z
 SUMMARY:Metro Council work session (Metro (regional government))
@@ -267,7 +300,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-work-session-2027-01-1
 END:VEVENT
 BEGIN:VEVENT
 UID:04ade0804de9@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T180000Z
 DTEND:20270112T190000Z
 SUMMARY:Clean Water Services (CWS) Board of Directors Work Session (Washing
@@ -278,7 +311,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:0ef02300325a@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T190000Z
 DTEND:20270112T200000Z
 SUMMARY:BCC Work Session (Washington County)
@@ -288,7 +321,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:6707ad366eec@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270112T230000Z
 DTEND:20270113T010000Z
 SUMMARY:Transit-Oriented Development Steering Committee meeting (Metro (reg
@@ -299,7 +332,7 @@ URL:https://www.oregonmetro.gov/events/transit-oriented-development-steerin
 END:VEVENT
 BEGIN:VEVENT
 UID:5ee2a9e21768@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T011500Z
 DTEND:20270113T021500Z
 SUMMARY:Board work session (Hillsboro School District)
@@ -309,7 +342,7 @@ URL:https://www.hsd.k12.or.us/about-us/board-of-directors/meeting-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:6afaecd61263@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T013000Z
 DTEND:20270113T023000Z
 SUMMARY:Public Health Advisory Council (Washington County)
@@ -319,7 +352,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:fecbd0f8ac5e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:One Book\, One Beaverton: Simon Benson: Lumber King & Portland Civi
@@ -329,7 +362,7 @@ URL:https://wccls.bibliocommons.com/events/6b060ba08d474500d09816b6
 END:VEVENT
 BEGIN:VEVENT
 UID:6cbea4ec54ed@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T023000Z
 DTEND:20270113T033000Z
 SUMMARY:City Council meeting (City of Tigard)
@@ -338,7 +371,7 @@ URL:https://www.tigard-or.gov/your-government/council/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:a6da23a7fb39@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:School Board business meeting (Beaverton School District)
@@ -348,7 +381,7 @@ URL:https://www.beaverton.k12.or.us/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:46b626f1cf5c@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T180000Z
 DTEND:20270113T200000Z
 SUMMARY:Quarterly Trails Forum (Metro (regional government))
@@ -357,7 +390,7 @@ URL:https://www.oregonmetro.gov/events/quarterly-trails-forum-2027-01-13
 END:VEVENT
 BEGIN:VEVENT
 UID:c5ac56ab8f52@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T210000Z
 DTEND:20270113T223000Z
 SUMMARY:CANCELLED: TransPort subcommittee meeting of the Transportation Pol
@@ -369,7 +402,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:4124c24c4657@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T223000Z
 DTEND:20270113T231500Z
 SUMMARY:Oregon Zoo Bond Oversight Subcommittee meeting (Metro (regional gov
@@ -380,7 +413,7 @@ URL:https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-subcommitt
 END:VEVENT
 BEGIN:VEVENT
 UID:a502d8d6e249@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270113T230000Z
 DTEND:20270114T020000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -391,7 +424,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:254317fe56f6@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270114T013000Z
 DTEND:20270114T023000Z
 SUMMARY:Citizenship Class (Mission: Citizen) (Washington County Cooperative
@@ -401,7 +434,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995c
 END:VEVENT
 BEGIN:VEVENT
 UID:f96765190443@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Library Advisory Board meeting (Beaverton City Library Advisory Boa
@@ -412,7 +445,7 @@ URL:https://beavertonlibrary.org/104/Library-Advisory-Board
 END:VEVENT
 BEGIN:VEVENT
 UID:59417d3e892b@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Citizenship Class (Cornelius Public Library)
@@ -421,7 +454,7 @@ URL:https://cornelius-or.libcal.com/event/18052786
 END:VEVENT
 BEGIN:VEVENT
 UID:95b497a8eeae@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Citizenship Class | Clase de Ciudadanía (Washington County Coopera
@@ -430,8 +463,18 @@ LOCATION:Cornelius Public Library\, 1370 N Adair St\, Cornelius
 URL:https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674d6
 END:VEVENT
 BEGIN:VEVENT
+UID:35edc5d03b84@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270114T020000Z
+DTEND:20270114T030000Z
+SUMMARY:Mission Citizen: Citizenship Classes (Washington County Cooperative
+  Library Services)
+LOCATION:Tualatin Public Library\, 18878 SW Martinazzi Ave\, Tualatin
+URL:https://wccls.bibliocommons.com/events/6b2c6de43c44772f5f5871a8
+END:VEVENT
+BEGIN:VEVENT
 UID:1ec35e8f1cab@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270114T180000Z
 DTEND:20270114T210000Z
 SUMMARY:Metro Council meeting (Metro (regional government))
@@ -440,7 +483,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-14
 END:VEVENT
 BEGIN:VEVENT
 UID:6f61aa08f23f@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270115T000000Z
 DTEND:20270115T020000Z
 SUMMARY:CANCELLED: Future Vision Commission meeting (Metro (regional govern
@@ -452,7 +495,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:8a3c5a2e8d5d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270115T013000Z
 DTEND:20270115T033000Z
 SUMMARY:Citizenship Class (Washington County Cooperative Library Services)
@@ -462,7 +505,7 @@ URL:https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a8c
 END:VEVENT
 BEGIN:VEVENT
 UID:5f69fb4a1165@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270116T190000Z
 DTEND:20270116T210000Z
 SUMMARY:Citizenship Class (SOAR) (Washington County Cooperative Library Ser
@@ -472,7 +515,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f83
 END:VEVENT
 BEGIN:VEVENT
 UID:5b51d0016c79@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270119T170000Z
 DTEND:20270119T180000Z
 SUMMARY:BCC Work Session (Washington County)
@@ -482,7 +525,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:f2bdadd69406@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270119T180000Z
 DTEND:20270119T210000Z
 SUMMARY:Metro Council work session (Metro (regional government))
@@ -492,7 +535,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-work-session-2027-01-1
 END:VEVENT
 BEGIN:VEVENT
 UID:0f8d4277e8e4@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270119T180000Z
 DTEND:20270119T190000Z
 SUMMARY:Board of County Commissioners (BCC) (Washington County)
@@ -502,7 +545,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:8ddb5321cda4@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T010000Z
 DTEND:20270120T023000Z
 SUMMARY:Public Engagement Review Committee meeting (Metro (regional governm
@@ -545,7 +588,7 @@ LOCATION:Event meeting format Online Pagination Current page 1 Page 2 Page
  omponents_directory":"\\/libraries\\/minima-components"\,"image_path":"\\/
  \\/libraries\\/minima-components\\/images\\/"}\,"janeway":{"components_dir
  ectory":"\\/themes\\/custom\\/janeway\\/"\,"image_path":"\\/themes\\/custo
- m\\/janeway\\/images\\/"}\,"csp":{"nonce":"ZlytrpDgr4-son5e4mLWdg"}\,"ajax
+ m\\/janeway\\/images\\/"}\,"csp":{"nonce":"FB7PCpK9hB-MzhFrvvkkMw"}\,"ajax
  TrustedUrl":{"\\/events":true}\,"ckeditor5Premium":{"isMediaInstalled":tru
  e}\,"user":{"uid":0\,"permissionsHash":"3aebf5eeaaab6acaff9221e4fe7063fa66
  5f27edeefed3041228e2bc64dd8703"}}
@@ -554,7 +597,7 @@ URL:https://www.oregonmetro.gov/events/public-engagement-review-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:35544ccef113@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council meeting (City of Hillsboro)
@@ -563,7 +606,7 @@ URL:https://www.hillsboro-oregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:adfafda068e2@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T023000Z
 DTEND:20270120T033000Z
 SUMMARY:City Council meeting (City of Tigard)
@@ -572,7 +615,7 @@ URL:https://www.tigard-or.gov/your-government/council/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:92b631cae5fa@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T030000Z
 DTEND:20270120T040000Z
 SUMMARY:Library Board Meeting (Cedar Mill & Bethany Community Libraries)
@@ -581,7 +624,7 @@ URL:https://cedarmillbethany.libcal.com/event/17486150
 END:VEVENT
 BEGIN:VEVENT
 UID:538971e4d11e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T030000Z
 DTEND:20270120T040000Z
 SUMMARY:City Council meeting (City of Sherwood)
@@ -590,7 +633,7 @@ URL:https://www.sherwoodoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:a01e605724dc@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:WCCLS Executive Board (Cooperative Library Services) (Washington Co
  unty)
@@ -600,7 +643,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:bc6211bdea70@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T170000Z
 DTEND:20270120T200000Z
 SUMMARY:Metro Technical Advisory Committee meeting (Metro (regional governm
@@ -611,7 +654,7 @@ URL:https://www.oregonmetro.gov/events/metro-technical-advisory-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f997d1a0cf@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T170000Z
 DTEND:20270120T180000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -622,7 +665,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:b7cbb9daf252@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270120T230000Z
 DTEND:20270121T010000Z
 SUMMARY:Oregon Zoo Bond Oversight Committee meeting (Metro (regional govern
@@ -633,7 +676,7 @@ URL:https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-
 END:VEVENT
 BEGIN:VEVENT
 UID:28b39d3b318d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270121T013000Z
 DTEND:20270121T023000Z
 SUMMARY:Citizenship Class (Mission: Citizen) (Washington County Cooperative
@@ -643,7 +686,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995d
 END:VEVENT
 BEGIN:VEVENT
 UID:419939898c71@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270121T020000Z
 DTEND:20270121T040000Z
 SUMMARY:Citizenship Class (Cornelius Public Library)
@@ -652,7 +695,7 @@ URL:https://cornelius-or.libcal.com/event/18052787
 END:VEVENT
 BEGIN:VEVENT
 UID:c3c1645db571@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270121T020000Z
 DTEND:20270121T040000Z
 SUMMARY:Citizenship Class | Clase de Ciudadanía (Washington County Coopera
@@ -661,8 +704,18 @@ LOCATION:Cornelius Public Library\, 1370 N Adair St\, Cornelius
 URL:https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674d7
 END:VEVENT
 BEGIN:VEVENT
+UID:bb696a1906ae@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270121T020000Z
+DTEND:20270121T030000Z
+SUMMARY:Mission Citizen: Citizenship Classes (Washington County Cooperative
+  Library Services)
+LOCATION:Tualatin Public Library\, 18878 SW Martinazzi Ave\, Tualatin
+URL:https://wccls.bibliocommons.com/events/6b2c6de43c44772f5f5871a9
+END:VEVENT
+BEGIN:VEVENT
 UID:e9f3c0158043@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270121T023000Z
 DTEND:20270121T033000Z
 SUMMARY:Planning Commission (Washington County)
@@ -672,7 +725,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:7db640a90094@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270121T153000Z
 DTEND:20270121T173000Z
 SUMMARY:Joint Policy Advisory Committee on Transportation meeting (Metro (r
@@ -683,7 +736,7 @@ URL:https://www.oregonmetro.gov/events/joint-policy-advisory-committee-tran
 END:VEVENT
 BEGIN:VEVENT
 UID:fd0607147b57@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270121T170000Z
 DTEND:20270121T180000Z
 SUMMARY:Land Use Hearings (Washington County)
@@ -693,7 +746,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:0297fae64778@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270121T180000Z
 DTEND:20270121T210000Z
 SUMMARY:Metro Council meeting (Metro (regional government))
@@ -702,7 +755,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-21
 END:VEVENT
 BEGIN:VEVENT
 UID:fece49e9cdfe@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
 SUMMARY:Committee on Racial Equity meeting (Metro (regional government))
@@ -712,7 +765,7 @@ URL:https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:eda510bf8400@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
 SUMMARY:Citizenship Class (Washington County Cooperative Library Services)
@@ -722,7 +775,7 @@ URL:https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a8d
 END:VEVENT
 BEGIN:VEVENT
 UID:ef72bcd30339@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270123T190000Z
 DTEND:20270123T210000Z
 SUMMARY:Citizenship Class (SOAR) (Washington County Cooperative Library Ser
@@ -732,7 +785,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f84
 END:VEVENT
 BEGIN:VEVENT
 UID:e0c48e658b23@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270125T230000Z
 DTEND:20270126T013000Z
 SUMMARY:Affordable Housing Bond Oversight Committee meeting (Metro (regiona
@@ -743,7 +796,7 @@ URL:https://www.oregonmetro.gov/events/affordable-housing-bond-oversight-co
 END:VEVENT
 BEGIN:VEVENT
 UID:3908222ce7b8@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270126T010000Z
 DTEND:20270126T020000Z
 SUMMARY:City Council work session (City of Tualatin)
@@ -752,7 +805,7 @@ URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:a1fbc91076df@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270126T030000Z
 DTEND:20270126T040000Z
 SUMMARY:City Council meeting (City of Forest Grove)
@@ -761,7 +814,7 @@ URL:https://forestgrove-or.gov/365
 END:VEVENT
 BEGIN:VEVENT
 UID:639a0aeb39a0@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270126T030000Z
 DTEND:20270126T040000Z
 SUMMARY:City Council meeting (City of Tualatin)
@@ -770,7 +823,7 @@ URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2bfe199cc7@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270126T180000Z
 DTEND:20270126T210000Z
 SUMMARY:Metro Council work session (Metro (regional government))
@@ -780,7 +833,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-work-session-2027-01-2
 END:VEVENT
 BEGIN:VEVENT
 UID:572a322904db@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270126T220000Z
 DTEND:20270126T230000Z
 SUMMARY:BCC Work Session (Washington County)
@@ -790,7 +843,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:15c5db7755a5@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270127T011500Z
 DTEND:20270127T021500Z
 SUMMARY:Board work session (Hillsboro School District)
@@ -800,7 +853,7 @@ URL:https://www.hsd.k12.or.us/about-us/board-of-directors/meeting-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:9e1c35e528f6@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270127T013000Z
 DTEND:20270127T023000Z
 SUMMARY:Clean Water Services (CWS) Board of Directors (Washington County)
@@ -810,7 +863,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:6cd3e180070d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:Regular Board meeting (Tigard-Tualatin School District)
@@ -819,7 +872,7 @@ URL:https://www.ttsdschools.org/about-us/school-board/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:0efa144bf7c3@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270127T023000Z
 DTEND:20270127T033000Z
 SUMMARY:City Council meeting (City of Tigard)
@@ -828,7 +881,7 @@ URL:https://www.tigard-or.gov/your-government/council/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:825816c9a6a9@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270127T023000Z
 DTEND:20270127T033000Z
 SUMMARY:Board of County Commissioners (BCC) (Washington County)
@@ -838,7 +891,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:2e17dcada10b@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270127T030000Z
 DTEND:20270127T040000Z
 SUMMARY:Board regular session (Hillsboro School District)
@@ -848,7 +901,7 @@ URL:https://www.hsd.k12.or.us/about-us/board-of-directors/meeting-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:09ef23a9b32c@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T010000Z
 DTEND:20270128T030000Z
 SUMMARY:Metro Policy Advisory Committee meeting (Metro (regional government
@@ -859,7 +912,7 @@ URL:https://www.oregonmetro.gov/events/metro-policy-advisory-committee-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:44430b126350@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T013000Z
 DTEND:20270128T023000Z
 SUMMARY:Citizenship Class (Mission: Citizen) (Washington County Cooperative
@@ -869,7 +922,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995e
 END:VEVENT
 BEGIN:VEVENT
 UID:549f76d0047a@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T020000Z
 DTEND:20270128T040000Z
 SUMMARY:Citizenship Class (Cornelius Public Library)
@@ -878,7 +931,7 @@ URL:https://cornelius-or.libcal.com/event/18052788
 END:VEVENT
 BEGIN:VEVENT
 UID:3b9ca923aabf@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T020000Z
 DTEND:20270128T040000Z
 SUMMARY:Citizenship Class | Clase de Ciudadanía (Washington County Coopera
@@ -887,8 +940,18 @@ LOCATION:Cornelius Public Library\, 1370 N Adair St\, Cornelius
 URL:https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674d8
 END:VEVENT
 BEGIN:VEVENT
+UID:20e8c588abd4@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270128T020000Z
+DTEND:20270128T030000Z
+SUMMARY:Mission Citizen: Citizenship Classes (Washington County Cooperative
+  Library Services)
+LOCATION:Tualatin Public Library\, 18878 SW Martinazzi Ave\, Tualatin
+URL:https://wccls.bibliocommons.com/events/6b2c6de43c44772f5f5871aa
+END:VEVENT
+BEGIN:VEVENT
 UID:cf92f9ccb15c@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T153000Z
 DTEND:20270128T163000Z
 SUMMARY:Rural Roads Operations and Maintenance Advisory Committee (RROMAC) 
@@ -899,7 +962,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:4cec2fa3d1a1@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T180000Z
 DTEND:20270128T210000Z
 SUMMARY:Metro Council meeting (Metro (regional government))
@@ -908,7 +971,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-01-28
 END:VEVENT
 BEGIN:VEVENT
 UID:1ee8b9aaf099@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T210000Z
 DTEND:20270129T010000Z
 SUMMARY:Nature in Neighborhoods community grants review committee meeting (
@@ -919,7 +982,7 @@ URL:https://www.oregonmetro.gov/events/nature-neighborhoods-community-grant
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ec4a4d1d27@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270128T220000Z
 DTEND:20270129T000000Z
 SUMMARY:Regional Waste Advisory Committee meeting (Metro (regional governme
@@ -963,7 +1026,7 @@ LOCATION:Event meeting format Online and in person Metro Regional Center Pa
  ry":"\\/libraries\\/minima-components"\,"image_path":"\\/\\/libraries\\/mi
  nima-components\\/images\\/"}\,"janeway":{"components_directory":"\\/theme
  s\\/custom\\/janeway\\/"\,"image_path":"\\/themes\\/custom\\/janeway\\/ima
- ges\\/"}\,"csp":{"nonce":"7KhCen7_gYPri47HGa72wg"}\,"ajaxTrustedUrl":{"\\/
+ ges\\/"}\,"csp":{"nonce":"debULHGNHQBZRn4bPC_7Vg"}\,"ajaxTrustedUrl":{"\\/
  events":true}\,"ckeditor5Premium":{"isMediaInstalled":true}\,"user":{"uid"
  :0\,"permissionsHash":"3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed304122
  8e2bc64dd8703"}}
@@ -972,7 +1035,7 @@ URL:https://www.oregonmetro.gov/events/regional-waste-advisory-committee-me
 END:VEVENT
 BEGIN:VEVENT
 UID:c9ed34e130bf@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270129T013000Z
 DTEND:20270129T033000Z
 SUMMARY:Citizenship Class (Washington County Cooperative Library Services)
@@ -982,7 +1045,7 @@ URL:https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a8e
 END:VEVENT
 BEGIN:VEVENT
 UID:497071a5e2ec@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
 SUMMARY:Citizenship Class (SOAR) (Washington County Cooperative Library Ser
@@ -992,7 +1055,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f85
 END:VEVENT
 BEGIN:VEVENT
 UID:f9822096ad46@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270202T170000Z
 DTEND:20270202T180000Z
 SUMMARY:BCC Work Session (Washington County)
@@ -1002,7 +1065,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:52c20795d1f9@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270202T180000Z
 DTEND:20270202T210000Z
 SUMMARY:Metro Council work session (Metro (regional government))
@@ -1012,7 +1075,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-work-session-2027-02-0
 END:VEVENT
 BEGIN:VEVENT
 UID:79d671e5a0e2@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270202T180000Z
 DTEND:20270202T190000Z
 SUMMARY:Board of County Commissioners (BCC) (Washington County)
@@ -1022,7 +1085,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:a0b461574876@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270202T180000Z
 DTEND:20270202T190000Z
 SUMMARY:Housing Authority Board of Directors (Washington County)
@@ -1032,7 +1095,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:d7e3892b4611@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council meeting (City of Hillsboro)
@@ -1041,7 +1104,7 @@ URL:https://www.hillsboro-oregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:521921e2e8ec@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270203T023000Z
 DTEND:20270203T033000Z
 SUMMARY:City Council meeting (City of Tigard)
@@ -1050,7 +1113,7 @@ URL:https://www.tigard-or.gov/your-government/council/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:b85d60c00d6b@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270203T030000Z
 DTEND:20270203T040000Z
 SUMMARY:City Council meeting (City of Sherwood)
@@ -1059,7 +1122,7 @@ URL:https://www.sherwoodoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:437209ac241c@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270203T203000Z
 DTEND:20270203T223000Z
 SUMMARY:Metropolitan Exposition Recreation Commission meeting (Metro (regio
@@ -1070,7 +1133,7 @@ URL:https://www.oregonmetro.gov/events/metropolitan-exposition-recreation-c
 END:VEVENT
 BEGIN:VEVENT
 UID:63c7f6805f1d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270204T013000Z
 DTEND:20270204T023000Z
 SUMMARY:Citizenship Class (Mission: Citizen) (Washington County Cooperative
@@ -1080,7 +1143,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e041b12cb57004509995f
 END:VEVENT
 BEGIN:VEVENT
 UID:3c49781abe28@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270204T020000Z
 DTEND:20270204T040000Z
 SUMMARY:Citizenship Class (Cornelius Public Library)
@@ -1089,7 +1152,7 @@ URL:https://cornelius-or.libcal.com/event/18052789
 END:VEVENT
 BEGIN:VEVENT
 UID:8e1df3e88220@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270204T020000Z
 DTEND:20270204T040000Z
 SUMMARY:Citizenship Class | Clase de Ciudadanía (Washington County Coopera
@@ -1099,7 +1162,7 @@ URL:https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674d9
 END:VEVENT
 BEGIN:VEVENT
 UID:71abcc5ede1a@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270204T023000Z
 DTEND:20270204T033000Z
 SUMMARY:Planning Commission (Washington County)
@@ -1109,7 +1172,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:f2718561f456@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270204T170000Z
 DTEND:20270204T180000Z
 SUMMARY:BCC Roundtable (Washington County)
@@ -1119,7 +1182,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:6e1af757da34@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270204T180000Z
 DTEND:20270204T210000Z
 SUMMARY:Metro Council meeting (Metro (regional government))
@@ -1128,7 +1191,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-02-04
 END:VEVENT
 BEGIN:VEVENT
 UID:07ce3adef5c7@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270204T213000Z
 DTEND:20270204T223000Z
 SUMMARY:Washington County Coordinating Committee - Transportation Advisory 
@@ -1139,7 +1202,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:0111b59b7a2b@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270205T013000Z
 DTEND:20270205T033000Z
 SUMMARY:Citizenship Class (Washington County Cooperative Library Services)
@@ -1149,7 +1212,7 @@ URL:https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a8f
 END:VEVENT
 BEGIN:VEVENT
 UID:b231a166dd65@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270205T170000Z
 DTEND:20270205T200000Z
 SUMMARY:Transportation Policy Alternatives Committee meeting (Metro (region
@@ -1160,7 +1223,7 @@ URL:https://www.oregonmetro.gov/events/transportation-policy-alternatives-c
 END:VEVENT
 BEGIN:VEVENT
 UID:53692319146e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270206T190000Z
 DTEND:20270206T210000Z
 SUMMARY:Citizenship Class (SOAR) (Washington County Cooperative Library Ser
@@ -1170,7 +1233,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f86
 END:VEVENT
 BEGIN:VEVENT
 UID:46ccdb5c51ce@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270208T193000Z
 DTEND:20270208T203000Z
 SUMMARY:Washington County Coordinating Committee (WCCC) (Washington County)
@@ -1180,7 +1243,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:fd31ba2fd136@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270208T220000Z
 DTEND:20270208T230000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -1191,7 +1254,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:7bc2d437bf17@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T010000Z
 DTEND:20270209T020000Z
 SUMMARY:City Council work session (City of Tualatin)
@@ -1200,7 +1263,7 @@ URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:0981ad2d49c1@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T020000Z
 DTEND:20270209T030000Z
 SUMMARY:Regular Board meeting (Tigard-Tualatin School District)
@@ -1209,7 +1272,7 @@ URL:https://www.ttsdschools.org/about-us/school-board/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ed393e1eff0e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T030000Z
 DTEND:20270209T040000Z
 SUMMARY:City Council meeting (City of Forest Grove)
@@ -1218,7 +1281,7 @@ URL:https://forestgrove-or.gov/365
 END:VEVENT
 BEGIN:VEVENT
 UID:47ccf8d89c05@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T030000Z
 DTEND:20270209T040000Z
 SUMMARY:City Council meeting (City of Tualatin)
@@ -1227,7 +1290,7 @@ URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:25f68c7068ad@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T170000Z
 DTEND:20270209T180000Z
 SUMMARY:Clean Water Services (CWS) Board of Directors (Washington County)
@@ -1237,7 +1300,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:582dff44104e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T173000Z
 DTEND:20270209T183000Z
 SUMMARY:Clean Water Services (CWS) Board of Directors - Work Session (Washi
@@ -1249,7 +1312,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:28d7151a1c96@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T180000Z
 DTEND:20270209T210000Z
 SUMMARY:Metro Council work session (Metro (regional government))
@@ -1259,7 +1322,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-work-session-2027-02-0
 END:VEVENT
 BEGIN:VEVENT
 UID:579c62f64195@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T190000Z
 DTEND:20270209T200000Z
 SUMMARY:BCC Work Session (Washington County)
@@ -1269,7 +1332,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:a926db716072@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270209T230000Z
 DTEND:20270210T010000Z
 SUMMARY:Transit-Oriented Development Steering Committee meeting (Metro (reg
@@ -1280,7 +1343,7 @@ URL:https://www.oregonmetro.gov/events/transit-oriented-development-steerin
 END:VEVENT
 BEGIN:VEVENT
 UID:7581e85c9c87@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270210T011500Z
 DTEND:20270210T021500Z
 SUMMARY:Board work session (Hillsboro School District)
@@ -1290,7 +1353,7 @@ URL:https://www.hsd.k12.or.us/about-us/board-of-directors/meeting-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:e91ce99b6982@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270210T023000Z
 DTEND:20270210T033000Z
 SUMMARY:City Council meeting (City of Tigard)
@@ -1299,7 +1362,7 @@ URL:https://www.tigard-or.gov/your-government/council/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:a5bb090b23b3@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270210T210000Z
 DTEND:20270210T223000Z
 SUMMARY:TransPort subcommittee meeting of the Transportation Policy Alterna
@@ -1310,7 +1373,7 @@ URL:https://www.oregonmetro.gov/events/transport-subcommittee-meeting-trans
 END:VEVENT
 BEGIN:VEVENT
 UID:d3fdc380bb8d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270210T230000Z
 DTEND:20270211T020000Z
 SUMMARY:Supportive Housing Services Regional Policy and Oversight Committee
@@ -1321,7 +1384,7 @@ URL:https://www.oregonmetro.gov/events/supportive-housing-services-regional
 END:VEVENT
 BEGIN:VEVENT
 UID:a774f230afd1@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270211T013000Z
 DTEND:20270211T023000Z
 SUMMARY:Citizenship Class (Mission: Citizen) (Washington County Cooperative
@@ -1331,7 +1394,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e041b12cb570045099960
 END:VEVENT
 BEGIN:VEVENT
 UID:d94079049feb@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270211T020000Z
 DTEND:20270211T030000Z
 SUMMARY:Library Advisory Board meeting (Beaverton City Library Advisory Boa
@@ -1342,7 +1405,7 @@ URL:https://beavertonlibrary.org/104/Library-Advisory-Board
 END:VEVENT
 BEGIN:VEVENT
 UID:a2eb527e8b02@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270211T020000Z
 DTEND:20270211T040000Z
 SUMMARY:Citizenship Class (Cornelius Public Library)
@@ -1351,7 +1414,7 @@ URL:https://cornelius-or.libcal.com/event/18052790
 END:VEVENT
 BEGIN:VEVENT
 UID:d10493a0737f@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270211T020000Z
 DTEND:20270211T040000Z
 SUMMARY:Citizenship Class | Clase de Ciudadanía (Washington County Coopera
@@ -1361,7 +1424,7 @@ URL:https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674da
 END:VEVENT
 BEGIN:VEVENT
 UID:8af5946bfdef@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270211T180000Z
 DTEND:20270211T210000Z
 SUMMARY:Metro Council meeting (Metro (regional government))
@@ -1370,7 +1433,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-02-11
 END:VEVENT
 BEGIN:VEVENT
 UID:5cd35a795c47@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270212T000000Z
 DTEND:20270212T020000Z
 SUMMARY:Future Vision Commission meeting (Metro (regional government))
@@ -1380,7 +1443,7 @@ URL:https://www.oregonmetro.gov/events/future-vision-commission-meeting-202
 END:VEVENT
 BEGIN:VEVENT
 UID:2c6c102105e3@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270212T013000Z
 DTEND:20270212T033000Z
 SUMMARY:Citizenship Class (Washington County Cooperative Library Services)
@@ -1390,7 +1453,7 @@ URL:https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a90
 END:VEVENT
 BEGIN:VEVENT
 UID:88f8d7d8995a@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270213T190000Z
 DTEND:20270213T210000Z
 SUMMARY:Citizenship Class (SOAR) (Washington County Cooperative Library Ser
@@ -1400,7 +1463,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f87
 END:VEVENT
 BEGIN:VEVENT
 UID:e218febbac06@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270216T170000Z
 DTEND:20270216T180000Z
 SUMMARY:BCC Work Session (Washington County)
@@ -1410,7 +1473,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:a8dacdc59afb@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270216T180000Z
 DTEND:20270216T210000Z
 SUMMARY:Metro Council work session (Metro (regional government))
@@ -1453,7 +1516,7 @@ LOCATION:Event meeting format Online and in person Metro Regional Center Pa
  ry":"\\/libraries\\/minima-components"\,"image_path":"\\/\\/libraries\\/mi
  nima-components\\/images\\/"}\,"janeway":{"components_directory":"\\/theme
  s\\/custom\\/janeway\\/"\,"image_path":"\\/themes\\/custom\\/janeway\\/ima
- ges\\/"}\,"csp":{"nonce":"SC2Ohfp7tijcmzuaJVSPmw"}\,"ajaxTrustedUrl":{"\\/
+ ges\\/"}\,"csp":{"nonce":"ipLNw1HmtewU6xm1er5QLg"}\,"ajaxTrustedUrl":{"\\/
  events":true}\,"ckeditor5Premium":{"isMediaInstalled":true}\,"user":{"uid"
  :0\,"permissionsHash":"3aebf5eeaaab6acaff9221e4fe7063fa665f27edeefed304122
  8e2bc64dd8703"}}
@@ -1462,7 +1525,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-work-session-2027-02-1
 END:VEVENT
 BEGIN:VEVENT
 UID:09aff9028b4d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270216T180000Z
 DTEND:20270216T190000Z
 SUMMARY:Board of County Commissioners (BCC) (Washington County)
@@ -1472,7 +1535,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:9d2988e6a740@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council meeting (City of Hillsboro)
@@ -1481,7 +1544,7 @@ URL:https://www.hillsboro-oregon.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:f3f4a371e5bb@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270217T023000Z
 DTEND:20270217T033000Z
 SUMMARY:City Council meeting (City of Tigard)
@@ -1490,7 +1553,7 @@ URL:https://www.tigard-or.gov/your-government/council/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:d6caebf30f64@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270217T030000Z
 DTEND:20270217T040000Z
 SUMMARY:School Board business meeting (Beaverton School District)
@@ -1500,7 +1563,7 @@ URL:https://www.beaverton.k12.or.us/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:2d3c26098b3d@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270217T030000Z
 DTEND:20270217T040000Z
 SUMMARY:Library Board Meeting (Cedar Mill & Bethany Community Libraries)
@@ -1509,7 +1572,7 @@ URL:https://cedarmillbethany.libcal.com/event/17486151
 END:VEVENT
 BEGIN:VEVENT
 UID:209ade04fb41@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270217T030000Z
 DTEND:20270217T040000Z
 SUMMARY:City Council meeting (City of Sherwood)
@@ -1518,7 +1581,7 @@ URL:https://www.sherwoodoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:01f56afaca5f@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:WCCLS Executive Board (Cooperative Library Services) (Washington Co
  unty)
@@ -1528,7 +1591,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:93feb0bb0c12@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270217T170000Z
 DTEND:20270217T200000Z
 SUMMARY:Metro Technical Advisory Committee meeting (Metro (regional governm
@@ -1539,7 +1602,7 @@ URL:https://www.oregonmetro.gov/events/metro-technical-advisory-committee-m
 END:VEVENT
 BEGIN:VEVENT
 UID:3d0069693f22@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270218T013000Z
 DTEND:20270218T023000Z
 SUMMARY:Citizenship Class (Mission: Citizen) (Washington County Cooperative
@@ -1549,7 +1612,7 @@ URL:https://wccls.bibliocommons.com/events/6b0e041b12cb570045099961
 END:VEVENT
 BEGIN:VEVENT
 UID:85f66e9b6c22@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270218T020000Z
 DTEND:20270218T040000Z
 SUMMARY:Citizenship Class (Cornelius Public Library)
@@ -1558,7 +1621,7 @@ URL:https://cornelius-or.libcal.com/event/18052791
 END:VEVENT
 BEGIN:VEVENT
 UID:464720dc1480@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270218T020000Z
 DTEND:20270218T040000Z
 SUMMARY:Citizenship Class | Clase de Ciudadanía (Washington County Coopera
@@ -1568,7 +1631,7 @@ URL:https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674db
 END:VEVENT
 BEGIN:VEVENT
 UID:6655a3925653@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270218T023000Z
 DTEND:20270218T033000Z
 SUMMARY:Planning Commission (Washington County)
@@ -1578,7 +1641,7 @@ URL:https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Or
 END:VEVENT
 BEGIN:VEVENT
 UID:09c9b6f1e84c@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270218T153000Z
 DTEND:20270218T173000Z
 SUMMARY:Joint Policy Advisory Committee on Transportation meeting (Metro (r
@@ -1589,7 +1652,7 @@ URL:https://www.oregonmetro.gov/events/joint-policy-advisory-committee-tran
 END:VEVENT
 BEGIN:VEVENT
 UID:e74043dd74a2@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270218T180000Z
 DTEND:20270218T210000Z
 SUMMARY:Metro Council meeting (Metro (regional government))
@@ -1598,7 +1661,7 @@ URL:https://www.oregonmetro.gov/events/metro-council-meeting-2027-02-18
 END:VEVENT
 BEGIN:VEVENT
 UID:6d19074ce588@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270219T013000Z
 DTEND:20270219T033000Z
 SUMMARY:Committee on Racial Equity meeting (Metro (regional government))
@@ -1608,7 +1671,7 @@ URL:https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d6785f2ba1c5@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270219T013000Z
 DTEND:20270219T033000Z
 SUMMARY:Citizenship Class (Washington County Cooperative Library Services)
@@ -1618,7 +1681,7 @@ URL:https://wccls.bibliocommons.com/events/6afe0a6d0f200f1859859a91
 END:VEVENT
 BEGIN:VEVENT
 UID:fbf66ba7ba3e@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270219T163000Z
 DTEND:20270219T203000Z
 SUMMARY:Nature in Neighborhoods capital grants review committee meeting (Me
@@ -1629,12 +1692,59 @@ URL:https://www.oregonmetro.gov/events/nature-neighborhoods-capital-grants-
 END:VEVENT
 BEGIN:VEVENT
 UID:d77fecbecd26@civicsor
-DTSTAMP:20261223T175441Z
+DTSTAMP:20261224T174354Z
 DTSTART:20270220T190000Z
 DTEND:20270220T210000Z
 SUMMARY:Citizenship Class (SOAR) (Washington County Cooperative Library Ser
  vices)
 LOCATION:Beaverton City Library\, 12375 SW Fifth St\, Beaverton
 URL:https://wccls.bibliocommons.com/events/6b0e0355821b6e002c0d4f88
+END:VEVENT
+BEGIN:VEVENT
+UID:a44cbd315c72@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270222T230000Z
+DTEND:20270223T013000Z
+SUMMARY:Affordable Housing Bond Oversight Committee meeting (Metro (regiona
+ l government))
+LOCATION:Event meeting format Online and in person Metro Regional Center
+URL:https://www.oregonmetro.gov/events/affordable-housing-bond-oversight-co
+ mmittee-meeting-2027-02-22
+END:VEVENT
+BEGIN:VEVENT
+UID:4bc1a456ec80@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270223T010000Z
+DTEND:20270223T020000Z
+SUMMARY:City Council work session (City of Tualatin)
+LOCATION:Tualatin City Services Building\, 10699 SW Herman Rd.
+URL:https://tualatinoregon.gov/meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:70dd240b482e@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270223T020000Z
+DTEND:20270223T030000Z
+SUMMARY:Regular Board meeting (Tigard-Tualatin School District)
+LOCATION:TTSD Training Center\, 9550 SW Murdock Street\, Tigard
+URL:https://www.ttsdschools.org/about-us/school-board/meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:39de6033b95d@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270223T030000Z
+DTEND:20270223T040000Z
+SUMMARY:City Council meeting (City of Forest Grove)
+LOCATION:Community Auditorium\, 1915 Main St.
+URL:https://forestgrove-or.gov/365
+END:VEVENT
+BEGIN:VEVENT
+UID:7c9bac0efb18@civicsor
+DTSTAMP:20261224T174354Z
+DTSTART:20270223T030000Z
+DTEND:20270223T040000Z
+SUMMARY:City Council meeting (City of Tualatin)
+LOCATION:Tualatin City Services Building\, 10699 SW Herman Rd.
+URL:https://tualatinoregon.gov/meetings/
 END:VEVENT
 END:VCALENDAR

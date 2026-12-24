@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-23T09:54:41-08:00</updated>
+  <updated>2026-12-24T09:43:54-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:9829117b7bcf:agenda</id>
+    <title>Agenda posted: Planning Commission Public Hearing &amp; Regular Meeting (2027-01-05 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.millersburgoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-96"/>
+    <summary>City of Millersburg · 2027-01-05 18:00 (PT) · 4222 NE Old Salem Road</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:858e11fe5dd5:agenda</id>
+    <title>Agenda posted: City Council Special Meeting (2026-12-30 12:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://lebanonor.portal.civicclerk.com/event/228/files/agenda/417"/>
+    <summary>City of Lebanon · 2026-12-30 12:00 (PT) · 55 Academy Street, Lebanon · On the agenda: Councilor Eligibility Review</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:7f8556b2773c:new</id>
     <title>New meeting: City Council Work Session - Council Training (2027-01-05 16:00)</title>
@@ -25,7 +39,7 @@
     <title>New meeting: City Council Special Meeting (2026-12-30 12:00)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://lebanonor.portal.civicclerk.com/event/228/overview"/>
-    <summary>City of Lebanon · 2026-12-30 12:00 (PT) · 55 Academy Street, Lebanon</summary>
+    <summary>City of Lebanon · 2026-12-30 12:00 (PT) · 55 Academy Street, Lebanon · On the agenda: Councilor Eligibility Review</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:ae3980fe30ac:new</id>

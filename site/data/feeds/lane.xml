@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-23T09:54:41-08:00</updated>
+  <updated>2026-12-24T09:43:54-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3e06a8da9c7a:new</id>
+    <title>New meeting: City Council Work Session (2027-02-22 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1214"/>
+    <summary>City of Veneta · 2027-02-22 18:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8584bc567c9f:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://calendar.google.com/calendar/embed?src=jcsdweb%40junctioncity.k12.or.us"/>
+    <summary>Junction City School District · 2027-02-22 18:00 (PT) · 325 Maple St, Junction City, OR 97448, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:2395395bf729:new</id>
+    <title>New meeting: Public Arts Committee Meeting (2027-02-22 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=816"/>
+    <summary>City of Florence · 2027-02-22 16:00 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:fce9a4626d3d:new</id>
     <title>New meeting: Adult Board Game Night (2027-01-20 17:30)</title>
