@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-24T09:43:54-08:00</updated>
+  <updated>2026-12-25T09:45:20-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:d45c54f77b7d:new</id>
+    <title>New meeting: Planning Commission Study Session (2027-02-23 19:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1267/overview"/>
+    <summary>City of Ashland · 2027-02-23 19:00 (PT) · 1175 E. Main St, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6fca47d8263a:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-23 18:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1383"/>
+    <summary>City of Talent · 2027-02-23 18:30 (PT) · Community Center Dining Room and Zoom, 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3eb585afdef5:new</id>
+    <title>New meeting: Council Study Session (2027-02-22 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=983"/>
+    <summary>City of Central Point · 2027-02-22 18:00 (PT) · 140 South 3rd Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:4d2bd84e3c10:new</id>
     <title>New meeting: Trails Advisory Committee Meeting (2027-01-27 17:00)</title>
@@ -271,12 +292,5 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=982"/>
     <summary>City of Central Point · 2027-01-25 18:00 (PT) · 140 South 3rd Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9180c0889f1d:new</id>
-    <title>New meeting: School Board Regular Session (2027-01-14 18:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Organization/1537"/>
-    <summary>Ashland School District · 2027-01-14 18:30 (PT) · Ashland City Council Chamber, 1175 East Main Street</summary>
   </entry>
 </feed>

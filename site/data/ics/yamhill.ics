@@ -3,19 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Yamhill County
 BEGIN:VEVENT
-UID:941a520c1337@civicsor
-DTSTAMP:20261224T174354Z
-DTSTART:20261224T180000Z
-DTEND:20261224T200000Z
-SUMMARY:CANCELLED: Board of Commissioners Formal Session (Yamhill County)
-LOCATION:Government Services Building Public Hearing Room\, 400 NE Baker St
- reet
-URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=801
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:ed11436647eb@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20261231T180000Z
 DTEND:20261231T200000Z
 SUMMARY:CANCELLED: Board of Commissioners Formal Session (Yamhill County)
@@ -26,7 +15,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:cdc9ce4006a9@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:City Council meeting (City of Newberg)
 LOCATION:
@@ -35,7 +24,7 @@ URL:https://www.newbergoregon.gov/government/city_council/city_council_meet
 END:VEVENT
 BEGIN:VEVENT
 UID:ff81d370dfc2@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270106T020000Z
 DTEND:20270106T050000Z
 SUMMARY:City Council meeting (City of Carlton)
@@ -44,7 +33,7 @@ URL:https://www.ci.carlton.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d2b205543b0@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270107T180000Z
 DTEND:20270107T200000Z
 SUMMARY:Board of Commissioners Formal Session (Yamhill County)
@@ -54,7 +43,7 @@ URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=803
 END:VEVENT
 BEGIN:VEVENT
 UID:9e9feaa7fcb3@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270112T020000Z
 DTEND:20270112T050000Z
 SUMMARY:Planning Commission meeting (City of Carlton)
@@ -63,7 +52,7 @@ URL:https://www.ci.carlton.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:3c08d61fbdf3@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270112T023000Z
 DTEND:20270112T040000Z
 SUMMARY:School Board Business Meeting (McMinnville School District)
@@ -73,7 +62,7 @@ URL:https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ae3ec2e114@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council work session (City of McMinnville)
@@ -82,7 +71,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:ae5067fdca5e@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:City Council regular meeting (City of McMinnville)
@@ -91,7 +80,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:65f5d40d1680@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270114T180000Z
 DTEND:20270114T200000Z
 SUMMARY:Board of Commissioners Formal Session (Yamhill County)
@@ -101,7 +90,7 @@ URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=804
 END:VEVENT
 BEGIN:VEVENT
 UID:5b707029f466@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:City Council work session (City of McMinnville)
@@ -110,7 +99,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:69205ca26f93@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270121T180000Z
 DTEND:20270121T200000Z
 SUMMARY:Board of Commissioners Formal Session (Yamhill County)
@@ -120,7 +109,7 @@ URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=805
 END:VEVENT
 BEGIN:VEVENT
 UID:6859fcec550d@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270126T023000Z
 DTEND:20270126T040000Z
 SUMMARY:School Board Work Session (McMinnville School District)
@@ -130,7 +119,7 @@ URL:https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc
 END:VEVENT
 BEGIN:VEVENT
 UID:2258a0ef1750@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:City Council work session (City of McMinnville)
@@ -139,7 +128,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:0631bfd2c1ae@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270127T030000Z
 DTEND:20270127T040000Z
 SUMMARY:City Council regular meeting (City of McMinnville)
@@ -148,7 +137,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:8e591958f621@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270128T180000Z
 DTEND:20270128T200000Z
 SUMMARY:Board of Commissioners Formal Session (Yamhill County)
@@ -158,7 +147,7 @@ URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=806
 END:VEVENT
 BEGIN:VEVENT
 UID:595387055429@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:City Council meeting (City of Newberg)
 LOCATION:
@@ -167,7 +156,7 @@ URL:https://www.newbergoregon.gov/government/city_council/city_council_meet
 END:VEVENT
 BEGIN:VEVENT
 UID:575fd3d1260c@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270203T020000Z
 DTEND:20270203T050000Z
 SUMMARY:City Council meeting (City of Carlton)
@@ -176,7 +165,7 @@ URL:https://www.ci.carlton.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:3d9b3bab6df6@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270204T180000Z
 DTEND:20270204T200000Z
 SUMMARY:Board of Commissioners Formal Session (Yamhill County)
@@ -186,7 +175,7 @@ URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=807
 END:VEVENT
 BEGIN:VEVENT
 UID:3006762aafa8@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270209T020000Z
 DTEND:20270209T050000Z
 SUMMARY:Planning Commission meeting (City of Carlton)
@@ -195,7 +184,7 @@ URL:https://www.ci.carlton.or.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:72df04790f03@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270209T023000Z
 DTEND:20270209T040000Z
 SUMMARY:School Board Business Meeting (McMinnville School District)
@@ -205,7 +194,7 @@ URL:https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc
 END:VEVENT
 BEGIN:VEVENT
 UID:28ceff3ea712@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:City Council work session (City of McMinnville)
@@ -214,7 +203,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:1a2f8ac6bd14@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270210T030000Z
 DTEND:20270210T040000Z
 SUMMARY:City Council regular meeting (City of McMinnville)
@@ -223,7 +212,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:8f4e54216253@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270211T180000Z
 DTEND:20270211T200000Z
 SUMMARY:Board of Commissioners Formal Session (Yamhill County)
@@ -233,7 +222,7 @@ URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=808
 END:VEVENT
 BEGIN:VEVENT
 UID:55b1ec0c863d@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270218T020000Z
 DTEND:20270218T030000Z
 SUMMARY:City Council work session (City of McMinnville)
@@ -242,7 +231,7 @@ URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 BEGIN:VEVENT
 UID:88c05bbc95bb@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270218T180000Z
 DTEND:20270218T200000Z
 SUMMARY:Board of Commissioners Formal Session (Yamhill County)
@@ -252,12 +241,30 @@ URL:https://www.yamhillcounty.gov/Calendar.aspx?EID=809
 END:VEVENT
 BEGIN:VEVENT
 UID:f861a612b610@civicsor
-DTSTAMP:20261224T174354Z
+DTSTAMP:20261225T174520Z
 DTSTART:20270223T023000Z
 DTEND:20270223T040000Z
 SUMMARY:School Board Work Session (McMinnville School District)
 LOCATION:800 NE Lafayette Avenue\, McMinnville
 URL:https://calendar.google.com/calendar/embed?src=msd.oregonk-12.net_pahhc
  93bihmeglb881ofdqen5g%40group.calendar.google.com
+END:VEVENT
+BEGIN:VEVENT
+UID:1a1f4bda0b32@civicsor
+DTSTAMP:20261225T174520Z
+DTSTART:20270224T020000Z
+DTEND:20270224T030000Z
+SUMMARY:City Council work session (City of McMinnville)
+LOCATION:Kent Taylor Civic Hall\, 200 NE 2nd St.
+URL:https://www.mcminnvilleoregon.gov/citycouncil
+END:VEVENT
+BEGIN:VEVENT
+UID:688a2b9b5c28@civicsor
+DTSTAMP:20261225T174520Z
+DTSTART:20270224T030000Z
+DTEND:20270224T040000Z
+SUMMARY:City Council regular meeting (City of McMinnville)
+LOCATION:Kent Taylor Civic Hall\, 200 NE 2nd St.
+URL:https://www.mcminnvilleoregon.gov/citycouncil
 END:VEVENT
 END:VCALENDAR

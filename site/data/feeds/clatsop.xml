@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-24T09:43:54-08:00</updated>
+  <updated>2026-12-25T09:45:20-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3529532fda2b:new</id>
+    <title>New meeting: City Commission Meeting 2027.02.23 (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://warrentonor.portal.civicclerk.com/event/4211/overview"/>
+    <summary>City of Warrenton · 2027-02-23 18:00 (PT) · City Hall, 225 S. Main, Warrenton</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:583b62cd951f:new</id>
     <title>New meeting: City Council Meeting (2027-02-22 18:00)</title>

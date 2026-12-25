@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-24T09:43:54-08:00</updated>
+  <updated>2026-12-25T09:45:20-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:09622059ec6c:new</id>
+    <title>New meeting: Public Arts Commission Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3301/overview"/>
+    <summary>City of Keizer · 2027-02-23 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d1d65844a109:new</id>
+    <title>New meeting: Board Meeting (Work Session) (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://skps.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=194"/>
+    <summary>Salem-Keizer Public Schools · 2027-02-23 18:00 (PT) · Boardroom, 2575 Commercial Street SE, Salem, Oregon.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:97e9bc79706b:new</id>
     <title>New meeting: Woodburn City Council Meeting (2027-02-22)</title>
@@ -208,13 +222,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3482/overview"/>
     <summary>City of Keizer · 2027-01-04 18:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5e1fec421252:cancelled</id>
-    <title>Cancelled: Planning Commission Meeting (2026-12-24 18:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.woodburn-or.gov/Calendar.aspx?EID=936"/>
-    <summary>City of Woodburn · 2026-12-24 18:30 (PT) · City Hall, 270 Montgomery Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:ed8e2b7ebd70:new</id>

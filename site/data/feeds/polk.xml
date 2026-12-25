@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-24T09:43:54-08:00</updated>
+  <updated>2026-12-25T09:45:20-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:a75bc9bf77f6:new</id>
+    <title>New meeting: City Council Work Session (2027-02-23 18:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2240/overview"/>
+    <summary>City of Independence · 2027-02-23 18:30 (PT) · City Hall - Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46cc83612e2a:new</id>
+    <title>New meeting: Tuesday Work Sessions (2027-02-23 09:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=495"/>
+    <summary>Polk County · 2027-02-23 09:00 (PT) · Main Conference Room, 850 Main St</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:c5c3e689e7ac:new</id>
     <title>New meeting: Library Board Meeting (2027-02-22 17:00)</title>

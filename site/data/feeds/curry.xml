@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-24T09:43:54-08:00</updated>
+  <updated>2026-12-25T09:45:20-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:a84bcd5625b7:new</id>
+    <title>New meeting: City Council Meeting (2027-02-23 17:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.brookings.or.us/Calendar.aspx?EID=3416"/>
+    <summary>City of Brookings · 2027-02-23 17:30 (PT) · City Hall Chambers</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:8efed716fdc1:new</id>
     <title>New meeting: City Council Workshop Immediately Following City Council Meeting (2027-02-09 17:30)</title>
