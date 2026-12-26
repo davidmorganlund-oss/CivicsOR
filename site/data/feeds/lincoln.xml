@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-25T09:45:20-08:00</updated>
+  <updated>2026-12-26T08:51:26-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:5e8f8120637d:new</id>
+    <title>New meeting: City Council Work Session (2027-02-24 18:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/135/overview"/>
+    <summary>City of Toledo · 2027-02-24 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:37ebb029459c:new</id>
     <title>New meeting: City Council Meeting (2027-02-17 18:00)</title>

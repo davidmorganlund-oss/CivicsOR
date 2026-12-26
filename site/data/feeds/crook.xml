@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-25T09:45:20-08:00</updated>
+  <updated>2026-12-26T08:51:26-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:e3fd4896f63d:new</id>
+    <title>New meeting: Planning Commission Meeting 4th Wednesday (2027-02-24 16:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5591/overview"/>
+    <summary>Crook County · 2027-02-24 16:00 (PT) · 320 NE Court Street, Prineville</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:ce8ca66002b7:new</id>
     <title>New meeting: Board of Commissioners Special Meeting (2027-02-23 14:00)</title>

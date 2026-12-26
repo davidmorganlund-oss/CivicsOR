@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-25T09:45:20-08:00</updated>
+  <updated>2026-12-26T08:51:26-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:24ffc3a708e1:new</id>
+    <title>New meeting: Urban Forestry Committee Meeting (2027-02-24 18:30)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1482"/>
+    <summary>City of Talent · 2027-02-24 18:30 (PT) · Community Center - Conference Room D and Zoom, 104 East Main Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:d45c54f77b7d:new</id>
     <title>New meeting: Planning Commission Study Session (2027-02-23 19:00)</title>
