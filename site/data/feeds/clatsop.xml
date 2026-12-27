@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-26T08:51:26-08:00</updated>
+  <updated>2026-12-27T09:23:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:ed80ce18a385:new</id>
@@ -138,19 +138,5 @@
     <updated>2026-11-27T12:00:00Z</updated>
     <link href="https://warrentonor.portal.civicclerk.com/event/4225/overview"/>
     <summary>City of Warrenton · 2027-01-26 17:00 (PT) · City Hall, 225 S. Main, Warrenton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b321165ccf9c:new</id>
-    <title>New meeting: City Council Meeting (2027-01-25 18:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1219"/>
-    <summary>City of Seaside · 2027-01-25 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:4dc0016b271b:new</id>
-    <title>New meeting: City Council Work Session (2027-01-25 17:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.cityofseaside.us/Calendar.aspx?EID=1161"/>
-    <summary>City of Seaside · 2027-01-25 17:00 (PT) · 989 Broadway St.</summary>
   </entry>
 </feed>

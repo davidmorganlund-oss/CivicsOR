@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-26T08:51:26-08:00</updated>
+  <updated>2026-12-27T09:23:16-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:fb1364bf8d6c:new</id>
+    <title>New meeting: City Council Meeting (2027-02-25 18:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=856"/>
+    <summary>City of Central Point · 2027-02-25 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5d8616711ac1:new</id>
+    <title>New meeting: Housing &amp; Human Services Advisory Committee (2027-02-25 16:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1558/overview"/>
+    <summary>City of Ashland · 2027-02-25 16:00 (PT) · 51 Winburn Way, Ashland</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:24ffc3a708e1:new</id>
     <title>New meeting: Urban Forestry Committee Meeting (2027-02-24 18:30)</title>
@@ -292,12 +306,5 @@
     <updated>2026-11-27T12:00:00Z</updated>
     <link href="https://ashlandor.portal.civicclerk.com/event/1266/overview"/>
     <summary>City of Ashland · 2027-01-26 19:00 (PT) · 1175 E. Main St, Ashland</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:541d45178269:new</id>
-    <title>New meeting: Council Study Session (2027-01-25 18:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.centralpointoregon.gov/Calendar.aspx?EID=982"/>
-    <summary>City of Central Point · 2027-01-25 18:00 (PT) · 140 South 3rd Street</summary>
   </entry>
 </feed>
