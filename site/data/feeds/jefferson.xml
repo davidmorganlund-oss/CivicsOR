@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-27T09:23:16-08:00</updated>
+  <updated>2026-12-28T13:29:49-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:f9cab2c38b11:cancelled</id>
+    <title>Cancelled: Urban Forestry Commission Meeting (2027-01-05 17:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://www.madras.gov/Calendar.aspx?EID=936"/>
+    <summary>City of Madras · 2027-01-05 17:00 (PT) · DUE TO LACK OF AGENDA ITEMS AND QUORUM, 216 NW B Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:af245eeab1d4:new</id>
     <title>New meeting: City Council Meeting (2027-02-23 17:30)</title>
@@ -68,12 +75,5 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.madras.gov/Calendar.aspx?EID=937"/>
     <summary>City of Madras · 2027-02-02 17:00 (PT) · 216 NW B Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7e975d3e585e:new</id>
-    <title>New meeting: City Council Meeting (2027-01-26 17:30)</title>
-    <updated>2026-11-27T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=476"/>
-    <summary>City of Madras · 2027-01-26 17:30 (PT) · City Hall, 125 SW E Street</summary>
   </entry>
 </feed>
