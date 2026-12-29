@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-28T13:29:49-08:00</updated>
+  <updated>2026-12-29T10:50:19-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:db9ff2247e60:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2027-01-05 18:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-712"/>
+    <summary>City of Veneta · 2027-01-05 18:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:7e4af2bcd2cb:new</id>
     <title>New meeting: Business Assistance Committee Meeting (2027-02-26 09:00)</title>
@@ -159,12 +166,5 @@
     <updated>2026-11-30T12:00:00Z</updated>
     <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1264"/>
     <summary>City of Veneta · 2027-01-29 09:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:35fb4c2370b5:new</id>
-    <title>New meeting: Florence Urban Renewal Agency (FURA) Meeting (2027-01-27 17:30)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=802"/>
-    <summary>City of Florence · 2027-01-27 17:30 (PT) · City Hall, 250 Hwy 101</summary>
   </entry>
 </feed>

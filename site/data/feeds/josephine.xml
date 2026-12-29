@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-28T13:29:49-08:00</updated>
+  <updated>2026-12-29T10:50:19-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:13c4fe1c1ec2:agenda</id>
+    <title>Agenda posted: Tourism Advisory Committee (2027-01-05 16:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-5657"/>
+    <summary>City of Grants Pass · 2027-01-05 16:00 (PT) · Ridge Conference Room, 101 NW A Street · On the agenda: Chair and Vice Chair Nomination/Vote; Updates from Visit Grants Pass; Welcome New Member</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e48b6b77f42f:new</id>
+    <title>New meeting: Public Safety Advisory Committee (2027-01-05 15:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5417"/>
+    <summary>City of Grants Pass · 2027-01-05 15:30 (PT) · City Manager's Conference Room, 101 NW A Street · On the agenda: Council Input; Staff Input; Summarize accomplishments for the last year and create recommended goals for annual Council goal-setting meeting</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:e48b6b77f42f:agenda</id>
+    <title>Agenda posted: Public Safety Advisory Committee (2027-01-05 15:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-5658"/>
+    <summary>City of Grants Pass · 2027-01-05 15:30 (PT) · City Manager's Conference Room, 101 NW A Street · On the agenda: Council Input; Staff Input; Summarize accomplishments for the last year and create recommended goals for annual Council goal-setting meeting</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cc7e139be074:agenda</id>
+    <title>Agenda posted: City Council Workshop (2027-01-04 11:45)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/AgendaCenter/ViewFile/Agenda/_01042027-5656"/>
+    <summary>City of Grants Pass · 2027-01-04 11:45 (PT) · Council Chambers, 101 NW A St. · On the agenda: Swear-in elected official; Rotary Foundation Christmas Light Spectacular; Unimproved alley maintenance</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:1c566152192d:new</id>
     <title>New meeting: Urban Area Planning Commission (2027-02-24 18:00)</title>
@@ -110,12 +138,5 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5615"/>
     <summary>City of Grants Pass · 2027-02-01 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a2796f8d9e6c:new</id>
-    <title>New meeting: Urban Area Planning Commission (2027-01-27 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=4513"/>
-    <summary>City of Grants Pass · 2027-01-27 18:00 (PT) · Council Chambers, 101 NW A St.</summary>
   </entry>
 </feed>

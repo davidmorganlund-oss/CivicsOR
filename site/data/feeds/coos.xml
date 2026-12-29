@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-28T13:29:49-08:00</updated>
+  <updated>2026-12-29T10:50:19-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:eb23a1cd03be:agenda</id>
@@ -12,19 +12,5 @@
     <updated>2026-12-28T12:00:00Z</updated>
     <link href="https://www.cityofcoquille.org/AgendaCenter/ViewFile/Agenda/_01042027-173"/>
     <summary>City of Coquille · 2027-01-04 18:30 (PT) · 851 N Central Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e8dbf1ddb74d:agenda</id>
-    <title>Agenda posted: CITY COUNCIL SPECIAL MEETING (2026-12-28 15:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://www.bandon-or.gov/AgendaCenter/ViewFile/Agenda/_12282026-96?html=true"/>
-    <summary>City of Bandon · 2026-12-28 15:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e8dbf1ddb74d:new</id>
-    <title>New meeting: CITY COUNCIL SPECIAL MEETING (2026-12-28 15:00)</title>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <link href="https://www.bandon-or.gov/Calendar.aspx?EID=442"/>
-    <summary>City of Bandon · 2026-12-28 15:00 (PT)</summary>
   </entry>
 </feed>

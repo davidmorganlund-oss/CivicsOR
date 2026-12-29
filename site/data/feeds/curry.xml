@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-28T13:29:49-08:00</updated>
+  <updated>2026-12-29T10:50:19-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:75aa335adf45:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2027-01-05 19:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.brookings.or.us/AgendaCenter/ViewFile/Agenda/_01052027-1555"/>
+    <summary>City of Brookings · 2027-01-05 19:00 (PT) · City Hall, 898 Elk Drive</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a84bcd5625b7:new</id>
     <title>New meeting: City Council Meeting (2027-02-23 17:30)</title>
