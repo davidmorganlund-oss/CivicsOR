@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-29T10:50:19-08:00</updated>
+  <updated>2026-12-30T10:27:11-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
     <id>tag:civicsor.org,2026:e9853612bf5b:new</id>
@@ -75,12 +75,5 @@
     <updated>2026-12-06T12:00:00Z</updated>
     <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=807"/>
     <summary>Yamhill County · 2027-02-04 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8e591958f621:new</id>
-    <title>New meeting: Board of Commissioners Formal Session (2027-01-28 10:00)</title>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=806"/>
-    <summary>Yamhill County · 2027-01-28 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
   </entry>
 </feed>

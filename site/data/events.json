@@ -1,65 +1,6 @@
 {
- "generated": "2026-12-29T10:50:19-08:00",
+ "generated": "2026-12-30T10:27:11-08:00",
  "events": [
-  {
-   "id": "751223d8dfe3",
-   "title": "Tuesday Work Sessions",
-   "host": "Polk County",
-   "source": "polk-county",
-   "area": "countywide",
-   "county": "Polk",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-29T09:00:00-08:00",
-   "end": "2026-12-29T10:00:00-08:00",
-   "all_day": false,
-   "location": "Main Conference Room, 850 Main St",
-   "url": "https://www.polkcountyor.gov/Calendar.aspx?EID=487",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "49a334ca0b8f",
-   "title": "NO MEETING",
-   "host": "Multnomah County",
-   "source": "multnomah-county",
-   "area": "countywide",
-   "county": "Multnomah",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-29T09:30:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "",
-   "url": "https://multco.primegov.com/public/portal",
-   "agenda_url": "https://multco.primegov.com/Portal/Meeting?meetingTemplateId=574",
-   "note": "",
-   "cancelled": true
-  },
-  {
-   "id": "14292e6196f4",
-   "title": "Council work session",
-   "host": "Metro (regional government)",
-   "source": "metro",
-   "area": "countywide",
-   "county": "Multnomah",
-   "counties": [
-    "Multnomah",
-    "Washington",
-    "Clackamas"
-   ],
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-29T10:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "",
-   "url": "https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3775&GID=641&G=7309CF62-5730-456F-B280-2DEB3B0BE132",
-   "agenda_url": "https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3775_A_Council_work_session_26-12-29_Agenda.pdf",
-   "note": "",
-   "cancelled": true
-  },
   {
    "id": "48d0c09f217e",
    "title": "City Council work session (online)",
@@ -616,6 +557,24 @@
    "all_day": false,
    "location": "Charles D. Cameron Public Services Building, Auditorium",
    "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13605",
+   "agenda_url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13605",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "3e367f90d163",
+   "title": "City Council Special Meeting",
+   "host": "City of Yachats",
+   "source": "yachats",
+   "area": "Yachats",
+   "county": "Lincoln",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-05T13:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "441 Hwy 101 N., CIVIC MEETING ROOM 1, Yachats",
+   "url": "https://yachatsor.portal.civicclerk.com/event/2312/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -671,6 +630,24 @@
    "location": "CIVIC MEETING ROOM 3, 441 Hwy 101 N. , Yachats",
    "url": "https://yachatsor.portal.civicclerk.com/event/1195/overview",
    "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "46a770208d0a",
+   "title": "Urban Renewal Agency Meeting",
+   "host": "City of La Pine",
+   "source": "la-pine",
+   "area": "La Pine",
+   "county": "Deschutes",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-05T15:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "16345 6th St.",
+   "url": "https://www.lapineoregon.gov/Calendar.aspx?EID=382",
+   "agenda_url": "https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-155?html=true",
    "note": "",
    "cancelled": false
   },
@@ -798,7 +775,7 @@
    "all_day": false,
    "location": "",
    "url": "https://www.venetaoregon.gov/Calendar.aspx?EID=1252",
-   "agenda_url": "",
+   "agenda_url": "https://www.venetaoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-713",
    "note": "",
    "cancelled": false
   },
@@ -961,9 +938,11 @@
    "all_day": false,
    "location": "",
    "url": "https://boardmanor.portal.civicclerk.com/event/604/overview",
-   "agenda_url": "",
+   "agenda_url": "https://boardmanor.portal.civicclerk.com/event/604/files/agenda/1445",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 4,
+   "agenda_src": "https://boardmanor.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1445,plainText=false)"
   },
   {
    "id": "ff81d370dfc2",
@@ -1184,9 +1163,14 @@
    "all_day": false,
    "location": "",
    "url": "https://boardmanor.portal.civicclerk.com/event/605/overview",
-   "agenda_url": "",
+   "agenda_url": "https://boardmanor.portal.civicclerk.com/event/605/files/agenda/1444",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Appoint Budget Officer",
+    "Approve Budget Calendar"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "75aa335adf45",
@@ -1277,9 +1261,16 @@
    "all_day": false,
    "location": "200 City Circle Center, Boardman",
    "url": "https://boardmanor.portal.civicclerk.com/event/27/overview",
-   "agenda_url": "",
+   "agenda_url": "https://boardmanor.portal.civicclerk.com/event/27/files/agenda/1457",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Resolution 1-2027 A Resolution Approving the City Clerk's Canvassing of the Morrow County Elections of the November 3, 2026, \u200bGeneral\u2026",
+    "Oath of Office: Isavel Gonzalez, Michael Hughes, Mary Jones",
+    "Welcome City Staff"
+   ],
+   "highlights_more": 10,
+   "agenda_text": "Resolution 1-2027 A Resolution Approving the City Clerk's Canvassing of the Morrow County Elections of the November 3, 2026, \u200bGeneral\u2026 \u00b7 Oath of Office: Isavel Gonzalez, Michael Hughes, Mary Jones \u00b7 Welcome City Staff \u00b7 Morrow County School District - Boardman \u00b7 Truck Routes. Truck Parking \u00b7 Boardman Chamber of Commerce \u00b7 Boardman Community Development Association \u00b7 Election of Council President \u00b7 Update Account Signors and Custodians \u00b7 Appoint Budget Officer \u00b7 Appoint Budget Committee Term Ending 12/31/2026 (3 positions) \u00b7 Appoint Planning Commission Term Ending 12/31/2026 (2 positions) \u00b7 Appoint CREZ III Member"
   },
   {
    "id": "93c9fc9bac23",
@@ -1295,9 +1286,16 @@
    "all_day": false,
    "location": "320 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5555/overview",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5555/files/agenda/10101",
+   "note": "Crook County Board of County Commissioners will hold its scheduled Regular Session meeting on Wednesday, January 6, 2027, beginning at 9:00 AM, at the Crook County Annex Meeting Room, located at 320 NE Court Street, Prineville, OR 97754. The principal subject(s) anticipated to be discussed are: Consent Agenda: Approve Minutes; Approval of Crook County Foundation \u2013 Founding Partner Contribution of $3000.00; Approval of Order 2027-01 In the Matter of Designation of Newspapers of Record; Approval of Order 2027-02 In the Matter of Prosecution of Violations of the Crook County Outdoor Burning Ordinance. Discussion Items: Discussion and Possible Action Regarding Board Public Comment Procedures and Agenda-Specific Public Input; Sheriff's Office Staff Recognition; Consider Approval of Order 2027\u201303 In the Matter of Appointments to the Crook County Fair Board; Request for Approval of New Fiduciary Fund to allow the County to accept dollars under ORS 87.076; Extension to IGA for Septage Treatment with City of Prineville; Consider Approval of Board of Commissioners Goals and Priorities for FY28; Consider Approval of Commissioner Boards and Committee Assignments. Scheduled Appearances: County Staff. Executive Session: ORS 192.660 2(h) To consult with counsel concerning the legal rights and duties of a public body with regard to current litigation or litigation likely to be filed. Additional items may be discussed that arise too late to be included as part of this notice. For complete agenda and scheduled times, please see the website www.crookcountyor.gov. For information about adding agenda items, for information on remote attendance, or to request assistance due to disability or for assistance with language interpretation or communications aids, please contact the Crook County Administration Office at 541-447-6555 or Eric Blaine at Eric.Blaine@crookcountyor.gov. Assistance to disabled individuals or persons needing language interpretation is provided with advance notice. Join Zoom Meeting: https://crookcountyor.zoom.us/j/95426126858?pwd=U0x4bVYvK0VqZmxJNWNDeXl5TUxKQT09 Meeting ID: 954 2612 6858 Passcode: 178149",
+   "cancelled": false,
+   "highlights": [
+    "Discussion and Possible Action Regarding Board Public Comment Procedures and Agenda-Specific Public Input",
+    "Sheriff's Office Staff Recognition",
+    "Consider Approval of Order 2027\u201303 In the Matter of Appointments to the Crook County Fair Board"
+   ],
+   "highlights_more": 5,
+   "agenda_text": "Discussion and Possible Action Regarding Board Public Comment Procedures and Agenda-Specific Public Input \u00b7 Sheriff's Office Staff Recognition \u00b7 Consider Approval of Order 2027\u201303 In the Matter of Appointments to the Crook County Fair Board \u00b7 Request for Approval of New Fiduciary Fund to allow the County to accept dollars under ORS 87.076 \u00b7 Extension to IGA for Septage Treatment with City of Prineville \u00b7 Consider Approval of Board of Commissioners Goals and Priorities for FY28 \u00b7 Consider Approval of Commissioner Boards and Committee Assignments \u00b7 ORS 192.660 2(h) To consult with counsel concerning the legal rights and duties of a public body with regard to current litigation or\u2026"
   },
   {
    "id": "935049f46608",
@@ -1367,7 +1365,7 @@
    "all_day": false,
    "location": "Virtual",
    "url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13795",
-   "agenda_url": "",
+   "agenda_url": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=13795",
    "note": "",
    "cancelled": false
   },
@@ -1460,6 +1458,24 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "c3e0d84167bc",
+   "title": "Planning Commission Meeting CANCELLED",
+   "host": "City of La Pine",
+   "source": "la-pine",
+   "area": "La Pine",
+   "county": "Deschutes",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-06T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "16345 6th St.",
+   "url": "https://www.lapineoregon.gov/Calendar.aspx?EID=383",
+   "agenda_url": "https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01062027-156?html=true",
+   "note": "",
+   "cancelled": true
   },
   {
    "id": "e50aa96f0f86",
@@ -1987,11 +2003,11 @@
    "start": "2027-01-07T14:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats",
+   "location": "",
    "url": "https://yachatsor.portal.civicclerk.com/event/2288/overview",
    "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "note": "CANCELED, CANCELED, CANCELED",
+   "cancelled": true
   },
   {
    "id": "eb74380774e1",
@@ -2193,6 +2209,24 @@
    "all_day": false,
    "location": "Council Chambers, 101 NW A St.",
    "url": "https://www.grantspassoregon.gov/Calendar.aspx?EID=5667",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "0e49fbdcc6eb",
+   "title": "Public Advisory Committee - Balancing Working Lands and Energy",
+   "host": "Crook County",
+   "source": "crook-county",
+   "area": "countywide",
+   "county": "Crook",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-11T13:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "8404 SW Reif Rd, Powell Butte",
+   "url": "https://crookcoor.portal.civicclerk.com/event/5599/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -3747,9 +3781,16 @@
    "all_day": false,
    "location": "320 NE Court Street, Prineville",
    "url": "https://crookcoor.portal.civicclerk.com/event/5577/overview",
-   "agenda_url": "",
+   "agenda_url": "https://crookcoor.portal.civicclerk.com/event/5577/files/agenda/10095",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Yearly Chair and Vice Chair Elections",
+    "Planning Department Work Plan",
+    "Decision List Adoption per CCC 18.172.015(2)"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "Yearly Chair and Vice Chair Elections \u00b7 Planning Department Work Plan \u00b7 Decision List Adoption per CCC 18.172.015(2) \u00b7 Home Occupations, Accessory Dwelling Units, Agricultural/Equine Exempt Structures, and Farm Stores \u00b7 Community Development Updates"
   },
   {
    "id": "23d6445fece9",
@@ -3802,6 +3843,24 @@
    "location": "Museum Meeting Room",
    "url": "https://independenceor.portal.civicclerk.com/event/2277/overview",
    "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "9796641bb76a",
+   "title": "City Council Regular Meeting",
+   "host": "City of La Pine",
+   "source": "la-pine",
+   "area": "La Pine",
+   "county": "Deschutes",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-13T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "16345 6th St.",
+   "url": "https://www.lapineoregon.gov/Calendar.aspx?EID=384",
+   "agenda_url": "https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01132027-153?html=true",
    "note": "",
    "cancelled": false
   },
@@ -5021,7 +5080,7 @@
    "start": "2027-01-19T17:00:00-08:00",
    "end": "2027-01-19T18:30:00-08:00",
    "all_day": false,
-   "location": "Event meeting format Online Pagination Current page 1 Page 2 Page 3 Page 4 Page 5 \u2026 Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"Z3P3317HsKILYKWRBBCbNA\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb\"}}",
+   "location": "Event meeting format Online Pagination Current page 1 Page 2 Page 3 Page 4 Page 5 \u2026 Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"e_X7VlbVd-eTpFGhWFXpzg\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb\"}}",
    "url": "https://www.oregonmetro.gov/events/public-engagement-review-committee-meeting-2027-01-19",
    "agenda_url": "",
    "note": "Online and in person",
@@ -5572,24 +5631,6 @@
    "regular": true
   },
   {
-   "id": "2b4a60befd17",
-   "title": "City Council Meeting",
-   "host": "City of Yachats",
-   "source": "yachats",
-   "area": "Yachats",
-   "county": "Lincoln",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-20T13:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "441 Hwy 101 N., Civic Meeting Room 1, Yachats",
-   "url": "https://yachatsor.portal.civicclerk.com/event/1023/overview",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "ba9d3bb87e68",
    "title": "Finance and Governance Committee of the Whole Meeting",
    "host": "City of Portland",
@@ -5735,6 +5776,24 @@
    "location": "Community Center, 59 Winburn Way",
    "url": "https://ashlandor.portal.civicclerk.com/event/1634/overview",
    "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "1866926c334a",
+   "title": "Planning Commission Meeting",
+   "host": "City of La Pine",
+   "source": "la-pine",
+   "area": "La Pine",
+   "county": "Deschutes",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-20T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "16345 6th St.",
+   "url": "https://www.lapineoregon.gov/Calendar.aspx?EID=385",
+   "agenda_url": "https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01202027-157?html=true",
    "note": "",
    "cancelled": false
   },
@@ -6290,6 +6349,24 @@
    "all_day": false,
    "location": "City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)",
    "url": "https://www.portland.gov/auditor/council-clerk/events/2027/1/21/city-council-work-session",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "dff8a9976895",
+   "title": "City Council Meeting",
+   "host": "City of Yachats",
+   "source": "yachats",
+   "area": "Yachats",
+   "county": "Lincoln",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-21T13:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "441 Hwy 101 N., Civic Meeting Room 1, Yachats",
+   "url": "https://yachatsor.portal.civicclerk.com/event/1023/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -7856,6 +7933,24 @@
    "cancelled": false
   },
   {
+   "id": "7899f5519874",
+   "title": "City Council Regular Meeting",
+   "host": "City of La Pine",
+   "source": "la-pine",
+   "area": "La Pine",
+   "county": "Deschutes",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-27T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "16345 6th St.",
+   "url": "https://www.lapineoregon.gov/Calendar.aspx?EID=386",
+   "agenda_url": "https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01272027-154?html=true",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "44430b126350",
    "title": "Citizenship Class (Mission: Citizen)",
    "host": "Washington County Cooperative Library Services",
@@ -8228,7 +8323,7 @@
    "start": "2027-01-28T14:00:00-08:00",
    "end": "2027-01-28T16:00:00-08:00",
    "all_day": false,
-   "location": "Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Current page 2 Page 3 Page 4 Page 5 \u2026 Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"page\":\"1\",\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"S3oOykxyJoRaiEA9WYRYJw\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb\"}}",
+   "location": "Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Current page 2 Page 3 Page 4 Page 5 \u2026 Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"page\":\"1\",\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"x8Hh61_noyuxjp2ZyPYXRQ\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb\"}}",
    "url": "https://www.oregonmetro.gov/events/regional-waste-advisory-committee-meeting-2027-01-28",
    "agenda_url": "",
    "note": "Online and in person",
@@ -12242,7 +12337,7 @@
    "start": "2027-02-16T10:00:00-08:00",
    "end": "2027-02-16T13:00:00-08:00",
    "all_day": false,
-   "location": "Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Page 2 Current page 3 Page 4 Page 5 \u2026 Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"page\":\"2\",\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"Q2Gxz7-nJ-_EdVqFnCd62g\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb\"}}",
+   "location": "Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Page 2 Current page 3 Page 4 Page 5 \u2026 Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place\u2014and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube \u00a9 Oregon Metro. All rights reserved. {\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/661\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"en\",\"currentQuery\":{\"page\":\"2\",\"type\":{\"226\":\"226\"}}},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"gtag\":{\"tagId\":\"\",\"consentMode\":false,\"otherIds\":[],\"events\":[],\"additionalConfigInfo\":[]},\"gtm\":{\"tagId\":null,\"settings\":{\"data_layer\":\"dataLayer\",\"include_classes\":false,\"allowlist_classes\":\"\",\"blocklist_classes\":\"\",\"include_environment\":false,\"environment_id\":\"\",\"environment_token\":\"\"},\"tagIds\":[\"GTM-M59SJM\"]},\"clientside_validation_jquery\":{\"validate_all_ajax_forms\":2,\"force_validate_on_blur\":false,\"force_html5_validation\":false,\"messages\":{\"required\":\"This field is required.\",\"remote\":\"Please fix this field.\",\"email\":\"Please enter a valid email address.\",\"url\":\"Please enter a valid URL.\",\"date\":\"Please enter a valid date.\",\"dateISO\":\"Please enter a valid date (ISO).\",\"number\":\"Please enter a valid number.\",\"digits\":\"Please enter only digits.\",\"equalTo\":\"Please enter the same value again.\",\"maxlength\":\"Please enter no more than {0} characters.\",\"minlength\":\"Please enter at least {0} characters.\",\"rangelength\":\"Please enter a value between {0} and {1} characters long.\",\"range\":\"Please enter a value between {0} and {1}.\",\"max\":\"Please enter a value less than or equal to {0}.\",\"min\":\"Please enter a value greater than or equal to {0}.\",\"step\":\"Please enter a multiple of {0}.\"}},\"minima\":{\"backToTop\":{\"pageThreshold\":4,\"targetElementQuery\":\"#footer\"},\"components_directory\":\"\\/libraries\\/minima-components\",\"image_path\":\"\\/\\/libraries\\/minima-components\\/images\\/\"},\"janeway\":{\"components_directory\":\"\\/themes\\/custom\\/janeway\\/\",\"image_path\":\"\\/themes\\/custom\\/janeway\\/images\\/\"},\"csp\":{\"nonce\":\"MVdD8FQYUBsxzzKigQFoPg\"},\"ajaxTrustedUrl\":{\"\\/events\":true},\"ckeditor5Premium\":{\"isMediaInstalled\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb\"}}",
    "url": "https://www.oregonmetro.gov/events/metro-council-work-session-2027-02-16",
    "agenda_url": "",
    "note": "Online and in person",
@@ -13723,6 +13818,24 @@
    "cancelled": false
   },
   {
+   "id": "07894b329962",
+   "title": "Elephant and Piggie Party with Beaverton Civic Theatre",
+   "host": "Washington County Cooperative Library Services",
+   "source": "wccls",
+   "area": "Beaverton",
+   "county": "Washington",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-02-21T14:00:00-08:00",
+   "end": "2027-02-21T15:00:00-08:00",
+   "all_day": false,
+   "location": "Beaverton City Library, 12375 SW Fifth St, Beaverton",
+   "url": "https://wccls.bibliocommons.com/events/6b343fee357d162f6abf8cf8",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "97e9bc79706b",
    "title": "Woodburn City Council Meeting",
    "host": "City of Woodburn",
@@ -14900,7 +15013,7 @@
   },
   {
    "id": "5e8f8120637d",
-   "title": "City Council Work Session",
+   "title": "City Council Work Session/URA Meeting",
    "host": "City of Toledo",
    "source": "toledo",
    "area": "Toledo",

@@ -4,8 +4,176 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-29T10:50:19-08:00</updated>
+  <updated>2026-12-30T10:27:11-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:07894b329962:new</id>
+    <title>New meeting: Elephant and Piggie Party with Beaverton Civic Theatre (2027-02-21 14:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b343fee357d162f6abf8cf8"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-21 14:00 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7899f5519874:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-27 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=386"/>
+    <summary>City of La Pine · 2027-01-27 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7899f5519874:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2027-01-27 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01272027-154?html=true"/>
+    <summary>City of La Pine · 2027-01-27 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:dff8a9976895:new</id>
+    <title>New meeting: City Council Meeting (2027-01-21 13:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/1023/overview"/>
+    <summary>City of Yachats · 2027-01-21 13:00 (PT) · 441 Hwy 101 N., Civic Meeting Room 1, Yachats</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1866926c334a:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-20 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=385"/>
+    <summary>City of La Pine · 2027-01-20 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1866926c334a:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2027-01-20 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01202027-157?html=true"/>
+    <summary>City of La Pine · 2027-01-20 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9796641bb76a:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-13 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=384"/>
+    <summary>City of La Pine · 2027-01-13 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9796641bb76a:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2027-01-13 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01132027-153?html=true"/>
+    <summary>City of La Pine · 2027-01-13 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46ac6fd64411:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting 2nd Wednesday (2027-01-13 16:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5577/files/agenda/10095"/>
+    <summary>Crook County · 2027-01-13 16:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Yearly Chair and Vice Chair Elections; Planning Department Work Plan; Decision List Adoption per CCC 18.172.015(2)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0e49fbdcc6eb:new</id>
+    <title>New meeting: Public Advisory Committee - Balancing Working Lands and Energy (2027-01-11 13:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5599/overview"/>
+    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6a03844b3244:cancelled</id>
+    <title>Cancelled: Planning Commission Work Session (2027-01-07 14:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/2288/overview"/>
+    <summary>City of Yachats · 2027-01-07 14:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c3e0d84167bc:new</id>
+    <title>New meeting: Planning Commission Meeting CANCELLED (2027-01-06 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=383"/>
+    <summary>City of La Pine · 2027-01-06 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c3e0d84167bc:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting CANCELLED (2027-01-06 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01062027-156?html=true"/>
+    <summary>City of La Pine · 2027-01-06 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c3e0d84167bc:cancelled</id>
+    <title>Cancelled: Planning Commission Meeting CANCELLED (2027-01-06 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=383"/>
+    <summary>City of La Pine · 2027-01-06 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1a651bd885be:agenda</id>
+    <title>Agenda posted: Developmental Disabilities Council (2027-01-06 10:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13795"/>
+    <summary>Washington County · 2027-01-06 10:00 (PT) · Virtual</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:93c9fc9bac23:agenda</id>
+    <title>Agenda posted: Board of Commissioners Regular Session Meeting (2027-01-06 09:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5555/files/agenda/10101"/>
+    <summary>Crook County · 2027-01-06 09:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Discussion and Possible Action Regarding Board Public Comment Procedures and Agenda-Specific Public Input; Sheriff's Office Staff Recognition; Consider Approval of Order 2027–03 In the Matter of Appointments to the Crook County Fair Board</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cedff65ed3cd:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-05 19:05)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/27/files/agenda/1457"/>
+    <summary>City of Boardman · 2027-01-05 19:05 (PT) · 200 City Circle Center, Boardman · On the agenda: Resolution 1-2027 A Resolution Approving the City Clerk's Canvassing of the Morrow County Elections of the November 3, 2026, ​General…; Oath of Office: Isavel Gonzalez, Michael Hughes, Mary Jones; Welcome City Staff</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6565ed2c407f:agenda</id>
+    <title>Agenda posted: Urban Renewal Agency Meeting (2027-01-05 19:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/605/files/agenda/1444"/>
+    <summary>City of Boardman · 2027-01-05 19:00 (PT) · On the agenda: Appoint Budget Officer; Approve Budget Calendar</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9eba5e8da817:agenda</id>
+    <title>Agenda posted: City Council Workshop Joint w/ Planning Commission (2027-01-05 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/604/files/agenda/1445"/>
+    <summary>City of Boardman · 2027-01-05 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:54d6563ca586:agenda</id>
+    <title>Agenda posted: Park Board Meeting (2027-01-05 16:15)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-713"/>
+    <summary>City of Veneta · 2027-01-05 16:15 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46a770208d0a:new</id>
+    <title>New meeting: Urban Renewal Agency Meeting (2027-01-05 15:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=382"/>
+    <summary>City of La Pine · 2027-01-05 15:00 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46a770208d0a:agenda</id>
+    <title>Agenda posted: Urban Renewal Agency Meeting (2027-01-05 15:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-155?html=true"/>
+    <summary>City of La Pine · 2027-01-05 15:00 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3e367f90d163:new</id>
+    <title>New meeting: City Council Special Meeting (2027-01-05 13:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/2312/overview"/>
+    <summary>City of Yachats · 2027-01-05 13:00 (PT) · 441 Hwy 101 N., CIVIC MEETING ROOM 1, Yachats</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0e3a79e09621:agenda</id>
+    <title>Agenda posted: Board of County Commissioners (BCC) (2027-01-05 10:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13605"/>
+    <summary>Washington County · 2027-01-05 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:8f68c4e87a69:new</id>
     <title>New meeting: Citizenship Class (SOAR) (2027-02-27 11:00)</title>
@@ -204,7 +372,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:5e8f8120637d:new</id>
-    <title>New meeting: City Council Work Session (2027-02-24 18:00)</title>
+    <title>New meeting: City Council Work Session/URA Meeting (2027-02-24 18:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
     <link href="https://toledoor.portal.civicclerk.com/event/135/overview"/>
     <summary>City of Toledo · 2027-02-24 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>
@@ -560,32 +728,11 @@
     <summary>City of Lebanon · 2026-12-30 12:00 (PT) · 55 Academy Street, Lebanon · On the agenda: Councilor Eligibility Review</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:14292e6196f4:new</id>
-    <title>New meeting: Council work session (2026-12-29 10:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3775&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-29 10:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:14292e6196f4:agenda</id>
-    <title>Agenda posted: Council work session (2026-12-29 10:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar1.com/oregonmetro/meetings/2026/12/3775_A_Council_work_session_26-12-29_Agenda.pdf"/>
-    <summary>Metro (regional government) · 2026-12-29 10:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:14292e6196f4:cancelled</id>
-    <title>Cancelled: Council work session (2026-12-29 10:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://oregonmetro.legistar.com/MeetingDetail.aspx?LEGID=3775&amp;GID=641&amp;G=7309CF62-5730-456F-B280-2DEB3B0BE132"/>
-    <summary>Metro (regional government) · 2026-12-29 10:00 (PT)</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:a8dacdc59afb:new</id>
     <title>New meeting: Metro Council work session (2027-02-16 10:00)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://www.oregonmetro.gov/events/metro-council-work-session-2027-02-16"/>
-    <summary>Metro (regional government) · 2027-02-16 10:00 (PT) · Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Page 2 Current page 3 Page 4 Page 5 … Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place—and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube © Oregon Metro. All rights reserved. {&quot;path&quot;:{&quot;baseUrl&quot;:&quot;\/&quot;,&quot;pathPrefix&quot;:&quot;&quot;,&quot;currentPath&quot;:&quot;node\/661&quot;,&quot;currentPathIsAdmin&quot;:false,&quot;isFront&quot;:false,&quot;currentLanguage&quot;:&quot;en&quot;,&quot;currentQuery&quot;:{&quot;page&quot;:&quot;2&quot;,&quot;type&quot;:{&quot;226&quot;:&quot;226&quot;}}},&quot;pluralDelimiter&quot;:&quot;\u0003&quot;,&quot;suppressDeprecationErrors&quot;:true,&quot;gtag&quot;:{&quot;tagId&quot;:&quot;&quot;,&quot;consentMode&quot;:false,&quot;otherIds&quot;:[],&quot;events&quot;:[],&quot;additionalConfigInfo&quot;:[]},&quot;gtm&quot;:{&quot;tagId&quot;:null,&quot;settings&quot;:{&quot;data_layer&quot;:&quot;dataLayer&quot;,&quot;include_classes&quot;:false,&quot;allowlist_classes&quot;:&quot;&quot;,&quot;blocklist_classes&quot;:&quot;&quot;,&quot;include_environment&quot;:false,&quot;environment_id&quot;:&quot;&quot;,&quot;environment_token&quot;:&quot;&quot;},&quot;tagIds&quot;:[&quot;GTM-M59SJM&quot;]},&quot;clientside_validation_jquery&quot;:{&quot;validate_all_ajax_forms&quot;:2,&quot;force_validate_on_blur&quot;:false,&quot;force_html5_validation&quot;:false,&quot;messages&quot;:{&quot;required&quot;:&quot;This field is required.&quot;,&quot;remote&quot;:&quot;Please fix this field.&quot;,&quot;email&quot;:&quot;Please enter a valid email address.&quot;,&quot;url&quot;:&quot;Please enter a valid URL.&quot;,&quot;date&quot;:&quot;Please enter a valid date.&quot;,&quot;dateISO&quot;:&quot;Please enter a valid date (ISO).&quot;,&quot;number&quot;:&quot;Please enter a valid number.&quot;,&quot;digits&quot;:&quot;Please enter only digits.&quot;,&quot;equalTo&quot;:&quot;Please enter the same value again.&quot;,&quot;maxlength&quot;:&quot;Please enter no more than {0} characters.&quot;,&quot;minlength&quot;:&quot;Please enter at least {0} characters.&quot;,&quot;rangelength&quot;:&quot;Please enter a value between {0} and {1} characters long.&quot;,&quot;range&quot;:&quot;Please enter a value between {0} and {1}.&quot;,&quot;max&quot;:&quot;Please enter a value less than or equal to {0}.&quot;,&quot;min&quot;:&quot;Please enter a value greater than or equal to {0}.&quot;,&quot;step&quot;:&quot;Please enter a multiple of {0}.&quot;}},&quot;minima&quot;:{&quot;backToTop&quot;:{&quot;pageThreshold&quot;:4,&quot;targetElementQuery&quot;:&quot;#footer&quot;},&quot;components_directory&quot;:&quot;\/libraries\/minima-components&quot;,&quot;image_path&quot;:&quot;\/\/libraries\/minima-components\/images\/&quot;},&quot;janeway&quot;:{&quot;components_directory&quot;:&quot;\/themes\/custom\/janeway\/&quot;,&quot;image_path&quot;:&quot;\/themes\/custom\/janeway\/images\/&quot;},&quot;csp&quot;:{&quot;nonce&quot;:&quot;Q2Gxz7-nJ-_EdVqFnCd62g&quot;},&quot;ajaxTrustedUrl&quot;:{&quot;\/events&quot;:true},&quot;ckeditor5Premium&quot;:{&quot;isMediaInstalled&quot;:true},&quot;user&quot;:{&quot;uid&quot;:0,&quot;permissionsHash&quot;:&quot;47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb&quot;}}</summary>
+    <summary>Metro (regional government) · 2027-02-16 10:00 (PT) · Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Page 2 Current page 3 Page 4 Page 5 … Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place—and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube © Oregon Metro. All rights reserved. {&quot;path&quot;:{&quot;baseUrl&quot;:&quot;\/&quot;,&quot;pathPrefix&quot;:&quot;&quot;,&quot;currentPath&quot;:&quot;node\/661&quot;,&quot;currentPathIsAdmin&quot;:false,&quot;isFront&quot;:false,&quot;currentLanguage&quot;:&quot;en&quot;,&quot;currentQuery&quot;:{&quot;page&quot;:&quot;2&quot;,&quot;type&quot;:{&quot;226&quot;:&quot;226&quot;}}},&quot;pluralDelimiter&quot;:&quot;\u0003&quot;,&quot;suppressDeprecationErrors&quot;:true,&quot;gtag&quot;:{&quot;tagId&quot;:&quot;&quot;,&quot;consentMode&quot;:false,&quot;otherIds&quot;:[],&quot;events&quot;:[],&quot;additionalConfigInfo&quot;:[]},&quot;gtm&quot;:{&quot;tagId&quot;:null,&quot;settings&quot;:{&quot;data_layer&quot;:&quot;dataLayer&quot;,&quot;include_classes&quot;:false,&quot;allowlist_classes&quot;:&quot;&quot;,&quot;blocklist_classes&quot;:&quot;&quot;,&quot;include_environment&quot;:false,&quot;environment_id&quot;:&quot;&quot;,&quot;environment_token&quot;:&quot;&quot;},&quot;tagIds&quot;:[&quot;GTM-M59SJM&quot;]},&quot;clientside_validation_jquery&quot;:{&quot;validate_all_ajax_forms&quot;:2,&quot;force_validate_on_blur&quot;:false,&quot;force_html5_validation&quot;:false,&quot;messages&quot;:{&quot;required&quot;:&quot;This field is required.&quot;,&quot;remote&quot;:&quot;Please fix this field.&quot;,&quot;email&quot;:&quot;Please enter a valid email address.&quot;,&quot;url&quot;:&quot;Please enter a valid URL.&quot;,&quot;date&quot;:&quot;Please enter a valid date.&quot;,&quot;dateISO&quot;:&quot;Please enter a valid date (ISO).&quot;,&quot;number&quot;:&quot;Please enter a valid number.&quot;,&quot;digits&quot;:&quot;Please enter only digits.&quot;,&quot;equalTo&quot;:&quot;Please enter the same value again.&quot;,&quot;maxlength&quot;:&quot;Please enter no more than {0} characters.&quot;,&quot;minlength&quot;:&quot;Please enter at least {0} characters.&quot;,&quot;rangelength&quot;:&quot;Please enter a value between {0} and {1} characters long.&quot;,&quot;range&quot;:&quot;Please enter a value between {0} and {1}.&quot;,&quot;max&quot;:&quot;Please enter a value less than or equal to {0}.&quot;,&quot;min&quot;:&quot;Please enter a value greater than or equal to {0}.&quot;,&quot;step&quot;:&quot;Please enter a multiple of {0}.&quot;}},&quot;minima&quot;:{&quot;backToTop&quot;:{&quot;pageThreshold&quot;:4,&quot;targetElementQuery&quot;:&quot;#footer&quot;},&quot;components_directory&quot;:&quot;\/libraries\/minima-components&quot;,&quot;image_path&quot;:&quot;\/\/libraries\/minima-components\/images\/&quot;},&quot;janeway&quot;:{&quot;components_directory&quot;:&quot;\/themes\/custom\/janeway\/&quot;,&quot;image_path&quot;:&quot;\/themes\/custom\/janeway\/images\/&quot;},&quot;csp&quot;:{&quot;nonce&quot;:&quot;MVdD8FQYUBsxzzKigQFoPg&quot;},&quot;ajaxTrustedUrl&quot;:{&quot;\/events&quot;:true},&quot;ckeditor5Premium&quot;:{&quot;isMediaInstalled&quot;:true},&quot;user&quot;:{&quot;uid&quot;:0,&quot;permissionsHash&quot;:&quot;47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb&quot;}}</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:28d7151a1c96:new</id>
@@ -810,27 +957,6 @@
     <updated>2026-12-21T12:00:00Z</updated>
     <link href="https://multco.primegov.com/public/portal"/>
     <summary>Multnomah County · 2026-12-31 09:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:49a334ca0b8f:new</id>
-    <title>New meeting: NO MEETING (2026-12-29 09:30)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://multco.primegov.com/public/portal"/>
-    <summary>Multnomah County · 2026-12-29 09:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:49a334ca0b8f:agenda</id>
-    <title>Agenda posted: NO MEETING (2026-12-29 09:30)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://multco.primegov.com/Portal/Meeting?meetingTemplateId=574"/>
-    <summary>Multnomah County · 2026-12-29 09:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:49a334ca0b8f:cancelled</id>
-    <title>Cancelled: NO MEETING (2026-12-29 09:30)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://multco.primegov.com/public/portal"/>
-    <summary>Multnomah County · 2026-12-29 09:30 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:85053145d8d6:new</id>
@@ -1211,13 +1337,6 @@
     <summary>Polk County · 2027-01-05 09:00 (PT) · Main Conference Room, 850 Main St</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:751223d8dfe3:new</id>
-    <title>New meeting: Tuesday Work Sessions (2026-12-29 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=487"/>
-    <summary>Polk County · 2026-12-29 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
     <title>New meeting: Library Board Meeting (2027-02-16 19:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
@@ -1286,124 +1405,5 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5574/overview"/>
     <summary>Crook County · 2027-02-16 14:00 (PT) · 320 NE Court Street, Prineville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ef385d6d61ff:new</id>
-    <title>New meeting: Planning Commission Regular Meeting (2027-02-16 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/2295/overview"/>
-    <summary>City of Yachats · 2027-02-16 14:00 (PT) · CIVIC MEETING ROOM 1, 441 Hwy 101 N. , Yachats</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fcb45f002ba3:new</id>
-    <title>New meeting: City Council Work Session Meeting (2027-02-16 12:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.jacksonvilleor.us/Calendar.aspx?EID=3304"/>
-    <summary>City of Jacksonville · 2027-02-16 12:00 (PT) · City Hall Assembly Room, 206 N Fifth St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:09aff9028b4d:new</id>
-    <title>New meeting: Board of County Commissioners (BCC) (2027-02-16 10:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13646"/>
-    <summary>Washington County · 2027-02-16 10:00 (PT) · Charles D. Cameron Public Services Building, Auditorium</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e218febbac06:new</id>
-    <title>New meeting: BCC Work Session (2027-02-16 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13645"/>
-    <summary>Washington County · 2027-02-16 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:9ae5925555c3:new</id>
-    <title>New meeting: David Douglas School Board Meeting (2027-02-11 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.ddouglas.k12.or.us/events/"/>
-    <summary>David Douglas School District · 2027-02-11 18:00 (PT) · David Douglas High School - South Building, 1500 SE 130th Ave, Portland, OR 97233, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:5cd35a795c47:new</id>
-    <title>New meeting: Future Vision Commission meeting (2027-02-11 16:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/future-vision-commission-meeting-2027-02-11"/>
-    <summary>Metro (regional government) · 2027-02-11 16:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3c8641fec4c2:new</id>
-    <title>New meeting: City Council Executive Session (2027-02-11 14:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/11/city-council-executive-session-0"/>
-    <summary>City of Portland · 2027-02-11 14:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d3fdc380bb8d:new</id>
-    <title>New meeting: Supportive Housing Services Regional Policy and Oversight Committee meeting (2027-02-10 15:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/supportive-housing-services-regional-policy-and-oversight-committee-meeting-2027-02-10"/>
-    <summary>Metro (regional government) · 2027-02-10 15:00 (PT) · Event meeting format Online and in person Metro Regional Center</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:200f3da51769:new</id>
-    <title>New meeting: City Council Work Session (2027-02-10 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/10/city-council-work-session"/>
-    <summary>City of Portland · 2027-02-10 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a5bb090b23b3:new</id>
-    <title>New meeting: TransPort subcommittee meeting of the Transportation Policy Alternatives Committee (2027-02-10 13:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/transport-subcommittee-meeting-transportation-policy-alternatives-committee-2027-02-10"/>
-    <summary>Metro (regional government) · 2027-02-10 13:00 (PT) · Event meeting format Online</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:85ea4fe149fe:new</id>
-    <title>New meeting: City Council Meeting (2027-02-10 09:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/10/city-council-meeting"/>
-    <summary>City of Portland · 2027-02-10 09:30 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:a926db716072:new</id>
-    <title>New meeting: Transit-Oriented Development Steering Committee meeting (2027-02-09 15:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/transit-oriented-development-steering-committee-meeting-2027-02-09"/>
-    <summary>Metro (regional government) · 2027-02-09 15:00 (PT) · Event meeting format Online</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b3cc3e256c99:new</id>
-    <title>New meeting: City Council Work Session (2027-02-09 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/9/city-council-work-session"/>
-    <summary>City of Portland · 2027-02-09 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fd31ba2fd136:new</id>
-    <title>New meeting: Supportive Housing Services Regional Policy and Oversight Committee annual regional report subcommittee meeting (2027-02-08 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/supportive-housing-services-regional-policy-and-oversight-committee-annual-regional-report-1"/>
-    <summary>Metro (regional government) · 2027-02-08 14:00 (PT) · Event meeting format Online</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:46ccdb5c51ce:new</id>
-    <title>New meeting: Washington County Coordinating Committee (WCCC) (2027-02-08 11:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13768"/>
-    <summary>Washington County · 2027-02-08 11:30 (PT) · Zoom</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:b231a166dd65:new</id>
-    <title>New meeting: Transportation Policy Alternatives Committee meeting (2027-02-05 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/transportation-policy-alternatives-committee-meeting-2027-02-05"/>
-    <summary>Metro (regional government) · 2027-02-05 09:00 (PT) · Event meeting format Online</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:01c7b0dd1be7:new</id>
-    <title>New meeting: City Council Meeting (2027-02-04 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.portland.gov/auditor/council-clerk/events/2027/2/4/city-council-meeting-tentative"/>
-    <summary>City of Portland · 2027-02-04 14:00 (PT) · City Hall, Council Chambers, 1221 SW Fourth Avenue, Portland (and online)</summary>
   </entry>
 </feed>

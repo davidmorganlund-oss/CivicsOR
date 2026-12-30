@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-29T10:50:19-08:00</updated>
+  <updated>2026-12-30T10:27:11-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:46ac6fd64411:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting 2nd Wednesday (2027-01-13 16:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5577/files/agenda/10095"/>
+    <summary>Crook County · 2027-01-13 16:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Yearly Chair and Vice Chair Elections; Planning Department Work Plan; Decision List Adoption per CCC 18.172.015(2)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0e49fbdcc6eb:new</id>
+    <title>New meeting: Public Advisory Committee - Balancing Working Lands and Energy (2027-01-11 13:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5599/overview"/>
+    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:93c9fc9bac23:agenda</id>
+    <title>Agenda posted: Board of Commissioners Regular Session Meeting (2027-01-06 09:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5555/files/agenda/10101"/>
+    <summary>Crook County · 2027-01-06 09:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Discussion and Possible Action Regarding Board Public Comment Procedures and Agenda-Specific Public Input; Sheriff's Office Staff Recognition; Consider Approval of Order 2027–03 In the Matter of Appointments to the Crook County Fair Board</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:e3fd4896f63d:new</id>
     <title>New meeting: Planning Commission Meeting 4th Wednesday (2027-02-24 16:00)</title>
@@ -74,7 +95,7 @@
     <title>New meeting: Planning Commission Meeting 2nd Wednesday (2027-01-13 16:00)</title>
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5577/overview"/>
-    <summary>Crook County · 2027-01-13 16:00 (PT) · 320 NE Court Street, Prineville</summary>
+    <summary>Crook County · 2027-01-13 16:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Yearly Chair and Vice Chair Elections; Planning Department Work Plan; Decision List Adoption per CCC 18.172.015(2)</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:e778a827456f:new</id>

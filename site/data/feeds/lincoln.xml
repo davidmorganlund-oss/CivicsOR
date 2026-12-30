@@ -4,11 +4,32 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-29T10:50:19-08:00</updated>
+  <updated>2026-12-30T10:27:11-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
   <entry>
+    <id>tag:civicsor.org,2026:dff8a9976895:new</id>
+    <title>New meeting: City Council Meeting (2027-01-21 13:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/1023/overview"/>
+    <summary>City of Yachats · 2027-01-21 13:00 (PT) · 441 Hwy 101 N., Civic Meeting Room 1, Yachats</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6a03844b3244:cancelled</id>
+    <title>Cancelled: Planning Commission Work Session (2027-01-07 14:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/2288/overview"/>
+    <summary>City of Yachats · 2027-01-07 14:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3e367f90d163:new</id>
+    <title>New meeting: City Council Special Meeting (2027-01-05 13:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/2312/overview"/>
+    <summary>City of Yachats · 2027-01-05 13:00 (PT) · 441 Hwy 101 N., CIVIC MEETING ROOM 1, Yachats</summary>
+  </entry>
+  <entry>
     <id>tag:civicsor.org,2026:5e8f8120637d:new</id>
-    <title>New meeting: City Council Work Session (2027-02-24 18:00)</title>
+    <title>New meeting: City Council Work Session/URA Meeting (2027-02-24 18:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
     <link href="https://toledoor.portal.civicclerk.com/event/135/overview"/>
     <summary>City of Toledo · 2027-02-24 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo</summary>

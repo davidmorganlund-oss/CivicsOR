@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-29T10:50:19-08:00</updated>
+  <updated>2026-12-30T10:27:11-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:cedff65ed3cd:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-05 19:05)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/27/files/agenda/1457"/>
+    <summary>City of Boardman · 2027-01-05 19:05 (PT) · 200 City Circle Center, Boardman · On the agenda: Resolution 1-2027 A Resolution Approving the City Clerk's Canvassing of the Morrow County Elections of the November 3, 2026, ​General…; Oath of Office: Isavel Gonzalez, Michael Hughes, Mary Jones; Welcome City Staff</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6565ed2c407f:agenda</id>
+    <title>Agenda posted: Urban Renewal Agency Meeting (2027-01-05 19:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/605/files/agenda/1444"/>
+    <summary>City of Boardman · 2027-01-05 19:00 (PT) · On the agenda: Appoint Budget Officer; Approve Budget Calendar</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9eba5e8da817:agenda</id>
+    <title>Agenda posted: City Council Workshop Joint w/ Planning Commission (2027-01-05 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://boardmanor.portal.civicclerk.com/event/604/files/agenda/1445"/>
+    <summary>City of Boardman · 2027-01-05 18:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:a9f677a22b79:new</id>
     <title>New meeting: Planning Commission Meeting (2027-01-21 18:00)</title>

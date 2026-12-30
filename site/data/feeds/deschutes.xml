@@ -4,8 +4,85 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-29T10:50:19-08:00</updated>
+  <updated>2026-12-30T10:27:11-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:7899f5519874:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-27 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=386"/>
+    <summary>City of La Pine · 2027-01-27 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:7899f5519874:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2027-01-27 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01272027-154?html=true"/>
+    <summary>City of La Pine · 2027-01-27 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1866926c334a:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-20 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=385"/>
+    <summary>City of La Pine · 2027-01-20 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1866926c334a:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2027-01-20 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01202027-157?html=true"/>
+    <summary>City of La Pine · 2027-01-20 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9796641bb76a:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-13 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=384"/>
+    <summary>City of La Pine · 2027-01-13 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9796641bb76a:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2027-01-13 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01132027-153?html=true"/>
+    <summary>City of La Pine · 2027-01-13 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c3e0d84167bc:new</id>
+    <title>New meeting: Planning Commission Meeting CANCELLED (2027-01-06 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=383"/>
+    <summary>City of La Pine · 2027-01-06 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c3e0d84167bc:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting CANCELLED (2027-01-06 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01062027-156?html=true"/>
+    <summary>City of La Pine · 2027-01-06 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:c3e0d84167bc:cancelled</id>
+    <title>Cancelled: Planning Commission Meeting CANCELLED (2027-01-06 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=383"/>
+    <summary>City of La Pine · 2027-01-06 17:30 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46a770208d0a:new</id>
+    <title>New meeting: Urban Renewal Agency Meeting (2027-01-05 15:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/Calendar.aspx?EID=382"/>
+    <summary>City of La Pine · 2027-01-05 15:00 (PT) · 16345 6th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:46a770208d0a:agenda</id>
+    <title>Agenda posted: Urban Renewal Agency Meeting (2027-01-05 15:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.lapineoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-155?html=true"/>
+    <summary>City of La Pine · 2027-01-05 15:00 (PT) · 16345 6th St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:96920d8d3ae0:new</id>
     <title>New meeting: Board Work Session (2027-01-06 18:30)</title>

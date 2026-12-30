@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-29T10:50:19-08:00</updated>
+  <updated>2026-12-30T10:27:11-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:54d6563ca586:agenda</id>
+    <title>Agenda posted: Park Board Meeting (2027-01-05 16:15)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/AgendaCenter/ViewFile/Agenda/_01052027-713"/>
+    <summary>City of Veneta · 2027-01-05 16:15 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:db9ff2247e60:agenda</id>
     <title>Agenda posted: Planning Commission Meeting (2027-01-05 18:30)</title>
