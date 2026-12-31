@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:dd0eac920ae3:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Preserving Our Community Character (2027-01-19 08:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5597/files/agenda/10110"/>
+    <summary>Crook County · 2027-01-19 08:30 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome - Kirk Giovanini, Chair; Review of Minutes; Review and finalization of Natural Areas and Open Space recommendations</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:311851dfd636:new</id>
+    <title>New meeting: Public Advisory Committee - Protecting Our Natural Heritage (2027-01-12 11:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5600/overview"/>
+    <summary>Crook County · 2027-01-12 11:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome - Hunter Neuharth; Review of Minutes; Review and Finalize Recommendations for Wetlands, Riparian Corridors, and Wilderness Areas</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:311851dfd636:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Protecting Our Natural Heritage (2027-01-12 11:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5600/files/agenda/10108"/>
+    <summary>Crook County · 2027-01-12 11:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome - Hunter Neuharth; Review of Minutes; Review and Finalize Recommendations for Wetlands, Riparian Corridors, and Wilderness Areas</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0e49fbdcc6eb:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Balancing Working Lands and Energy (2027-01-11 13:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5599/files/agenda/10107"/>
+    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte · On the agenda: Introduction and Welcome - Marlo Dill; Review of Minutes; Crook County Solar Energy Program</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8ee7874222d8:agenda</id>
+    <title>Agenda posted: Board of Commissioners Special Meeting (2027-01-07 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5568/files/agenda/10102"/>
+    <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Review of Core Services for the Crook County Landfill and Community Development</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:46ac6fd64411:agenda</id>
     <title>Agenda posted: Planning Commission Meeting 2nd Wednesday (2027-01-13 16:00)</title>
@@ -18,7 +53,7 @@
     <title>New meeting: Public Advisory Committee - Balancing Working Lands and Energy (2027-01-11 13:00)</title>
     <updated>2026-12-30T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5599/overview"/>
-    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte</summary>
+    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte · On the agenda: Introduction and Welcome - Marlo Dill; Review of Minutes; Crook County Solar Energy Program</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:93c9fc9bac23:agenda</id>
@@ -88,7 +123,7 @@
     <title>New meeting: Public Advisory Committee - Preserving Our Community Character (2027-01-19 08:30)</title>
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5597/overview"/>
-    <summary>Crook County · 2027-01-19 08:30 (PT) · 320 NE Court Street, Prineville</summary>
+    <summary>Crook County · 2027-01-19 08:30 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome - Kirk Giovanini, Chair; Review of Minutes; Review and finalization of Natural Areas and Open Space recommendations</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:46ac6fd64411:new</id>
@@ -144,6 +179,6 @@
     <title>New meeting: Board of Commissioners Special Meeting (2027-01-07 10:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5568/overview"/>
-    <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville</summary>
+    <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Review of Core Services for the Crook County Landfill and Community Development</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@ PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Benton County
 BEGIN:VEVENT
 UID:bd26efe53ace@civicsor
-DTSTAMP:20261230T182711Z
+DTSTAMP:20261231T184512Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:City Council meeting (City of Corvallis)
@@ -13,7 +13,7 @@ URL:https://www.corvallisoregon.gov/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:ce9b9295bf00@civicsor
-DTSTAMP:20261230T182711Z
+DTSTAMP:20261231T184512Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:City Council meeting (City of Corvallis)
@@ -22,12 +22,21 @@ URL:https://www.corvallisoregon.gov/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:8ceefb820887@civicsor
-DTSTAMP:20261230T182711Z
+DTSTAMP:20261231T184512Z
 DTSTART:20270204T023000Z
 DTEND:20270204T033000Z
 SUMMARY:Library Advisory Board meeting (Corvallis-Benton County Public Libr
  ary Advisory Board)
 LOCATION:Corvallis-Benton County Public Library (and online)
 URL:https://www.corvallisoregon.gov/node/67579
+END:VEVENT
+BEGIN:VEVENT
+UID:0f00f57bba46@civicsor
+DTSTAMP:20261231T184512Z
+DTSTART:20270302T020000Z
+DTEND:20270302T030000Z
+SUMMARY:City Council meeting (City of Corvallis)
+LOCATION:Downtown Fire Station\, 400 NW Harrison Blvd. (and online)
+URL:https://www.corvallisoregon.gov/meetings
 END:VEVENT
 END:VCALENDAR

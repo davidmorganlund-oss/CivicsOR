@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:3dea3d7668f6:new</id>
+    <title>New meeting: Talent Public Arts Committee Meeting (2027-03-01 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1223"/>
+    <summary>City of Talent · 2027-03-01 17:30 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8fc833b61f65:new</id>
+    <title>New meeting: Recreation Division Advisory Committee (2027-01-21 15:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1672/overview"/>
+    <summary>City of Ashland · 2027-01-21 15:30 (PT) · 1195 E. Main St, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:762a42716304:new</id>
+    <title>New meeting: Transportation Advisory Committee Meeting (2027-01-21)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1671/overview"/>
+    <summary>City of Ashland · 2027-01-21 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0215f3d8210a:new</id>
+    <title>New meeting: City Council Special Meeting (2027-01-06 17:45)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1909"/>
+    <summary>City of Talent · 2027-01-06 17:45 (PT) · Community Center - Dining Room and Zoom, 104 East Main Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:e010727e08c2:new</id>
     <title>New meeting: City Council Special Study Session (2027-01-27 17:30)</title>

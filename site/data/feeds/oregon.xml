@@ -4,8 +4,274 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:2fe51da78885:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-03-01 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://independenceor.portal.civicclerk.com/event/2227/overview"/>
+    <summary>City of Independence · 2027-03-01 19:00 (PT) · City Hall - Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0af68738fd04:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.klamathfalls.city/Calendar.aspx?EID=843"/>
+    <summary>City of Klamath Falls · 2027-03-01 19:00 (PT) · 500 Klamath Ave.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:91354f4c0a8a:new</id>
+    <title>New meeting: City Council meeting (2027-03-01 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.scappoose.gov/Calendar.aspx?EID=393"/>
+    <summary>City of Scappoose · 2027-03-01 19:00 (PT) · City Hall, 33568 E Columbia Ave</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8ab87bec495e:new</id>
+    <title>New meeting: City Council (2027-03-01 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3470/overview"/>
+    <summary>City of Wilsonville · 2027-03-01 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bccb916d4791:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3471/overview"/>
+    <summary>City of Keizer · 2027-03-01 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:96d16e6e3959:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=828"/>
+    <summary>City of Florence · 2027-03-01 17:30 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3dea3d7668f6:new</id>
+    <title>New meeting: Talent Public Arts Committee Meeting (2027-03-01 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1223"/>
+    <summary>City of Talent · 2027-03-01 17:30 (PT) · Community Center - Conference Room D (and Zoom), 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:4834a45caa50:new</id>
+    <title>New meeting: City Council Workshop (2027-03-01 11:45)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5616"/>
+    <summary>City of Grants Pass · 2027-03-01 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:44b7fa724f9c:new</id>
+    <title>New meeting: Work Session - All Comms (2027-03-01 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.umatillacounty.gov/"/>
+    <summary>Umatilla County · 2027-03-01 09:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:27f8ff81f20a:new</id>
+    <title>New meeting: Mission Citizen: Citizenship Classes (2027-02-24 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b35870d4f94b82ff0561467"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-24 18:00 (PT) · Tualatin Public Library, 18878 SW Martinazzi Ave, Tualatin</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:23f369c3ee35:new</id>
+    <title>New meeting: Long Range Planning Task Force (2027-02-22 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3483/overview"/>
+    <summary>City of Keizer · 2027-02-22 18:00 (PT) · 930 Chemawa Rd NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:9dc1baaf1f81:new</id>
+    <title>New meeting: Mission Citizen: Citizenship Classes (2027-02-17 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b35870d4f94b82ff0561466"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-17 18:00 (PT) · Tualatin Public Library, 18878 SW Martinazzi Ave, Tualatin</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:eee629e45dd7:new</id>
+    <title>New meeting: Mission Citizen: Citizenship Classes (2027-02-10 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b35870d4f94b82ff0561465"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-10 18:00 (PT) · Tualatin Public Library, 18878 SW Martinazzi Ave, Tualatin</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:eaac350e5d29:new</id>
+    <title>New meeting: Mission Citizen: Citizenship Classes (2027-02-03 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://wccls.bibliocommons.com/events/6b35870d4f94b82ff0561464"/>
+    <summary>Washington County Cooperative Library Services · 2027-02-03 18:00 (PT) · Tualatin Public Library, 18878 SW Martinazzi Ave, Tualatin</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8fc833b61f65:new</id>
+    <title>New meeting: Recreation Division Advisory Committee (2027-01-21 15:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1672/overview"/>
+    <summary>City of Ashland · 2027-01-21 15:30 (PT) · 1195 E. Main St, Ashland</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:762a42716304:new</id>
+    <title>New meeting: Transportation Advisory Committee Meeting (2027-01-21)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://ashlandor.portal.civicclerk.com/event/1671/overview"/>
+    <summary>City of Ashland · 2027-01-21 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:dd0eac920ae3:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Preserving Our Community Character (2027-01-19 08:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5597/files/agenda/10110"/>
+    <summary>Crook County · 2027-01-19 08:30 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome - Kirk Giovanini, Chair; Review of Minutes; Review and finalization of Natural Areas and Open Space recommendations</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:84e263d8c7cc:new</id>
+    <title>New meeting: Quorum Notice - Keizer Chamber of Commerce Celebrate Keizer Awards Banquet (2027-01-16 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3594/overview"/>
+    <summary>City of Keizer · 2027-01-16 17:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:84e263d8c7cc:agenda</id>
+    <title>Agenda posted: Quorum Notice - Keizer Chamber of Commerce Celebrate Keizer Awards Banquet (2027-01-16 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3594/files/agenda/5992"/>
+    <summary>City of Keizer · 2027-01-16 17:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5835409b1e9b:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-13 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/1722/overview"/>
+    <summary>City of Toledo · 2027-01-13 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b5034a2cff91:new</id>
+    <title>New meeting: Planning Commission Regular Meeting (2027-01-12 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=846"/>
+    <summary>City of Florence · 2027-01-12 17:30 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:311851dfd636:new</id>
+    <title>New meeting: Public Advisory Committee - Protecting Our Natural Heritage (2027-01-12 11:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5600/overview"/>
+    <summary>Crook County · 2027-01-12 11:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome - Hunter Neuharth; Review of Minutes; Review and Finalize Recommendations for Wetlands, Riparian Corridors, and Wilderness Areas</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:311851dfd636:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Protecting Our Natural Heritage (2027-01-12 11:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5600/files/agenda/10108"/>
+    <summary>Crook County · 2027-01-12 11:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Introductions and Welcome - Hunter Neuharth; Review of Minutes; Review and Finalize Recommendations for Wetlands, Riparian Corridors, and Wilderness Areas</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cb2bd1b5a92e:new</id>
+    <title>New meeting: Quorum Notice - Public Meetings Law Training (2027-01-11 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3595/overview"/>
+    <summary>City of Keizer · 2027-01-11 14:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cb2bd1b5a92e:agenda</id>
+    <title>Agenda posted: Quorum Notice - Public Meetings Law Training (2027-01-11 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3595/files/agenda/5995"/>
+    <summary>City of Keizer · 2027-01-11 14:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0e49fbdcc6eb:agenda</id>
+    <title>Agenda posted: Public Advisory Committee - Balancing Working Lands and Energy (2027-01-11 13:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5599/files/agenda/10107"/>
+    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte · On the agenda: Introduction and Welcome - Marlo Dill; Review of Minutes; Crook County Solar Energy Program</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:73c62e87ce7a:new</id>
+    <title>New meeting: Joint Task Force on Blue Economy (2027-01-07 13:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBE/Overview"/>
+    <summary>Oregon Legislature · 2027-01-07 13:00 (PT) · Virtual HR E · On the agenda: This is a virtual meeting. A livestream can be watched at the State Capitol; For information on how to submit written comment or register to give public comment at the meeting…; Welcome Review of Work Plan LPRO Staff</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:73c62e87ce7a:agenda</id>
+    <title>Agenda posted: Joint Task Force on Blue Economy (2027-01-07 13:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://olis.oregonlegislature.gov/liz/2025I1/Downloads/CommitteeAgenda/JTFBE/2027-01-07-13-00"/>
+    <summary>Oregon Legislature · 2027-01-07 13:00 (PT) · Virtual HR E · On the agenda: This is a virtual meeting. A livestream can be watched at the State Capitol; For information on how to submit written comment or register to give public comment at the meeting…; Welcome Review of Work Plan LPRO Staff</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8ee7874222d8:agenda</id>
+    <title>Agenda posted: Board of Commissioners Special Meeting (2027-01-07 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://crookcoor.portal.civicclerk.com/event/5568/files/agenda/10102"/>
+    <summary>Crook County · 2027-01-07 10:00 (PT) · 320 NE Court Street, Prineville · On the agenda: Review of Core Services for the Crook County Landfill and Community Development</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:d7dfc5f27628:agenda</id>
+    <title>Agenda posted: City Commission Regular Meeting (first Wednesdays) (2027-01-06 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://oregoncityor.portal.civicclerk.com/event/3570/files/agenda/9503"/>
+    <summary>City of Oregon City · 2027-01-06 19:00 (PT) · Hanlon Commission Chambers, 1234 Linn Ave, Oregon City · On the agenda: Changing of the Commission Ceremony; Oath of Office for Commissioner Paul Espe; Oath of Office for Commissioner Gordon Lawrence</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3ba49c1406ef:new</id>
+    <title>New meeting: Citizens Advisory Committee Jan 6, 2027 Meeting (2027-01-06 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.troutdaleoregon.gov/Calendar.aspx?EID=711"/>
+    <summary>City of Troutdale · 2027-01-06 19:00 (PT) · 234 SW Kendall Ct</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:0215f3d8210a:new</id>
+    <title>New meeting: City Council Special Meeting (2027-01-06 17:45)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.cityoftalent.org/Calendar.aspx?EID=1909"/>
+    <summary>City of Talent · 2027-01-06 17:45 (PT) · Community Center - Dining Room and Zoom, 104 East Main Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:906b05930455:new</id>
+    <title>New meeting: Policy Committee Meeting (2027-01-06 15:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1569"/>
+    <summary>Silver Falls School District · 2027-01-06 15:00 (PT) · District Office Conference Room, 612 Schlador St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:8efb76f880b5:agenda</id>
+    <title>Agenda posted: BCC Work Session (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13609"/>
+    <summary>Washington County · 2027-01-05 09:00 (PT) · Charles D. Cameron Public Services Building, Work Session Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6cabfc7ed641:new</id>
+    <title>New meeting: Work Session (2027-01-05 08:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1559?meeting=768940"/>
+    <summary>Pendleton School District · 2027-01-05 08:00 (PT) · District Office, 107 NW 10th Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3cf67c211762:agenda</id>
+    <title>Agenda posted: City Council (2027-01-04 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://wilsonvilleor.portal.civicclerk.com/event/3468/files/agenda/6315"/>
+    <summary>City of Wilsonville · 2027-01-04 19:00 (PT) · City Hall, 29799 SW Town Center Loop E, Wilsonville · On the agenda: Housing Statutory Compliance (Rybold) [25 min]; 2027 Solid Waste Rate Review (Wild) [30 min]; ORS 192.660(2)(h) Legal Counsel/Litigation</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:11eb70e22092:new</id>
+    <title>New meeting: CITY COUNCIL MEETING (2027-01-04 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bandon-or.gov/Calendar.aspx?EID=443"/>
+    <summary>City of Bandon · 2027-01-04 19:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:780b25f96ca6:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3482/files/agenda/5989"/>
+    <summary>City of Keizer · 2027-01-04 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: Welcome and Introductions - Mayor Cathy Clark; Recognition of Outgoing City Council Members Lore Christopher and Soraida Cross; Comments from Outgoing City Council Members Lore Christopher and Councilor Soraida Cross</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:07894b329962:new</id>
     <title>New meeting: Elephant and Piggie Party with Beaverton Civic Theatre (2027-02-21 14:00)</title>
@@ -74,7 +340,7 @@
     <title>New meeting: Public Advisory Committee - Balancing Working Lands and Energy (2027-01-11 13:00)</title>
     <updated>2026-12-30T12:00:00Z</updated>
     <link href="https://crookcoor.portal.civicclerk.com/event/5599/overview"/>
-    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte</summary>
+    <summary>Crook County · 2027-01-11 13:00 (PT) · 8404 SW Reif Rd, Powell Butte · On the agenda: Introduction and Welcome - Marlo Dill; Review of Minutes; Crook County Solar Energy Program</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:6a03844b3244:cancelled</id>
@@ -253,7 +519,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:cc7e139be074:agenda</id>
-    <title>Agenda posted: City Council Workshop (2027-01-04 11:45)</title>
+    <title>Agenda posted: City Council Workshop and Special Meeting in Executive Session (2027-01-04 11:45)</title>
     <updated>2026-12-29T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/AgendaCenter/ViewFile/Agenda/_01042027-5656"/>
     <summary>City of Grants Pass · 2027-01-04 11:45 (PT) · Council Chambers, 101 NW A St. · On the agenda: Swear-in elected official; Rotary Foundation Christmas Light Spectacular; Unimproved alley maintenance</summary>
@@ -340,7 +606,7 @@
     <title>New meeting: Board of Commissioners Formal Session (2027-02-25 10:00)</title>
     <updated>2026-12-27T12:00:00Z</updated>
     <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=810"/>
-    <summary>Yamhill County · 2027-02-25 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
+    <summary>Yamhill County · 2027-02-25 10:00 (PT) · Government Services Building Public Hearing Room Meeting Zoom Link: https://yamhillcounty.zoomgov.com/s/1651272042, 400 NE Baker Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:71ef745d7f91:new</id>
@@ -648,14 +914,14 @@
     <title>New meeting: Planning Commission Meeting (2027-01-21 18:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://boardmanor.portal.civicclerk.com/event/608/overview"/>
-    <summary>City of Boardman · 2027-01-21 18:00 (PT) · 200 City Center Circle, Boardman</summary>
+    <summary>City of Boardman · 2027-01-21 18:00 (PT) · 200 City Center Circle, Boardman · On the agenda: Vice Chair; RVW26-000071 &amp; VAR26-000002: SAJ Architecture - Darcy Koenig, applicant, Morrow County School District, owner. Property is described as tax…; Boardman Housing Capacity Analysis (HCA): City of Boardman, applicant. This request to adopt the HCA is to inform Goal 10 Housing of the…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:a9f677a22b79:agenda</id>
     <title>Agenda posted: Planning Commission Meeting (2027-01-21 18:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://boardmanor.portal.civicclerk.com/event/608/files/agenda/1455"/>
-    <summary>City of Boardman · 2027-01-21 18:00 (PT) · 200 City Center Circle, Boardman</summary>
+    <summary>City of Boardman · 2027-01-21 18:00 (PT) · 200 City Center Circle, Boardman · On the agenda: Vice Chair; RVW26-000071 &amp; VAR26-000002: SAJ Architecture - Darcy Koenig, applicant, Morrow County School District, owner. Property is described as tax…; Boardman Housing Capacity Analysis (HCA): City of Boardman, applicant. This request to adopt the HCA is to inform Goal 10 Housing of the…</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:bb696a1906ae:new</id>
@@ -721,18 +987,11 @@
     <summary>Metro (regional government) · 2026-12-31 10:00 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:858e11fe5dd5:agenda</id>
-    <title>Agenda posted: City Council Special Meeting (2026-12-30 12:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/228/files/agenda/417"/>
-    <summary>City of Lebanon · 2026-12-30 12:00 (PT) · 55 Academy Street, Lebanon · On the agenda: Councilor Eligibility Review</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:a8dacdc59afb:new</id>
     <title>New meeting: Metro Council work session (2027-02-16 10:00)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://www.oregonmetro.gov/events/metro-council-work-session-2027-02-16"/>
-    <summary>Metro (regional government) · 2027-02-16 10:00 (PT) · Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Page 2 Current page 3 Page 4 Page 5 … Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place—and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube © Oregon Metro. All rights reserved. {&quot;path&quot;:{&quot;baseUrl&quot;:&quot;\/&quot;,&quot;pathPrefix&quot;:&quot;&quot;,&quot;currentPath&quot;:&quot;node\/661&quot;,&quot;currentPathIsAdmin&quot;:false,&quot;isFront&quot;:false,&quot;currentLanguage&quot;:&quot;en&quot;,&quot;currentQuery&quot;:{&quot;page&quot;:&quot;2&quot;,&quot;type&quot;:{&quot;226&quot;:&quot;226&quot;}}},&quot;pluralDelimiter&quot;:&quot;\u0003&quot;,&quot;suppressDeprecationErrors&quot;:true,&quot;gtag&quot;:{&quot;tagId&quot;:&quot;&quot;,&quot;consentMode&quot;:false,&quot;otherIds&quot;:[],&quot;events&quot;:[],&quot;additionalConfigInfo&quot;:[]},&quot;gtm&quot;:{&quot;tagId&quot;:null,&quot;settings&quot;:{&quot;data_layer&quot;:&quot;dataLayer&quot;,&quot;include_classes&quot;:false,&quot;allowlist_classes&quot;:&quot;&quot;,&quot;blocklist_classes&quot;:&quot;&quot;,&quot;include_environment&quot;:false,&quot;environment_id&quot;:&quot;&quot;,&quot;environment_token&quot;:&quot;&quot;},&quot;tagIds&quot;:[&quot;GTM-M59SJM&quot;]},&quot;clientside_validation_jquery&quot;:{&quot;validate_all_ajax_forms&quot;:2,&quot;force_validate_on_blur&quot;:false,&quot;force_html5_validation&quot;:false,&quot;messages&quot;:{&quot;required&quot;:&quot;This field is required.&quot;,&quot;remote&quot;:&quot;Please fix this field.&quot;,&quot;email&quot;:&quot;Please enter a valid email address.&quot;,&quot;url&quot;:&quot;Please enter a valid URL.&quot;,&quot;date&quot;:&quot;Please enter a valid date.&quot;,&quot;dateISO&quot;:&quot;Please enter a valid date (ISO).&quot;,&quot;number&quot;:&quot;Please enter a valid number.&quot;,&quot;digits&quot;:&quot;Please enter only digits.&quot;,&quot;equalTo&quot;:&quot;Please enter the same value again.&quot;,&quot;maxlength&quot;:&quot;Please enter no more than {0} characters.&quot;,&quot;minlength&quot;:&quot;Please enter at least {0} characters.&quot;,&quot;rangelength&quot;:&quot;Please enter a value between {0} and {1} characters long.&quot;,&quot;range&quot;:&quot;Please enter a value between {0} and {1}.&quot;,&quot;max&quot;:&quot;Please enter a value less than or equal to {0}.&quot;,&quot;min&quot;:&quot;Please enter a value greater than or equal to {0}.&quot;,&quot;step&quot;:&quot;Please enter a multiple of {0}.&quot;}},&quot;minima&quot;:{&quot;backToTop&quot;:{&quot;pageThreshold&quot;:4,&quot;targetElementQuery&quot;:&quot;#footer&quot;},&quot;components_directory&quot;:&quot;\/libraries\/minima-components&quot;,&quot;image_path&quot;:&quot;\/\/libraries\/minima-components\/images\/&quot;},&quot;janeway&quot;:{&quot;components_directory&quot;:&quot;\/themes\/custom\/janeway\/&quot;,&quot;image_path&quot;:&quot;\/themes\/custom\/janeway\/images\/&quot;},&quot;csp&quot;:{&quot;nonce&quot;:&quot;MVdD8FQYUBsxzzKigQFoPg&quot;},&quot;ajaxTrustedUrl&quot;:{&quot;\/events&quot;:true},&quot;ckeditor5Premium&quot;:{&quot;isMediaInstalled&quot;:true},&quot;user&quot;:{&quot;uid&quot;:0,&quot;permissionsHash&quot;:&quot;47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb&quot;}}</summary>
+    <summary>Metro (regional government) · 2027-02-16 10:00 (PT) · Event meeting format Online and in person Metro Regional Center Pagination Previous Page 1 Page 2 Current page 3 Page 4 Page 5 … Last page 19 Next Opportunities Give your input Grants and funding Contracts Jobs Sign up for email updates Services Ask a garbage and recycling expert Apply for a contractor's business license Buy a parks pass Buy a cemetery plot Get language assistance Get ADA assistance Metro employee hub Pay my SHS tax Leadership Metro Council Who is my councilor? Metro Auditor Committees Metro logo, to the home page Whether your roots in the region run generations deep or you moved to Oregon last week, you have your own reasons for loving this place—and Metro wants to keep it that way. Help shape the future of the greater Portland region and discover tools, services and places that make life better today. Contact Metro 503-797-1700 Relay service 711 Send a message Oregon Convention Center Oregon Zoo Portland Expo Center Portland'5 Centers for the Arts Find Metro on Facebook LinkedIn Instagram YouTube © Oregon Metro. All rights reserved. {&quot;path&quot;:{&quot;baseUrl&quot;:&quot;\/&quot;,&quot;pathPrefix&quot;:&quot;&quot;,&quot;currentPath&quot;:&quot;node\/661&quot;,&quot;currentPathIsAdmin&quot;:false,&quot;isFront&quot;:false,&quot;currentLanguage&quot;:&quot;en&quot;,&quot;currentQuery&quot;:{&quot;page&quot;:&quot;2&quot;,&quot;type&quot;:{&quot;226&quot;:&quot;226&quot;}}},&quot;pluralDelimiter&quot;:&quot;\u0003&quot;,&quot;suppressDeprecationErrors&quot;:true,&quot;gtag&quot;:{&quot;tagId&quot;:&quot;&quot;,&quot;consentMode&quot;:false,&quot;otherIds&quot;:[],&quot;events&quot;:[],&quot;additionalConfigInfo&quot;:[]},&quot;gtm&quot;:{&quot;tagId&quot;:null,&quot;settings&quot;:{&quot;data_layer&quot;:&quot;dataLayer&quot;,&quot;include_classes&quot;:false,&quot;allowlist_classes&quot;:&quot;&quot;,&quot;blocklist_classes&quot;:&quot;&quot;,&quot;include_environment&quot;:false,&quot;environment_id&quot;:&quot;&quot;,&quot;environment_token&quot;:&quot;&quot;},&quot;tagIds&quot;:[&quot;GTM-M59SJM&quot;]},&quot;clientside_validation_jquery&quot;:{&quot;validate_all_ajax_forms&quot;:2,&quot;force_validate_on_blur&quot;:false,&quot;force_html5_validation&quot;:false,&quot;messages&quot;:{&quot;required&quot;:&quot;This field is required.&quot;,&quot;remote&quot;:&quot;Please fix this field.&quot;,&quot;email&quot;:&quot;Please enter a valid email address.&quot;,&quot;url&quot;:&quot;Please enter a valid URL.&quot;,&quot;date&quot;:&quot;Please enter a valid date.&quot;,&quot;dateISO&quot;:&quot;Please enter a valid date (ISO).&quot;,&quot;number&quot;:&quot;Please enter a valid number.&quot;,&quot;digits&quot;:&quot;Please enter only digits.&quot;,&quot;equalTo&quot;:&quot;Please enter the same value again.&quot;,&quot;maxlength&quot;:&quot;Please enter no more than {0} characters.&quot;,&quot;minlength&quot;:&quot;Please enter at least {0} characters.&quot;,&quot;rangelength&quot;:&quot;Please enter a value between {0} and {1} characters long.&quot;,&quot;range&quot;:&quot;Please enter a value between {0} and {1}.&quot;,&quot;max&quot;:&quot;Please enter a value less than or equal to {0}.&quot;,&quot;min&quot;:&quot;Please enter a value greater than or equal to {0}.&quot;,&quot;step&quot;:&quot;Please enter a multiple of {0}.&quot;}},&quot;minima&quot;:{&quot;backToTop&quot;:{&quot;pageThreshold&quot;:4,&quot;targetElementQuery&quot;:&quot;#footer&quot;},&quot;components_directory&quot;:&quot;\/libraries\/minima-components&quot;,&quot;image_path&quot;:&quot;\/\/libraries\/minima-components\/images\/&quot;},&quot;janeway&quot;:{&quot;components_directory&quot;:&quot;\/themes\/custom\/janeway\/&quot;,&quot;image_path&quot;:&quot;\/themes\/custom\/janeway\/images\/&quot;},&quot;csp&quot;:{&quot;nonce&quot;:&quot;x9sxruFpy84thq1u5kKiwA&quot;},&quot;ajaxTrustedUrl&quot;:{&quot;\/events&quot;:true},&quot;ckeditor5Premium&quot;:{&quot;isMediaInstalled&quot;:true},&quot;user&quot;:{&quot;uid&quot;:0,&quot;permissionsHash&quot;:&quot;47af773e30743f04913077bb68c73cee46e3b95576f9eec67b8ed7f16b96dedb&quot;}}</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:28d7151a1c96:new</id>
@@ -845,13 +1104,6 @@
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://independenceor.portal.civicclerk.com/event/2225/files/agenda/11827"/>
     <summary>City of Independence · 2027-01-04 19:00 (PT) · City Hall - Council Chambers · On the agenda: Election of Chair and Vice Chair; Public Hearing: Building Height Requirements; Discussion: Home Occupation Standards</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:858e11fe5dd5:new</id>
-    <title>New meeting: City Council Special Meeting (2026-12-30 12:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/228/overview"/>
-    <summary>City of Lebanon · 2026-12-30 12:00 (PT) · 55 Academy Street, Lebanon · On the agenda: Councilor Eligibility Review</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:d77fecbecd26:new</id>
@@ -1040,7 +1292,7 @@
     <title>New meeting: Board of Commissioners Formal Session (2027-02-18 10:00)</title>
     <updated>2026-12-20T12:00:00Z</updated>
     <link href="https://www.yamhillcounty.gov/Calendar.aspx?EID=809"/>
-    <summary>Yamhill County · 2027-02-18 10:00 (PT) · Government Services Building Public Hearing Room, 400 NE Baker Street</summary>
+    <summary>Yamhill County · 2027-02-18 10:00 (PT) · Government Services Building Public Hearing Room Meeting Zoom Link: https://yamhillcounty.zoomgov.com/s/1651272042, 400 NE Baker Street</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:09c9b6f1e84c:new</id>
@@ -1153,257 +1405,5 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://wccls.bibliocommons.com/events/6b1b3cb4f73c4c0284f674db"/>
     <summary>Washington County Cooperative Library Services · 2027-02-17 18:00 (PT) · Cornelius Public Library, 1370 N Adair St, Cornelius</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:85f66e9b6c22:new</id>
-    <title>New meeting: Citizenship Class (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://cornelius-or.libcal.com/event/18052791"/>
-    <summary>Cornelius Public Library · 2027-02-17 18:00 (PT) · Walters Community Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ae3980fe30ac:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/61/overview"/>
-    <summary>City of Lebanon · 2027-02-17 18:00 (PT) · 55 Academy Street, Lebanon</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3d0069693f22:new</id>
-    <title>New meeting: Citizenship Class (Mission: Citizen) (2027-02-17 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://wccls.bibliocommons.com/events/6b0e041b12cb570045099961"/>
-    <summary>Washington County Cooperative Library Services · 2027-02-17 17:30 (PT) · Beaverton City Library, 12375 SW Fifth St, Beaverton</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:bc4a8e2cd40c:new</id>
-    <title>New meeting: February Board Meeting (2027-02-17 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.ltd.org/event/february-board-meeting/"/>
-    <summary>Lane Transit District · 2027-02-17 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:17bc1944a42f:new</id>
-    <title>New meeting: Economic Development Committee Meeting (2027-02-17 15:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1241"/>
-    <summary>City of Veneta · 2027-02-17 15:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:30416d16da57:new</id>
-    <title>New meeting: City Council Meeting (2027-02-17 13:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://yachatsor.portal.civicclerk.com/event/1024/overview"/>
-    <summary>City of Yachats · 2027-02-17 13:00 (PT) · 441 Hwy 101 N., Civic Meeting Room 1, Yachats</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:82f7009c4c14:new</id>
-    <title>New meeting: BCC Work Session (2027-02-17 10:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=448"/>
-    <summary>Clatsop County · 2027-02-17 10:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:248b05a86fb3:new</id>
-    <title>New meeting: Board of Commissioners Meeting - Public Meeting (2027-02-17 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.umatillacounty.gov/"/>
-    <summary>Umatilla County · 2027-02-17 09:00 (PT) · Courthouse-1-North-Room 130</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:93feb0bb0c12:new</id>
-    <title>New meeting: Metro Technical Advisory Committee meeting (2027-02-17 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.oregonmetro.gov/events/metro-technical-advisory-committee-meeting-2027-02-17"/>
-    <summary>Metro (regional government) · 2027-02-17 09:00 (PT) · Event meeting format Online</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:01f56afaca5f:new</id>
-    <title>New meeting: WCCLS Executive Board (Cooperative Library Services) (2027-02-17)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=13584"/>
-    <summary>Washington County · 2027-02-17 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:141c6485f83e:new</id>
-    <title>New meeting: Board of Commissioners Meeting (2027-02-17)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.co.lincoln.or.us/Calendar.aspx?EID=979"/>
-    <summary>Lincoln County · 2027-02-17 (PT) · The Board of Commissioners Chambers in the Lincoln County Courthouse, 225 W Olive Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:ba89269c5f66:new</id>
-    <title>New meeting: Tuesday Work Sessions (2027-02-16 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=494"/>
-    <summary>Polk County · 2027-02-16 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:66582408c56f:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-02-10 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/37/overview"/>
-    <summary>City of Lebanon · 2027-02-10 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:37f2556ac218:new</id>
-    <title>New meeting: Library Advisory Committee Meeting (2027-02-09 16:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/48/overview"/>
-    <summary>City of Lebanon · 2027-02-09 16:30 (PT) · Lebanon Public Library, 55 Academy Street, Lebanon</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:98e475db71d0:new</id>
-    <title>New meeting: Tuesday Work Sessions (2027-02-09 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=493"/>
-    <summary>Polk County · 2027-02-09 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0f648986a2c6:new</id>
-    <title>New meeting: RSD Board Meeting (2027-02-08 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://riverdaleschool.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=817"/>
-    <summary>Riverdale School District 51J · 2027-02-08 18:00 (PT) · Riverdale Grade School Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e4649be608d8:new</id>
-    <title>New meeting: Tuesday Work Sessions (2027-02-02 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=492"/>
-    <summary>Polk County · 2027-02-02 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fc404648b8d8:new</id>
-    <title>New meeting: Tuesday Work Sessions (2027-01-26 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=491"/>
-    <summary>Polk County · 2027-01-26 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:bf521ab9f789:new</id>
-    <title>New meeting: RSD Board Meeting (2027-01-25 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://riverdaleschool.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=816"/>
-    <summary>Riverdale School District 51J · 2027-01-25 18:00 (PT) · Riverdale Grade School Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:7d4bc8bf1405:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-01-20 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/60/overview"/>
-    <summary>City of Lebanon · 2027-01-20 18:00 (PT) · 55 Academy Street, Lebanon</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:84b6ff0dee62:new</id>
-    <title>New meeting: Senior &amp; Disabled Services Advisory Committee Meeting (2027-01-20 10:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/55/overview"/>
-    <summary>City of Lebanon · 2027-01-20 10:00 (PT) · Senior Center, 80 Tangent Street, Lebanon</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:df2036fbfea7:new</id>
-    <title>New meeting: Tuesday Work Sessions (2027-01-19 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=490"/>
-    <summary>Polk County · 2027-01-19 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:968b12704628:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-01-13 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://lebanonor.portal.civicclerk.com/event/36/overview"/>
-    <summary>City of Lebanon · 2027-01-13 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:0520dce0e958:new</id>
-    <title>New meeting: Tuesday Work Sessions (2027-01-12 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=489"/>
-    <summary>Polk County · 2027-01-12 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:fd78a46ec329:new</id>
-    <title>New meeting: RSD Board Meeting (2027-01-11 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://riverdaleschool.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=815"/>
-    <summary>Riverdale School District 51J · 2027-01-11 18:00 (PT) · Riverdale Grade School Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:020a67bfb6bd:new</id>
-    <title>New meeting: Tuesday Work Sessions (2027-01-05 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=488"/>
-    <summary>Polk County · 2027-01-05 09:00 (PT) · Main Conference Room, 850 Main St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:2d3c26098b3d:new</id>
-    <title>New meeting: Library Board Meeting (2027-02-16 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://cedarmillbethany.libcal.com/event/17486151"/>
-    <summary>Cedar Mill &amp; Bethany Community Libraries · 2027-02-16 19:00 (PT) · Cedar Mill Library, Elm &amp; Oak Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:8e93e56bdcc4:new</id>
-    <title>New meeting: City Council meeting (2027-02-16 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.scappoose.gov/Calendar.aspx?EID=392"/>
-    <summary>City of Scappoose · 2027-02-16 19:00 (PT) · City Hall, 33568 E Columbia Ave</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:d638d7ba09ee:new</id>
-    <title>New meeting: City Council Meeting (2027-02-16 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.klamathfalls.city/Calendar.aspx?EID=866"/>
-    <summary>City of Klamath Falls · 2027-02-16 19:00 (PT) · 500 Klamath Ave.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:247308643288:new</id>
-    <title>New meeting: Regular Meeting of the School Board (2027-02-16 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://calendar.google.com/calendar/embed?src=seasidek12.org_5346hknh2p1rcccrkqijhmp3fg%40group.calendar.google.com"/>
-    <summary>Seaside School District · 2027-02-16 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3012792073ff:new</id>
-    <title>New meeting: City Council Business Meeting (2027-02-16 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://ashlandor.portal.civicclerk.com/event/1656/overview"/>
-    <summary>City of Ashland · 2027-02-16 18:00 (PT) · Council Chambers, 1175 E Main Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:71557826b283:new</id>
-    <title>New meeting: City Council Meeting (2027-02-16 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3486/overview"/>
-    <summary>City of Keizer · 2027-02-16 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c64303828ad4:new</id>
-    <title>New meeting: Madras Redevelopment Commission Meeting (2027-02-16 17:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.madras.gov/Calendar.aspx?EID=1186"/>
-    <summary>City of Madras · 2027-02-16 17:30 (PT) · City Hall, 125 SW E Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:c40d0ce7de30:new</id>
-    <title>New meeting: City Council Meeting (2027-02-16 16:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://ci.irrigon.or.us/event/city-council-meeting-3/2027-02-16/"/>
-    <summary>City of Irrigon · 2027-02-16 16:00 (PT) · City Hall Building, 500 NE Main Ave, Irrigon</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:26404459ba3d:new</id>
-    <title>New meeting: Public Safety Advisory Committee (2027-02-16 15:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5418"/>
-    <summary>City of Grants Pass · 2027-02-16 15:30 (PT) · Police Department Headquarters, 726 NE 7th Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3bcee9f44ed3:new</id>
-    <title>New meeting: Board of Commissioners Special Meeting (2027-02-16 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://crookcoor.portal.civicclerk.com/event/5574/overview"/>
-    <summary>Crook County · 2027-02-16 14:00 (PT) · 320 NE Court Street, Prineville</summary>
   </entry>
 </feed>

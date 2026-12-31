@@ -2,4 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//CivicsOR//Public meetings//EN
 X-WR-CALNAME:CivicsOR Oregon Legislature
+BEGIN:VEVENT
+UID:73c62e87ce7a@civicsor
+DTSTAMP:20261231T184512Z
+DTSTART:20270107T210000Z
+DTEND:20270107T220000Z
+SUMMARY:Joint Task Force on Blue Economy (Oregon Legislature)
+LOCATION:Virtual HR E
+URL:https://olis.oregonlegislature.gov/liz/2025I1/Committees/JTFBE/Overview
+END:VEVENT
 END:VCALENDAR

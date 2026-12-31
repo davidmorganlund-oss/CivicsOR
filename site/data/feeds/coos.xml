@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:11eb70e22092:new</id>
+    <title>New meeting: CITY COUNCIL MEETING (2027-01-04 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bandon-or.gov/Calendar.aspx?EID=443"/>
+    <summary>City of Bandon · 2027-01-04 19:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:eb23a1cd03be:agenda</id>
     <title>Agenda posted: City Council Meeting (2027-01-04 18:30)</title>

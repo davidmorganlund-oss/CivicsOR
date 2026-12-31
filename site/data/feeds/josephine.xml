@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:4834a45caa50:new</id>
+    <title>New meeting: City Council Workshop (2027-03-01 11:45)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.grantspassoregon.gov/Calendar.aspx?EID=5616"/>
+    <summary>City of Grants Pass · 2027-03-01 11:45 (PT) · Council Chambers, 101 NW A St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:13c4fe1c1ec2:agenda</id>
     <title>Agenda posted: Tourism Advisory Committee (2027-01-05 16:00)</title>
@@ -29,7 +36,7 @@
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:cc7e139be074:agenda</id>
-    <title>Agenda posted: City Council Workshop (2027-01-04 11:45)</title>
+    <title>Agenda posted: City Council Workshop and Special Meeting in Executive Session (2027-01-04 11:45)</title>
     <updated>2026-12-29T12:00:00Z</updated>
     <link href="https://www.grantspassoregon.gov/AgendaCenter/ViewFile/Agenda/_01042027-5656"/>
     <summary>City of Grants Pass · 2027-01-04 11:45 (PT) · Council Chambers, 101 NW A St. · On the agenda: Swear-in elected official; Rotary Foundation Christmas Light Spectacular; Unimproved alley maintenance</summary>

@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:5835409b1e9b:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-13 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/1722/overview"/>
+    <summary>City of Toledo · 2027-01-13 18:00 (PT) · City Hall Council Chambers, 206 N Main Street, Toledo</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:dff8a9976895:new</id>
     <title>New meeting: City Council Meeting (2027-01-21 13:00)</title>

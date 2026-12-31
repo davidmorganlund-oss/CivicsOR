@@ -4,8 +4,64 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:bccb916d4791:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3471/overview"/>
+    <summary>City of Keizer · 2027-03-01 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:23f369c3ee35:new</id>
+    <title>New meeting: Long Range Planning Task Force (2027-02-22 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3483/overview"/>
+    <summary>City of Keizer · 2027-02-22 18:00 (PT) · 930 Chemawa Rd NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:84e263d8c7cc:new</id>
+    <title>New meeting: Quorum Notice - Keizer Chamber of Commerce Celebrate Keizer Awards Banquet (2027-01-16 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3594/overview"/>
+    <summary>City of Keizer · 2027-01-16 17:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:84e263d8c7cc:agenda</id>
+    <title>Agenda posted: Quorum Notice - Keizer Chamber of Commerce Celebrate Keizer Awards Banquet (2027-01-16 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3594/files/agenda/5992"/>
+    <summary>City of Keizer · 2027-01-16 17:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cb2bd1b5a92e:new</id>
+    <title>New meeting: Quorum Notice - Public Meetings Law Training (2027-01-11 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3595/overview"/>
+    <summary>City of Keizer · 2027-01-11 14:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:cb2bd1b5a92e:agenda</id>
+    <title>Agenda posted: Quorum Notice - Public Meetings Law Training (2027-01-11 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3595/files/agenda/5995"/>
+    <summary>City of Keizer · 2027-01-11 14:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:906b05930455:new</id>
+    <title>New meeting: Policy Committee Meeting (2027-01-06 15:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Organization/1569"/>
+    <summary>Silver Falls School District · 2027-01-06 15:00 (PT) · District Office Conference Room, 612 Schlador St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:780b25f96ca6:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://keizeror.portal.civicclerk.com/event/3482/files/agenda/5989"/>
+    <summary>City of Keizer · 2027-01-04 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: Welcome and Introductions - Mayor Cathy Clark; Recognition of Outgoing City Council Members Lore Christopher and Soraida Cross; Comments from Outgoing City Council Members Lore Christopher and Councilor Soraida Cross</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:46ab5f5eaee9:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-25 18:30)</title>
@@ -175,13 +231,6 @@
     <summary>City of Keizer · 2027-01-26 18:00 (PT) · 930 Chemawa Road NE, City Council Chambers, Keizer</summary>
   </entry>
   <entry>
-    <id>tag:civicsor.org,2026:c872c7373879:new</id>
-    <title>New meeting: Long Range Planning Task Force (2027-02-08 18:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://keizeror.portal.civicclerk.com/event/3483/overview"/>
-    <summary>City of Keizer · 2027-02-08 18:00 (PT) · 930 Chemawa Rd NE, Keizer</summary>
-  </entry>
-  <entry>
     <id>tag:civicsor.org,2026:f66af4849782:new</id>
     <title>New meeting: Woodburn City Council Meeting (2027-02-08)</title>
     <updated>2026-12-10T12:00:00Z</updated>
@@ -228,6 +277,6 @@
     <title>New meeting: City Council Meeting (2027-01-04 18:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://keizeror.portal.civicclerk.com/event/3482/overview"/>
-    <summary>City of Keizer · 2027-01-04 18:00 (PT) · 930 Chemawa Road NE, Keizer</summary>
+    <summary>City of Keizer · 2027-01-04 18:00 (PT) · 930 Chemawa Road NE, Keizer · On the agenda: Welcome and Introductions - Mayor Cathy Clark; Recognition of Outgoing City Council Members Lore Christopher and Soraida Cross; Comments from Outgoing City Council Members Lore Christopher and Councilor Soraida Cross</summary>
   </entry>
 </feed>

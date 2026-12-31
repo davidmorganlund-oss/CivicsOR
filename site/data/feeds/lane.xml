@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-30T10:27:11-08:00</updated>
+  <updated>2026-12-31T10:45:12-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:96d16e6e3959:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=828"/>
+    <summary>City of Florence · 2027-03-01 17:30 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:b5034a2cff91:new</id>
+    <title>New meeting: Planning Commission Regular Meeting (2027-01-12 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=846"/>
+    <summary>City of Florence · 2027-01-12 17:30 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:54d6563ca586:agenda</id>
     <title>Agenda posted: Park Board Meeting (2027-01-05 16:15)</title>
@@ -166,12 +180,5 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://www.ltd.org/event/strategic-planning-committee-3/"/>
     <summary>Lane Transit District · 2027-01-05 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:3d4edbfdd9e2:new</id>
-    <title>New meeting: Business Assistance Committee Meeting (2027-01-29 09:00)</title>
-    <updated>2026-11-30T12:00:00Z</updated>
-    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1264"/>
-    <summary>City of Veneta · 2027-01-29 09:00 (PT)</summary>
   </entry>
 </feed>
