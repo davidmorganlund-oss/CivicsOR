@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-31T10:45:12-08:00</updated>
+  <updated>2027-01-01T10:51:32-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:bb267cc5f8a0:new</id>
+    <title>New meeting: City Council Executive Session (2027-01-06 19:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/3782/overview"/>
+    <summary>City of Toledo · 2027-01-06 19:30 (PT) · City Council Chambers, 206 N Main Street, Toledo · On the agenda: Meeting Justification; Media Attendance; Decision Item</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:bb267cc5f8a0:agenda</id>
+    <title>Agenda posted: City Council Executive Session (2027-01-06 19:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/3782/files/agenda/7726"/>
+    <summary>City of Toledo · 2027-01-06 19:30 (PT) · City Council Chambers, 206 N Main Street, Toledo · On the agenda: Meeting Justification; Media Attendance; Decision Item</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:551b74057c5e:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-06 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://toledoor.portal.civicclerk.com/event/95/files/agenda/7724"/>
+    <summary>City of Toledo · 2027-01-06 18:00 (PT) · City Council Chambers, 206 N Main Street, Toledo · On the agenda: Certificate of Election and Oath of Office; City Council President; Comments</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:3e367f90d163:agenda</id>
+    <title>Agenda posted: City Council Special Meeting (2027-01-05 13:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://yachatsor.portal.civicclerk.com/event/2312/files/agenda/12217"/>
+    <summary>City of Yachats · 2027-01-05 13:00 (PT) · 441 Hwy 101 N., CIVIC MEETING ROOM 1, Yachats · On the agenda: Announcement: Certification of Election Results; Administration of the Oath of Office - Newly Elected Mayor - Nicole Hedlund; Administration of the Oath of Office - Newly Elected City Councilor - Kathy Theilacker</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:5835409b1e9b:new</id>
     <title>New meeting: Planning Commission Meeting (2027-01-13 18:00)</title>
@@ -32,7 +60,7 @@
     <title>New meeting: City Council Special Meeting (2027-01-05 13:00)</title>
     <updated>2026-12-30T12:00:00Z</updated>
     <link href="https://yachatsor.portal.civicclerk.com/event/2312/overview"/>
-    <summary>City of Yachats · 2027-01-05 13:00 (PT) · 441 Hwy 101 N., CIVIC MEETING ROOM 1, Yachats</summary>
+    <summary>City of Yachats · 2027-01-05 13:00 (PT) · 441 Hwy 101 N., CIVIC MEETING ROOM 1, Yachats · On the agenda: Announcement: Certification of Election Results; Administration of the Oath of Office - Newly Elected Mayor - Nicole Hedlund; Administration of the Oath of Office - Newly Elected City Councilor - Kathy Theilacker</summary>
   </entry>
   <entry>
     <id>tag:civicsor.org,2026:5e8f8120637d:new</id>

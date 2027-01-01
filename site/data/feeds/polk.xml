@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-31T10:45:12-08:00</updated>
+  <updated>2027-01-01T10:51:32-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:01da4ffa62ff:new</id>
+    <title>New meeting: Tuesday Work Sessions (2027-03-02 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.polkcountyor.gov/Calendar.aspx?EID=496"/>
+    <summary>Polk County · 2027-03-02 09:00 (PT) · Main Conference Room, 850 Main St</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:2fe51da78885:new</id>
     <title>New meeting: Planning Commission Meeting (2027-03-01 19:00)</title>

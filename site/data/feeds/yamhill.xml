@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-31T10:45:12-08:00</updated>
+  <updated>2027-01-01T10:51:32-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:1cb7d4369abd:new</id>
+    <title>New meeting: City Council meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.ci.carlton.or.us/"/>
+    <summary>City of Carlton · 2027-03-02 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:1d2b205543b0:agenda</id>
+    <title>Agenda posted: Board of Commissioners Formal Session (2027-01-07 10:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.yamhillcounty.gov/AgendaCenter/ViewFile/Agenda/_01072027-576?html=true"/>
+    <summary>Yamhill County · 2027-01-07 10:00 (PT) · Government Services Building Public Hearing Room Meeting Zoom Link: https://yamhillcounty.zoomgov.com/s/1651272042, 400 NE Baker Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:e9853612bf5b:new</id>
     <title>New meeting: Board of Commissioners Formal Session (2027-02-25 10:00)</title>

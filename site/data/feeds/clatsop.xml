@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-31T10:45:12-08:00</updated>
+  <updated>2027-01-01T10:51:32-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:ae31bca112f9:new</id>
+    <title>New meeting: Fair Board Meeting (2027-03-02 17:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.clatsopcounty.gov/Calendar.aspx?EID=479"/>
+    <summary>Clatsop County · 2027-03-02 17:00 (PT) · Fairgrounds &amp; Expo Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:80f8a5fa840f:agenda</id>
+    <title>Agenda posted: January City Council Meeting (2027-01-06 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.cityofgearhart.com/AgendaCenter/ViewFile/Agenda/_01062027-125?html=true"/>
+    <summary>City of Gearhart · 2027-01-06 18:00 (PT) · Gearhart City Hall, 698 Pacific Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:ed80ce18a385:new</id>
     <title>New meeting: BCC Work Session &amp; Regular Meeting (2027-02-24 17:00)</title>

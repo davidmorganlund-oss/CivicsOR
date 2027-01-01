@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-31T10:45:12-08:00</updated>
+  <updated>2027-01-01T10:51:32-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:eef46b339895:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-03-02 18:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1227"/>
+    <summary>City of Veneta · 2027-03-02 18:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:231fecb64ee9:new</id>
+    <title>New meeting: Strategic Planning Committee (2027-03-02 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.ltd.org/event/strategic-planning-committee-4/"/>
+    <summary>Lane Transit District · 2027-03-02 17:30 (PT) · Glenwood Administrative Offices, 3500 East 17th Avenue, Eugene, OR, 97403, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5e30ac48e418:new</id>
+    <title>New meeting: Park Board Meeting (2027-03-02 16:15)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.venetaoregon.gov/Calendar.aspx?EID=1254"/>
+    <summary>City of Veneta · 2027-03-02 16:15 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:24c78ba573c7:new</id>
+    <title>New meeting: Environmental Management Advisory Committee (EMAC) Regular Meeting (2027-01-13 15:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/Calendar.aspx?EID=847"/>
+    <summary>City of Florence · 2027-01-13 15:00 (PT) · 250 US-101</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:6a5f996bdd96:new</id>
+    <title>New meeting: Regular Meeting (2027-01-05 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/1565?meeting=784178"/>
+    <summary>Lane Education Service District · 2027-01-05 18:00 (PT) · District Office, 1200 Highway 99 N · On the agenda: Information from Administrative Staff; Legislative Update; Policy EFA | Local Wellness Program (Version 1)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsor.org,2026:5542d8ad72ad:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-04 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.ci.florence.or.us/AgendaCenter/ViewFile/Agenda/_01042027-1287?html=true"/>
+    <summary>City of Florence · 2027-01-04 17:30 (PT) · City Hall, 250 Hwy 101</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:96d16e6e3959:new</id>
     <title>New meeting: City Council Meeting (2027-03-01 17:30)</title>

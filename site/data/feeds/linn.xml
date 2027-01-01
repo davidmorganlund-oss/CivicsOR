@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsOR</subtitle>
   <id>https://civicsor.org/</id>
   <link href="https://civicsor.org/"/>
-  <updated>2026-12-31T10:45:12-08:00</updated>
+  <updated>2027-01-01T10:51:32-08:00</updated>
   <author><name>CivicsOR (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsor.org,2026:35072befa53e:new</id>
+    <title>New meeting: Planning Commission Public Hearing &amp; Regular Meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=443"/>
+    <summary>City of Millersburg · 2027-03-02 18:00 (PT) · 4222 NE Old Salem Road</summary>
+  </entry>
   <entry>
     <id>tag:civicsor.org,2026:146db48081b4:new</id>
     <title>New meeting: Council Meeting (2027-02-23 18:30)</title>
@@ -96,19 +103,5 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.millersburgoregon.gov/Calendar.aspx?EID=442"/>
     <summary>City of Millersburg · 2027-02-02 18:00 (PT) · 4222 NE Old Salem Road</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:75d0b75fdf46:new</id>
-    <title>New meeting: City Council Meeting (2027-01-12 18:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/41/overview"/>
-    <summary>City of Sweet Home · 2027-01-12 18:30 (PT) · 3225 Main Street, Sweet Home</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsor.org,2026:e4acb5bfd45e:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-01-04 18:30)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://sweethomeor.portal.civicclerk.com/event/91/overview"/>
-    <summary>City of Sweet Home · 2027-01-04 18:30 (PT) · 3225 Main Street, Sweet Home</summary>
   </entry>
 </feed>
